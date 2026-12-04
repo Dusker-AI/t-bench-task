@@ -44,15 +44,20 @@ After changing a task, run both baselines again. For each completed trial, take 
 
 ### Historical model evaluations
 
-The table lists selected archived Claude Opus 5.5 evaluations. A pass means the trial earned the full task reward. Read each row independently because the runs use different task revisions and protocols.
+Six of the 11 tasks have scored Claude Opus 5.5 evaluations or replays. For each of those six, the table shows one archived run or cohort. A full pass means the submission earned a reward of 1. Task revisions and evaluation methods vary across rows.
 
-| Task | Full passes / attempts | Recorded evidence |
-| --- | ---: | --- |
+| Task | Full passes / scored trials | Recorded evidence |
+| --- | --- | --- |
 | Archive crate returns | 2 / 5 | [Five sandbox submissions dated November 26](tasks/archive-crate-returns/jobs/) |
 | Broadcast makegood queue | 4 / 5 | [Five v1.0.1 dry runs, a–e](tasks/broadcast-makegood-queue/jobs/) |
 | Carousel bay release | 1 / 1 | [Completed v1.5.2 smoke trial](tasks/carousel-bay-release/jobs/opus55-max-v152-smoke/result.json) |
+| Carrier interconnect cutover | No model run recorded | [Baseline jobs only](tasks/carrier-interconnect-cutover/jobs/) |
+| Customs duty cutover | No valid score | [All five attempts stopped for insufficient API credit](tasks/customs-duty-cutover/jobs/opus55-max-r1-INVALID-billing/result.json) |
 | NCCI claim scrub | 1 / 5 | [Second Harbor job](tasks/ncci-claim-scrub/jobs/opus55-max-r2/result.json) |
 | Parcel rate cutover | 2 / 5 | [First Harbor job](tasks/parcel-rate-cutover/jobs/opus55-max-r1/result.json) |
+| PBM claims cutover | No model run recorded | [Baseline jobs only](tasks/pbm-claims-cutover/jobs/) |
 | Rehearsal slot exchange | 2 / 5 | [Five previous submissions replayed on v1.0.1](tasks/rehearsal-slot-exchange/jobs/) |
+| Royalty statement cutover | No model run recorded | [Baseline jobs only](tasks/royalty-statement-cutover/jobs/) |
+| Trade deduction cutover | No model run recorded | [Baseline jobs only](tasks/trade-deduction-cutover/jobs/) |
 
-The customs billing run and carousel follow-up cohort stopped for insufficient credit. The first NCCI job timed out during setup. Their job records flag these attempts as invalid. Carrier interconnect, PBM claims, royalty statements, and trade deductions have baseline records only.
+The carousel follow-up cohort stopped for insufficient credit, and the first NCCI job timed out during setup. The pass counts above exclude both interrupted jobs.
