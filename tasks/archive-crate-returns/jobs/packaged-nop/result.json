@@ -15,5 +15,7 @@
   },
   "started_at": "2026-12-04T10:26:02.948903Z",
   "finished_at": "2026-12-04T10:26:18.052517Z",
-  "exception_type": null
+  "exception_type": null,
+  "task_digest": "sha256:d4dd8242bc064eeb03d15c829a1c92d952e1fc77bb0008c6f9adf4d09fcccd4e",
+  "task_version": "1.1.3"
 }

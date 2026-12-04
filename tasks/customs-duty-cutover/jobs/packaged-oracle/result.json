@@ -1,8 +1,8 @@
 {
-  "id": "f711b8b0-ed23-4f52-8f2d-6ee8d7eecb9e",
+  "id": "755ff6d2-ebf4-4846-927e-ce0edb42af34",
   "task_name": "dusker-ai/customs-duty-cutover",
-  "trial_name": "customs-duty-cutover__xruWJ2d",
-  "task_checksum": "13f3a20483826865847b65ecba0f35891c41c598a26fabd5707771656329ca1f",
+  "trial_name": "customs-duty-cutover__MafwHpp",
+  "task_checksum": "d4357fb6c21dee0ddb0adfe5b4bdca9306ad9b2cb65ad704bcedfb8ac74fa31f",
   "agent_info": {
     "name": "oracle",
     "version": "1.0.0",
@@ -13,7 +13,9 @@
       "reward": 1.0
     }
   },
-  "started_at": "2026-12-04T10:21:43.994017Z",
-  "finished_at": "2026-12-04T10:25:47.175816Z",
-  "exception_type": null
+  "started_at": "2026-12-04T10:37:40.510129Z",
+  "finished_at": "2026-12-04T10:38:06.371189Z",
+  "exception_type": null,
+  "task_digest": "sha256:6b55f99919d650130b53a224a8c30fd431ed664c4c76d57f10d004b99073c773",
+  "task_version": "1.0.0"
 }

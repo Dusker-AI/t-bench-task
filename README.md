@@ -1,6 +1,6 @@
-# Terminal benchmark tasks
+# Dusker AI terminal benchmarks
 
-Eleven standalone Harbor tasks cover operations planning and legacy software replacement. Each task includes a starter environment, a reference solution, and a verifier that grades the submitted Python package on visible and hidden inputs.
+Four tasks ask a solver to plan a sequence of moves or bookings. Seven ask it to replace a legacy service using policy documents, sample records, and queries to the running service. Each task runs independently in Harbor and awards a binary score after testing the submitted Python package on visible and hidden inputs.
 
 | Task | What the submission must do |
 | --- | --- |
@@ -16,16 +16,17 @@ Eleven standalone Harbor tasks cover operations planning and legacy software rep
 | [Royalty statement cutover](tasks/royalty-statement-cutover/instruction.md) | Calculate writer earnings, recoupment, withholding, and payable balances. |
 | [Trade deduction cutover](tasks/trade-deduction-cutover/instruction.md) | Settle retailer claims against eligible deals and reconcile retailer totals. |
 
-## Run the suite
+## Reproduce a score
 
-With Docker Compose and the Harbor CLI available, run these commands from the repository root. The first build downloads the base image and Python dependencies.
+The recorded baselines used Harbor 0.22.0 and Docker with Compose. Start Docker, then run the following from the repository root with `uv` installed. The first build downloads the base image and Python dependencies.
 
 ```sh
-harbor run -p tasks -a oracle -n 2 -o ../terminal-bench-runs
-harbor run -p tasks -a nop -n 2 -o ../terminal-bench-runs
+uv tool install --python 3.12 'harbor==0.22.0'
+harbor run -p tasks/archive-crate-returns -a oracle -o ../terminal-bench-runs
+harbor run -p tasks/archive-crate-returns -a nop -o ../terminal-bench-runs
 ```
 
-To run one task, replace `-p tasks` with its directory, for example `-p tasks/archive-crate-returns`. The oracle installs the reference solution and should earn 1 on each task. The nop run grades the untouched starter and should earn 0. Open a trial's `verifier/details.json` for per-case results.
+The oracle installs the reference solution and should earn 1. The nop run grades the untouched starter and should earn 0. To run all 11 tasks with two trials at a time, replace `-p tasks/archive-crate-returns` with `-p tasks -n 2` in both commands. Open a trial's `verifier/details.json` to see which cases passed.
 
 ## Task layout
 
@@ -33,8 +34,25 @@ Each `task.toml` declares the submitted package and resource limits. Harbor buil
 
 ## Recorded jobs
 
-Each task keeps its results in `jobs/`. Open `jobs/packaged-oracle/result.json` and `jobs/packaged-nop/result.json` for the two checks of the packaged task. All 11 reference solutions earned 1 and all 11 starters earned 0. Each check includes the verifier's reward and case details.
+Each task keeps its results in `jobs/`. All 11 reference solutions earned 1 and all 11 starters earned 0. The records in `jobs/packaged-oracle/` and `jobs/packaged-nop/` include the verifier details and the task digest from the Harbor trial lock. Run this check to confirm that every recorded baseline matches the task files in your checkout. It also runs on GitHub pushes and pull requests.
 
-Other job directories preserve historical results from the source tasks. Harbor jobs have a top-level `result.json` and individual trial results. Standalone runs record their model in `run.json` or `replay.json` when available. For example, the broadcast task has a [model run](tasks/broadcast-makegood-queue/jobs/dry-v101-d/run.json) and its [188-case verifier result](tasks/broadcast-makegood-queue/jobs/dry-v101-d/verifier/details.json).
+```sh
+uv run --python 3.12 scripts/check_baselines.py
+```
 
-Historical jobs can cover earlier task revisions. Replays and snapshot scores reuse submissions. The customs billing run, carousel follow-up cohort, and first NCCI model job carry an invalid-measurement flag because billing or setup failures interrupted them. Five early broadcast attempts had only process logs and yielded no recorded score.
+After changing a task, run both baselines again. For each completed trial, take `task_digest` and `task_version` from `task.digest` and `task.version` in its `lock.json`. Refresh the matching result record and its two verifier files from that same trial.
+
+### Historical model evaluations
+
+The table lists selected archived Claude Opus 5.5 evaluations. A pass means the trial earned the full task reward. Read each row independently because the runs use different task revisions and protocols.
+
+| Task | Full passes / attempts | Recorded evidence |
+| --- | ---: | --- |
+| Archive crate returns | 2 / 5 | [Five sandbox submissions dated November 26](tasks/archive-crate-returns/jobs/) |
+| Broadcast makegood queue | 4 / 5 | [Five v1.0.1 dry runs, a–e](tasks/broadcast-makegood-queue/jobs/) |
+| Carousel bay release | 1 / 1 | [Completed v1.5.2 smoke trial](tasks/carousel-bay-release/jobs/opus55-max-v152-smoke/result.json) |
+| NCCI claim scrub | 1 / 5 | [Second Harbor job](tasks/ncci-claim-scrub/jobs/opus55-max-r2/result.json) |
+| Parcel rate cutover | 2 / 5 | [First Harbor job](tasks/parcel-rate-cutover/jobs/opus55-max-r1/result.json) |
+| Rehearsal slot exchange | 2 / 5 | [Five previous submissions replayed on v1.0.1](tasks/rehearsal-slot-exchange/jobs/) |
+
+The customs billing run and carousel follow-up cohort stopped for insufficient credit. The first NCCI job timed out during setup. Their job records flag these attempts as invalid. Carrier interconnect, PBM claims, royalty statements, and trade deductions have baseline records only.

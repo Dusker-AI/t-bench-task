@@ -1,8 +1,8 @@
 {
-  "id": "d042caff-fbdf-430e-b746-ed122df87be5",
+  "id": "7b0c4858-3543-46c1-b25b-6956b6ae68bd",
   "task_name": "dusker-ai/broadcast-makegood-queue",
-  "trial_name": "broadcast-makegood-queue__VH6EEXF",
-  "task_checksum": "6de9c151740449b0edb3930ea9d1c67185908b30ce0741ac68c8053b0852f038",
+  "trial_name": "broadcast-makegood-queue__Zbk9h63",
+  "task_checksum": "0135a206ba4411dd74e52c87a2df8994f9daa4f2787feb679d30f6a2234849f4",
   "agent_info": {
     "name": "oracle",
     "version": "1.0.0",
@@ -13,7 +13,9 @@
       "reward": 1.0
     }
   },
-  "started_at": "2026-12-04T10:21:43.960129Z",
-  "finished_at": "2026-12-04T10:25:01.908880Z",
-  "exception_type": null
+  "started_at": "2026-12-04T10:37:55.784984Z",
+  "finished_at": "2026-12-04T10:38:08.392943Z",
+  "exception_type": null,
+  "task_digest": "sha256:1991be56d29d7dae8afed6868d54660dccc4e4a0fb72e0c560ff895bf6c91b17",
+  "task_version": "1.0.1"
 }
