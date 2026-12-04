@@ -1,0 +1,19 @@
+{
+  "id": "a9f78113-acc1-4b03-bf5e-bb671c9baba3",
+  "task_name": "dusker-ai/parcel-rate-cutover",
+  "trial_name": "parcel-rate-cutover__Htcuqd8",
+  "task_checksum": "9fa57dfc8c157df99c908e7b67bab52c170a754a9b1d7099acf4f04d08bc522b",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-21T16:02:42.346777Z",
+  "finished_at": "2026-11-21T16:03:09.367321Z",
+  "exception_type": null
+}

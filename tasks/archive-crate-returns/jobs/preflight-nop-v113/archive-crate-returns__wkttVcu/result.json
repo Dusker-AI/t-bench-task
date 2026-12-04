@@ -1,0 +1,19 @@
+{
+  "id": "7c03976d-8178-4125-919f-d602e783b2d8",
+  "task_name": "dusker-ai/archive-crate-returns",
+  "trial_name": "archive-crate-returns__wkttVcu",
+  "task_checksum": "d8ba42fd8bd0d9539ffd85180173bf48e108751ebbf268400c48918c928ecd9d",
+  "agent_info": {
+    "name": "nop",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "started_at": "2026-11-22T08:57:53.345835Z",
+  "finished_at": "2026-11-22T08:59:27.313331Z",
+  "exception_type": null
+}

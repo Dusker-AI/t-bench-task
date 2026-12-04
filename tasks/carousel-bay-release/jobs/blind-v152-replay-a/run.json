@@ -1,0 +1,12 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "max",
+  "candidate_source": "blind-v151-a",
+  "kind": "offline replay of a frozen completed planner",
+  "verifier_version": "1.5.2",
+  "summary": {
+    "passed": true,
+    "test_cases": 223,
+    "test_cases_passed": 223
+  }
+}

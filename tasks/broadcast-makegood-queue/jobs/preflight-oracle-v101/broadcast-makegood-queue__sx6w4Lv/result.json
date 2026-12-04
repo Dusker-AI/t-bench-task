@@ -1,0 +1,19 @@
+{
+  "id": "cb2ea41c-36e5-4304-8ce9-c747cd9b8000",
+  "task_name": "dusker-ai/broadcast-makegood-queue",
+  "trial_name": "broadcast-makegood-queue__sx6w4Lv",
+  "task_checksum": "77ef888f2faf698a1e3697545c9f15a730eb2b27dd99ee7ade2bb8c95cead4e5",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T09:38:24.626203Z",
+  "finished_at": "2026-11-22T09:38:44.304783Z",
+  "exception_type": null
+}

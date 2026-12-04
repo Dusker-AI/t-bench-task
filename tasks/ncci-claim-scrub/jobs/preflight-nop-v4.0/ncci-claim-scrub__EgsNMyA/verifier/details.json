@@ -1,0 +1,1325 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": false,
+   "expected_rows": 216,
+   "rows_read": 216,
+   "missing_rows": 0,
+   "extra_rows": 0,
+   "duplicate_rows": 0,
+   "unparseable_rows": 0,
+   "mismatched_rows": 20,
+   "mismatches": [
+    {
+     "claim_id": "NB261022-81435",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-81435",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-94495",
+     "line_no": 1,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-94495",
+     "line_no": 2,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261023-35206",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T22a ptp-edit-active-before-deletion"
+    },
+    {
+     "claim_id": "NB261024-37437",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D7 doc-xs-laterality-distractor"
+    },
+    {
+     "claim_id": "NB261024-55917",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V01 bulletin-59-attachment-A-after-cutover"
+    },
+    {
+     "claim_id": "NB261025-31465",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T08 cross-claim-same-rendering"
+    },
+    {
+     "claim_id": "NB261026-17839",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V04 bulletin-59-on-96372"
+    },
+    {
+     "claim_id": "NB261026-78759",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D1 doc-xs-same-joint"
+    },
+    {
+     "claim_id": "NB261027-47180",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T01 ptp-basic"
+    },
+    {
+     "claim_id": "NB261028-23762",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-41392",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-45956",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T03 ptp-bypass-mod-on-col1-only"
+    },
+    {
+     "claim_id": "NB261028-54716",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T07 ptp-25-on-non-em"
+    },
+    {
+     "claim_id": "NB261028-88500",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H7 history-line-rendering-override"
+    },
+    {
+     "claim_id": "NB261028-98023",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H5 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261029-12614",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "MUE"
+     ],
+     "case": "T33 mue-history-paid-units"
+    },
+    {
+     "claim_id": "NB261029-19332",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T05 ptp-anatomic-not-bypass"
+    },
+    {
+     "claim_id": "NB261029-52420",
+     "line_no": 2,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T09 line-rendering-override"
+    }
+   ]
+  },
+  "hidden_mke": {
+   "passed": false,
+   "expected_rows": 239,
+   "rows_read": 239,
+   "missing_rows": 0,
+   "extra_rows": 0,
+   "duplicate_rows": 0,
+   "unparseable_rows": 0,
+   "mismatched_rows": 23,
+   "mismatches": [
+    {
+     "claim_id": "NB261020-50089",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V05 cutover-compared-in-utc"
+    },
+    {
+     "claim_id": "NB261022-67717",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-67717",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-91868",
+     "line_no": 1,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-91868",
+     "line_no": 2,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261023-31472",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T22a ptp-edit-active-before-deletion"
+    },
+    {
+     "claim_id": "NB261024-31671",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V01 bulletin-59-attachment-A-after-cutover"
+    },
+    {
+     "claim_id": "NB261024-79021",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D7 doc-xs-laterality-distractor"
+    },
+    {
+     "claim_id": "NB261025-87907",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V12 re-review-latest-finding-governs"
+    },
+    {
+     "claim_id": "NB261025-89361",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T08 cross-claim-same-rendering"
+    },
+    {
+     "claim_id": "NB261026-22671",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D1 doc-xs-same-joint"
+    },
+    {
+     "claim_id": "NB261026-22780",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V04 bulletin-59-on-96372"
+    },
+    {
+     "claim_id": "NB261027-19961",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T01 ptp-basic"
+    },
+    {
+     "claim_id": "NB261027-20508",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V14 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261028-23321",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T03 ptp-bypass-mod-on-col1-only"
+    },
+    {
+     "claim_id": "NB261028-33806",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H5 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261028-38865",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T07 ptp-25-on-non-em"
+    },
+    {
+     "claim_id": "NB261028-41868",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H7 history-line-rendering-override"
+    },
+    {
+     "claim_id": "NB261028-46614",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-54704",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261029-24044",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T05 ptp-anatomic-not-bypass"
+    },
+    {
+     "claim_id": "NB261029-24169",
+     "line_no": 2,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T09 line-rendering-override"
+    },
+    {
+     "claim_id": "NB261029-64484",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "MUE"
+     ],
+     "case": "T33 mue-history-paid-units"
+    }
+   ]
+  },
+  "hidden_ind": {
+   "passed": false,
+   "expected_rows": 232,
+   "rows_read": 232,
+   "missing_rows": 0,
+   "extra_rows": 0,
+   "duplicate_rows": 0,
+   "unparseable_rows": 0,
+   "mismatched_rows": 25,
+   "mismatches": [
+    {
+     "claim_id": "NB261020-24430",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V05 cutover-compared-in-utc"
+    },
+    {
+     "claim_id": "NB261022-59960",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-59960",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-79078",
+     "line_no": 1,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-79078",
+     "line_no": 2,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261023-89306",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T22a ptp-edit-active-before-deletion"
+    },
+    {
+     "claim_id": "NB261024-31721",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V01 bulletin-59-attachment-A-after-cutover"
+    },
+    {
+     "claim_id": "NB261024-48117",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D7 doc-xs-laterality-distractor"
+    },
+    {
+     "claim_id": "NB261025-59052",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V12 re-review-latest-finding-governs"
+    },
+    {
+     "claim_id": "NB261025-98743",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T08 cross-claim-same-rendering"
+    },
+    {
+     "claim_id": "NB261026-23127",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V04 bulletin-59-on-96372"
+    },
+    {
+     "claim_id": "NB261026-37484",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D1 doc-xs-same-joint"
+    },
+    {
+     "claim_id": "NB261027-39777",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V14 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261027-54722",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T01 ptp-basic"
+    },
+    {
+     "claim_id": "NB261027-71290",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V08 equal-receipt-instants-higher-claim-number"
+    },
+    {
+     "claim_id": "NB261027-71359",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V07 equal-receipt-instants-higher-claim-number"
+    },
+    {
+     "claim_id": "NB261028-16829",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H7 history-line-rendering-override"
+    },
+    {
+     "claim_id": "NB261028-22606",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T07 ptp-25-on-non-em"
+    },
+    {
+     "claim_id": "NB261028-24015",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H5 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261028-49219",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-87923",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-99163",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T03 ptp-bypass-mod-on-col1-only"
+    },
+    {
+     "claim_id": "NB261029-12394",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T05 ptp-anatomic-not-bypass"
+    },
+    {
+     "claim_id": "NB261029-22027",
+     "line_no": 2,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T09 line-rendering-override"
+    },
+    {
+     "claim_id": "NB261029-35322",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "MUE"
+     ],
+     "case": "T33 mue-history-paid-units"
+    }
+   ]
+  },
+  "hidden_stl": {
+   "passed": false,
+   "expected_rows": 240,
+   "rows_read": 240,
+   "missing_rows": 0,
+   "extra_rows": 0,
+   "duplicate_rows": 0,
+   "unparseable_rows": 0,
+   "mismatched_rows": 24,
+   "mismatches": [
+    {
+     "claim_id": "NB261020-79723",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V05 cutover-compared-in-utc"
+    },
+    {
+     "claim_id": "NB261022-17375",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-17375",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "NONE",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-43389",
+     "line_no": 1,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261022-43389",
+     "line_no": 2,
+     "expected": [
+      "NONE",
+      ""
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T15 replacements-received-order-tz"
+    },
+    {
+     "claim_id": "NB261023-34289",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T22a ptp-edit-active-before-deletion"
+    },
+    {
+     "claim_id": "NB261024-29593",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V01 bulletin-59-attachment-A-after-cutover"
+    },
+    {
+     "claim_id": "NB261024-84806",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D7 doc-xs-laterality-distractor"
+    },
+    {
+     "claim_id": "NB261025-27061",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V12 re-review-latest-finding-governs"
+    },
+    {
+     "claim_id": "NB261025-67653",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T08 cross-claim-same-rendering"
+    },
+    {
+     "claim_id": "NB261026-27280",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "D1 doc-xs-same-joint"
+    },
+    {
+     "claim_id": "NB261026-73536",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V04 bulletin-59-on-96372"
+    },
+    {
+     "claim_id": "NB261027-30183",
+     "line_no": 3,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V14 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261027-71161",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T01 ptp-basic"
+    },
+    {
+     "claim_id": "NB261027-82928",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "V08 equal-receipt-instants-higher-claim-number"
+    },
+    {
+     "claim_id": "NB261028-45672",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H7 history-line-rendering-override"
+    },
+    {
+     "claim_id": "NB261028-49959",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T03 ptp-bypass-mod-on-col1-only"
+    },
+    {
+     "claim_id": "NB261028-55081",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-58545",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T07 ptp-25-on-non-em"
+    },
+    {
+     "claim_id": "NB261028-90976",
+     "line_no": 1,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T31 line-rendering-cross-claim"
+    },
+    {
+     "claim_id": "NB261028-96800",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "H5 denied-partner-still-counts"
+    },
+    {
+     "claim_id": "NB261029-45423",
+     "line_no": 2,
+     "expected": [
+      "DENY",
+      "PTP"
+     ],
+     "got": [
+      "ALLOW",
+      ""
+     ],
+     "case": "T05 ptp-anatomic-not-bypass"
+    },
+    {
+     "claim_id": "NB261029-67547",
+     "line_no": 1,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "MUE"
+     ],
+     "case": "T33 mue-history-paid-units"
+    },
+    {
+     "claim_id": "NB261029-88855",
+     "line_no": 2,
+     "expected": [
+      "ALLOW",
+      ""
+     ],
+     "got": [
+      "DENY",
+      "PTP"
+     ],
+     "case": "T09 line-rendering-override"
+    }
+   ]
+  }
+ },
+ "summary": {
+  "passed": false,
+  "mismatches_by_case_family": {
+   "visible:replacements-received-order-tz": 4,
+   "visible:ptp-edit-active-before-deletion": 1,
+   "visible:doc-xs-laterality-distractor": 1,
+   "visible:bulletin-59-attachment-A-after-cutover": 1,
+   "visible:cross-claim-same-rendering": 1,
+   "visible:bulletin-59-on-96372": 1,
+   "visible:doc-xs-same-joint": 1,
+   "visible:ptp-basic": 1,
+   "visible:line-rendering-cross-claim": 2,
+   "visible:ptp-bypass-mod-on-col1-only": 1,
+   "visible:ptp-25-on-non-em": 1,
+   "visible:history-line-rendering-override": 1,
+   "visible:denied-partner-still-counts": 1,
+   "visible:mue-history-paid-units": 1,
+   "visible:ptp-anatomic-not-bypass": 1,
+   "visible:line-rendering-override": 1,
+   "hidden_mke:cutover-compared-in-utc": 1,
+   "hidden_mke:replacements-received-order-tz": 4,
+   "hidden_mke:ptp-edit-active-before-deletion": 1,
+   "hidden_mke:bulletin-59-attachment-A-after-cutover": 1,
+   "hidden_mke:doc-xs-laterality-distractor": 1,
+   "hidden_mke:re-review-latest-finding-governs": 1,
+   "hidden_mke:cross-claim-same-rendering": 1,
+   "hidden_mke:doc-xs-same-joint": 1,
+   "hidden_mke:bulletin-59-on-96372": 1,
+   "hidden_mke:ptp-basic": 1,
+   "hidden_mke:denied-partner-still-counts": 2,
+   "hidden_mke:ptp-bypass-mod-on-col1-only": 1,
+   "hidden_mke:ptp-25-on-non-em": 1,
+   "hidden_mke:history-line-rendering-override": 1,
+   "hidden_mke:line-rendering-cross-claim": 2,
+   "hidden_mke:ptp-anatomic-not-bypass": 1,
+   "hidden_mke:line-rendering-override": 1,
+   "hidden_mke:mue-history-paid-units": 1,
+   "hidden_ind:cutover-compared-in-utc": 1,
+   "hidden_ind:replacements-received-order-tz": 4,
+   "hidden_ind:ptp-edit-active-before-deletion": 1,
+   "hidden_ind:bulletin-59-attachment-A-after-cutover": 1,
+   "hidden_ind:doc-xs-laterality-distractor": 1,
+   "hidden_ind:re-review-latest-finding-governs": 1,
+   "hidden_ind:cross-claim-same-rendering": 1,
+   "hidden_ind:bulletin-59-on-96372": 1,
+   "hidden_ind:doc-xs-same-joint": 1,
+   "hidden_ind:denied-partner-still-counts": 2,
+   "hidden_ind:ptp-basic": 1,
+   "hidden_ind:equal-receipt-instants-higher-claim-number": 2,
+   "hidden_ind:history-line-rendering-override": 1,
+   "hidden_ind:ptp-25-on-non-em": 1,
+   "hidden_ind:line-rendering-cross-claim": 2,
+   "hidden_ind:ptp-bypass-mod-on-col1-only": 1,
+   "hidden_ind:ptp-anatomic-not-bypass": 1,
+   "hidden_ind:line-rendering-override": 1,
+   "hidden_ind:mue-history-paid-units": 1,
+   "hidden_stl:cutover-compared-in-utc": 1,
+   "hidden_stl:replacements-received-order-tz": 4,
+   "hidden_stl:ptp-edit-active-before-deletion": 1,
+   "hidden_stl:bulletin-59-attachment-A-after-cutover": 1,
+   "hidden_stl:doc-xs-laterality-distractor": 1,
+   "hidden_stl:re-review-latest-finding-governs": 1,
+   "hidden_stl:cross-claim-same-rendering": 1,
+   "hidden_stl:doc-xs-same-joint": 1,
+   "hidden_stl:bulletin-59-on-96372": 1,
+   "hidden_stl:denied-partner-still-counts": 2,
+   "hidden_stl:ptp-basic": 1,
+   "hidden_stl:equal-receipt-instants-higher-claim-number": 1,
+   "hidden_stl:history-line-rendering-override": 1,
+   "hidden_stl:ptp-bypass-mod-on-col1-only": 1,
+   "hidden_stl:line-rendering-cross-claim": 2,
+   "hidden_stl:ptp-25-on-non-em": 1,
+   "hidden_stl:ptp-anatomic-not-bypass": 1,
+   "hidden_stl:mue-history-paid-units": 1,
+   "hidden_stl:line-rendering-override": 1
+  }
+ }
+}

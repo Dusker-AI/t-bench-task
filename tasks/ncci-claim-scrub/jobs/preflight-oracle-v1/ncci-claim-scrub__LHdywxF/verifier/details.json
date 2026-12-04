@@ -1,0 +1,17 @@
+{
+ "summary": {
+  "passed": true,
+  "expected_rows": 155,
+  "rows_read": 155,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "duplicate_rows": 0,
+  "unparseable_rows": 0,
+  "mismatched_rows": 0,
+  "mismatches_by_case_family": {}
+ },
+ "mismatches": [],
+ "missing_rows": [],
+ "extra_rows": [],
+ "duplicate_rows": []
+}

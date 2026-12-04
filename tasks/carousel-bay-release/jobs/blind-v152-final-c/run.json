@@ -1,0 +1,8 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "max",
+  "exit": 0,
+  "agent_seconds": 2078.1,
+  "candidate_source": "blind-v151-c",
+  "verifier_version": "1.5.2"
+}

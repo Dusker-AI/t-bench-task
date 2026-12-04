@@ -1,0 +1,43 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": false,
+   "claims": 177,
+   "error": "rxaudit exited 1: rxaudit: not implemented\n",
+   "claims_passed": 0,
+   "claims_failed": 177
+  },
+  "hidden_specialty": {
+   "passed": false,
+   "claims": 182,
+   "error": "rxaudit exited 1: rxaudit: not implemented\n",
+   "claims_passed": 0,
+   "claims_failed": 182
+  },
+  "hidden_mail": {
+   "passed": false,
+   "claims": 198,
+   "error": "rxaudit exited 1: rxaudit: not implemented\n",
+   "claims_passed": 0,
+   "claims_failed": 198
+  },
+  "hidden_independent": {
+   "passed": false,
+   "claims": 207,
+   "error": "rxaudit exited 1: rxaudit: not implemented\n",
+   "claims_passed": 0,
+   "claims_failed": 207
+  }
+ },
+ "summary": {
+  "passed": false,
+  "test_cases": 764,
+  "test_cases_passed": 0,
+  "mismatches_by_case_family": {
+   "visible:package-failed": 177,
+   "hidden_specialty:package-failed": 182,
+   "hidden_mail:package-failed": 198,
+   "hidden_independent:package-failed": 207
+  }
+ }
+}

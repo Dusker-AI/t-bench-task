@@ -1,0 +1,19 @@
+{
+  "id": "81866343-0a1c-4d37-8a23-02fad5637211",
+  "task_name": "dusker-ai/ncci-claim-scrub",
+  "trial_name": "ncci-claim-scrub__uyxQyP5",
+  "task_checksum": "73951cbc272964d020a96592e24260990f7f54619c5583b6e43a0bb1e668c098",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-21T00:23:10.683654Z",
+  "finished_at": "2026-11-21T00:27:07.587117Z",
+  "exception_type": null
+}

@@ -1,0 +1,906 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 188,
+    "test_cases_passed": 185
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 8,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-156650",
+          "passed": true
+        },
+        {
+          "crate": "C-239915",
+          "passed": true
+        },
+        {
+          "crate": "C-309914",
+          "passed": true
+        },
+        {
+          "crate": "C-380161",
+          "passed": true
+        },
+        {
+          "crate": "C-465119",
+          "passed": true
+        },
+        {
+          "crate": "C-653014",
+          "passed": true
+        },
+        {
+          "crate": "C-739417",
+          "passed": true
+        },
+        {
+          "crate": "C-752670",
+          "passed": true
+        }
+      ]
+    },
+    "matinee": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-116310",
+          "passed": true
+        },
+        {
+          "crate": "C-119399",
+          "passed": true
+        },
+        {
+          "crate": "C-144166",
+          "passed": true
+        },
+        {
+          "crate": "C-155357",
+          "passed": true
+        },
+        {
+          "crate": "C-229813",
+          "passed": true
+        },
+        {
+          "crate": "C-251056",
+          "passed": true
+        },
+        {
+          "crate": "C-271485",
+          "passed": true
+        },
+        {
+          "crate": "C-273075",
+          "passed": true
+        },
+        {
+          "crate": "C-274844",
+          "passed": true
+        },
+        {
+          "crate": "C-336219",
+          "passed": true
+        },
+        {
+          "crate": "C-352934",
+          "passed": true
+        },
+        {
+          "crate": "C-367989",
+          "passed": true
+        },
+        {
+          "crate": "C-434204",
+          "passed": true
+        },
+        {
+          "crate": "C-497120",
+          "passed": true
+        },
+        {
+          "crate": "C-541078",
+          "passed": true
+        },
+        {
+          "crate": "C-547421",
+          "passed": true
+        },
+        {
+          "crate": "C-555691",
+          "passed": true
+        },
+        {
+          "crate": "C-640468",
+          "passed": true
+        },
+        {
+          "crate": "C-702340",
+          "passed": true
+        },
+        {
+          "crate": "C-714221",
+          "passed": true
+        },
+        {
+          "crate": "C-724208",
+          "passed": true
+        },
+        {
+          "crate": "C-725586",
+          "passed": true
+        },
+        {
+          "crate": "C-741248",
+          "passed": true
+        },
+        {
+          "crate": "C-799281",
+          "passed": true
+        },
+        {
+          "crate": "C-838293",
+          "passed": true
+        },
+        {
+          "crate": "C-846396",
+          "passed": true
+        },
+        {
+          "crate": "C-895656",
+          "passed": true
+        },
+        {
+          "crate": "C-916305",
+          "passed": true
+        },
+        {
+          "crate": "C-924250",
+          "passed": true
+        },
+        {
+          "crate": "C-972965",
+          "passed": true
+        }
+      ]
+    },
+    "south_hall": {
+      "test_cases": 30,
+      "test_cases_passed": 28,
+      "test_cases_failed": 2,
+      "mismatches_by_family": {
+        "signed-means-completed": 2,
+        "one-signed-account": 2,
+        "trust-newest-preview": 2,
+        "allow-post-transfer-reseal": 2,
+        "cite-extra-previews": 2
+      },
+      "mismatches_by_batch": {
+        "B-682287": 2
+      },
+      "cases": [
+        {
+          "crate": "C-109402",
+          "passed": true
+        },
+        {
+          "crate": "C-124484",
+          "passed": true
+        },
+        {
+          "crate": "C-166606",
+          "passed": true
+        },
+        {
+          "crate": "C-213533",
+          "passed": true
+        },
+        {
+          "crate": "C-220701",
+          "passed": true
+        },
+        {
+          "crate": "C-226991",
+          "passed": true
+        },
+        {
+          "crate": "C-244774",
+          "passed": true
+        },
+        {
+          "crate": "C-299385",
+          "passed": true
+        },
+        {
+          "crate": "C-313596",
+          "passed": true
+        },
+        {
+          "crate": "C-344095",
+          "passed": true
+        },
+        {
+          "crate": "C-360650",
+          "passed": true
+        },
+        {
+          "crate": "C-460660",
+          "passed": true
+        },
+        {
+          "crate": "C-505753",
+          "passed": true
+        },
+        {
+          "crate": "C-509651",
+          "passed": true
+        },
+        {
+          "crate": "C-522186",
+          "passed": true
+        },
+        {
+          "crate": "C-534068",
+          "passed": true
+        },
+        {
+          "crate": "C-540517",
+          "passed": true
+        },
+        {
+          "crate": "C-591013",
+          "passed": true
+        },
+        {
+          "crate": "C-600760",
+          "passed": true
+        },
+        {
+          "crate": "C-639490",
+          "passed": true
+        },
+        {
+          "crate": "C-651183",
+          "passed": true
+        },
+        {
+          "crate": "C-726831",
+          "passed": true
+        },
+        {
+          "crate": "C-728012",
+          "passed": true
+        },
+        {
+          "crate": "C-734947",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-182013",
+              "R-522440"
+            ],
+            "status": "staged",
+            "window": "W-567450"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-682287",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "allow-post-transfer-reseal",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-771160",
+          "passed": true
+        },
+        {
+          "crate": "C-804038",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-182013",
+              "R-522440"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-682287",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "allow-post-transfer-reseal",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-824644",
+          "passed": true
+        },
+        {
+          "crate": "C-846624",
+          "passed": true
+        },
+        {
+          "crate": "C-859730",
+          "passed": true
+        },
+        {
+          "crate": "C-897024",
+          "passed": true
+        }
+      ]
+    },
+    "annex": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-154509",
+          "passed": true
+        },
+        {
+          "crate": "C-270071",
+          "passed": true
+        },
+        {
+          "crate": "C-322638",
+          "passed": true
+        },
+        {
+          "crate": "C-380351",
+          "passed": true
+        },
+        {
+          "crate": "C-429504",
+          "passed": true
+        },
+        {
+          "crate": "C-432182",
+          "passed": true
+        },
+        {
+          "crate": "C-441513",
+          "passed": true
+        },
+        {
+          "crate": "C-489150",
+          "passed": true
+        },
+        {
+          "crate": "C-524008",
+          "passed": true
+        },
+        {
+          "crate": "C-575648",
+          "passed": true
+        },
+        {
+          "crate": "C-618931",
+          "passed": true
+        },
+        {
+          "crate": "C-666878",
+          "passed": true
+        },
+        {
+          "crate": "C-673042",
+          "passed": true
+        },
+        {
+          "crate": "C-681472",
+          "passed": true
+        },
+        {
+          "crate": "C-689992",
+          "passed": true
+        },
+        {
+          "crate": "C-691288",
+          "passed": true
+        },
+        {
+          "crate": "C-701941",
+          "passed": true
+        },
+        {
+          "crate": "C-710759",
+          "passed": true
+        },
+        {
+          "crate": "C-719564",
+          "passed": true
+        },
+        {
+          "crate": "C-722862",
+          "passed": true
+        },
+        {
+          "crate": "C-723168",
+          "passed": true
+        },
+        {
+          "crate": "C-726690",
+          "passed": true
+        },
+        {
+          "crate": "C-751772",
+          "passed": true
+        },
+        {
+          "crate": "C-775757",
+          "passed": true
+        },
+        {
+          "crate": "C-781246",
+          "passed": true
+        },
+        {
+          "crate": "C-826504",
+          "passed": true
+        },
+        {
+          "crate": "C-856503",
+          "passed": true
+        },
+        {
+          "crate": "C-875286",
+          "passed": true
+        },
+        {
+          "crate": "C-878601",
+          "passed": true
+        },
+        {
+          "crate": "C-928109",
+          "passed": true
+        }
+      ]
+    },
+    "turnover": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-111128",
+          "passed": true
+        },
+        {
+          "crate": "C-136576",
+          "passed": true
+        },
+        {
+          "crate": "C-165292",
+          "passed": true
+        },
+        {
+          "crate": "C-194916",
+          "passed": true
+        },
+        {
+          "crate": "C-211517",
+          "passed": true
+        },
+        {
+          "crate": "C-331256",
+          "passed": true
+        },
+        {
+          "crate": "C-370376",
+          "passed": true
+        },
+        {
+          "crate": "C-375387",
+          "passed": true
+        },
+        {
+          "crate": "C-432065",
+          "passed": true
+        },
+        {
+          "crate": "C-459568",
+          "passed": true
+        },
+        {
+          "crate": "C-474535",
+          "passed": true
+        },
+        {
+          "crate": "C-513663",
+          "passed": true
+        },
+        {
+          "crate": "C-538059",
+          "passed": true
+        },
+        {
+          "crate": "C-542769",
+          "passed": true
+        },
+        {
+          "crate": "C-590916",
+          "passed": true
+        },
+        {
+          "crate": "C-635506",
+          "passed": true
+        },
+        {
+          "crate": "C-685818",
+          "passed": true
+        },
+        {
+          "crate": "C-711265",
+          "passed": true
+        },
+        {
+          "crate": "C-713350",
+          "passed": true
+        },
+        {
+          "crate": "C-750200",
+          "passed": true
+        },
+        {
+          "crate": "C-763967",
+          "passed": true
+        },
+        {
+          "crate": "C-842819",
+          "passed": true
+        },
+        {
+          "crate": "C-843532",
+          "passed": true
+        },
+        {
+          "crate": "C-865886",
+          "passed": true
+        },
+        {
+          "crate": "C-907626",
+          "passed": true
+        },
+        {
+          "crate": "C-932894",
+          "passed": true
+        },
+        {
+          "crate": "C-940000",
+          "passed": true
+        },
+        {
+          "crate": "C-944080",
+          "passed": true
+        },
+        {
+          "crate": "C-975976",
+          "passed": true
+        },
+        {
+          "crate": "C-991150",
+          "passed": true
+        }
+      ]
+    },
+    "early_call": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-100043",
+          "passed": true
+        },
+        {
+          "crate": "C-123469",
+          "passed": true
+        },
+        {
+          "crate": "C-128179",
+          "passed": true
+        },
+        {
+          "crate": "C-182315",
+          "passed": true
+        },
+        {
+          "crate": "C-224574",
+          "passed": true
+        },
+        {
+          "crate": "C-293501",
+          "passed": true
+        },
+        {
+          "crate": "C-297986",
+          "passed": true
+        },
+        {
+          "crate": "C-340705",
+          "passed": true
+        },
+        {
+          "crate": "C-347724",
+          "passed": true
+        },
+        {
+          "crate": "C-373847",
+          "passed": true
+        },
+        {
+          "crate": "C-378685",
+          "passed": true
+        },
+        {
+          "crate": "C-379062",
+          "passed": true
+        },
+        {
+          "crate": "C-406001",
+          "passed": true
+        },
+        {
+          "crate": "C-428566",
+          "passed": true
+        },
+        {
+          "crate": "C-488167",
+          "passed": true
+        },
+        {
+          "crate": "C-517626",
+          "passed": true
+        },
+        {
+          "crate": "C-556733",
+          "passed": true
+        },
+        {
+          "crate": "C-574845",
+          "passed": true
+        },
+        {
+          "crate": "C-590693",
+          "passed": true
+        },
+        {
+          "crate": "C-610272",
+          "passed": true
+        },
+        {
+          "crate": "C-613563",
+          "passed": true
+        },
+        {
+          "crate": "C-614135",
+          "passed": true
+        },
+        {
+          "crate": "C-627457",
+          "passed": true
+        },
+        {
+          "crate": "C-720460",
+          "passed": true
+        },
+        {
+          "crate": "C-724341",
+          "passed": true
+        },
+        {
+          "crate": "C-768974",
+          "passed": true
+        },
+        {
+          "crate": "C-779276",
+          "passed": true
+        },
+        {
+          "crate": "C-855685",
+          "passed": true
+        },
+        {
+          "crate": "C-900186",
+          "passed": true
+        },
+        {
+          "crate": "C-958680",
+          "passed": true
+        }
+      ]
+    },
+    "final_week": {
+      "test_cases": 30,
+      "test_cases_passed": 29,
+      "test_cases_failed": 1,
+      "mismatches_by_family": {
+        "guide-phrase-reader": 1,
+        "signed-means-completed": 1,
+        "one-signed-account": 1,
+        "first-qualifying-attempt": 1,
+        "allow-post-transfer-reseal": 1,
+        "equipment-return-is-custody-loss": 1,
+        "cite-extra-previews": 1
+      },
+      "mismatches_by_batch": {
+        "B-234934": 1
+      },
+      "cases": [
+        {
+          "crate": "C-164419",
+          "passed": true
+        },
+        {
+          "crate": "C-168968",
+          "passed": true
+        },
+        {
+          "crate": "C-256847",
+          "passed": true
+        },
+        {
+          "crate": "C-286281",
+          "passed": true
+        },
+        {
+          "crate": "C-290120",
+          "passed": true
+        },
+        {
+          "crate": "C-368576",
+          "passed": true
+        },
+        {
+          "crate": "C-435159",
+          "passed": true
+        },
+        {
+          "crate": "C-475216",
+          "passed": true
+        },
+        {
+          "crate": "C-493189",
+          "passed": true
+        },
+        {
+          "crate": "C-522067",
+          "passed": true
+        },
+        {
+          "crate": "C-548752",
+          "passed": true
+        },
+        {
+          "crate": "C-560184",
+          "passed": true
+        },
+        {
+          "crate": "C-589144",
+          "passed": true
+        },
+        {
+          "crate": "C-640970",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-230988",
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ]
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "signed-means-completed",
+            "one-signed-account",
+            "first-qualifying-attempt",
+            "allow-post-transfer-reseal",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-664725",
+          "passed": true
+        },
+        {
+          "crate": "C-676907",
+          "passed": true
+        },
+        {
+          "crate": "C-704398",
+          "passed": true
+        },
+        {
+          "crate": "C-704979",
+          "passed": true
+        },
+        {
+          "crate": "C-719615",
+          "passed": true
+        },
+        {
+          "crate": "C-756731",
+          "passed": true
+        },
+        {
+          "crate": "C-787721",
+          "passed": true
+        },
+        {
+          "crate": "C-802628",
+          "passed": true
+        },
+        {
+          "crate": "C-819152",
+          "passed": true
+        },
+        {
+          "crate": "C-844943",
+          "passed": true
+        },
+        {
+          "crate": "C-916637",
+          "passed": true
+        },
+        {
+          "crate": "C-929014",
+          "passed": true
+        },
+        {
+          "crate": "C-934355",
+          "passed": true
+        },
+        {
+          "crate": "C-943643",
+          "passed": true
+        },
+        {
+          "crate": "C-953989",
+          "passed": true
+        },
+        {
+          "crate": "C-963927",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

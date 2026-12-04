@@ -1,0 +1,19 @@
+{
+  "id": "3c153c3a-1e08-480d-9578-e8a2b5eba3fc",
+  "task_name": "dusker-ai/pbm-claims-cutover",
+  "trial_name": "pbm-claims-cutover__47ZZ8FN",
+  "task_checksum": "107a52718ceb123f87e9dd09a41871e197ba801f467b0f7fa3258d867148d59d",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T04:38:13.433713Z",
+  "finished_at": "2026-11-22T04:38:42.948943Z",
+  "exception_type": null
+}

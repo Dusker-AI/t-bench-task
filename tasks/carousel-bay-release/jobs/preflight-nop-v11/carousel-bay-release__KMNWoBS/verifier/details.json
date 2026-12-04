@@ -1,0 +1,2226 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 151,
+    "test_cases_passed": 0
+  },
+  "scenarios": {
+    "visible": {
+      "test_cases": 7,
+      "test_cases_passed": 0,
+      "test_cases_failed": 7,
+      "mismatches_by_family": {},
+      "mismatches_by_carousel": {
+        "CT-17": 7
+      },
+      "cases": [
+        {
+          "tote": "T-1008",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-06"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-786",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-823",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-860",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-897",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-934",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        },
+        {
+          "tote": "T-971",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-17",
+          "families": []
+        }
+      ],
+      "error": "planner exited 1: not implemented"
+    },
+    "handover": {
+      "test_cases": 36,
+      "test_cases_passed": 0,
+      "test_cases_failed": 36,
+      "mismatches_by_family": {
+        "fixed-page-orientation": 17,
+        "old-ribbon": 14,
+        "design-export": 17,
+        "survey-only": 7,
+        "omit-alignment": 5,
+        "forget-storage": 12,
+        "omit-insert": 2,
+        "myopic": 8
+      },
+      "mismatches_by_carousel": {
+        "CT-42": 9,
+        "CT-79": 9,
+        "CT-58": 9,
+        "CT-63": 9
+      },
+      "cases": [
+        {
+          "tote": "T-17278",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-21509",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-21842",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": []
+        },
+        {
+          "tote": "T-22340",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": []
+        },
+        {
+          "tote": "T-22409",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-25227",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-25688",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-26746",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": []
+        },
+        {
+          "tote": "T-27449",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-29186",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-35579",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-40945",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-45990",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-46429",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-49896",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-50834",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": []
+        },
+        {
+          "tote": "T-54753",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-58370",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-59614",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-64710",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-65211",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-66640",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-67366",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": []
+        },
+        {
+          "tote": "T-70545",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-72793",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-74182",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-74840",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-74903",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-75590",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-84738",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-88793",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-89677",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-89964",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-90925",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-21"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-91571",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-92876",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        }
+      ],
+      "error": "planner exited 1: not implemented"
+    },
+    "saturday": {
+      "test_cases": 36,
+      "test_cases_passed": 0,
+      "test_cases_failed": 36,
+      "mismatches_by_family": {
+        "design-export": 21,
+        "old-ribbon": 18,
+        "fixed-page-orientation": 23,
+        "survey-only": 14,
+        "omit-alignment": 9,
+        "forget-storage": 8,
+        "myopic": 7,
+        "omit-rollback": 2,
+        "omit-insert": 3
+      },
+      "mismatches_by_carousel": {
+        "CT-58": 9,
+        "CT-63": 9,
+        "CT-79": 9,
+        "CT-84": 9
+      },
+      "cases": [
+        {
+          "tote": "T-23923",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-25057",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-25328",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-27964",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-32934",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-34712",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-65"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-36379",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-37011",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-37687",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-38389",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-39770",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-40119",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-42865",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-43799",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-44184",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-52938",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-53267",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-65"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-62406",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-63417",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-64114",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-64616",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-65"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-65530",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-65"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-72303",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-72630",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export"
+          ]
+        },
+        {
+          "tote": "T-76203",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-77053",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-78371",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-79284",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-80233",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-83034",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-83490",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-37"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-86576",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-86878",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-90369",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-13"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert"
+          ]
+        },
+        {
+          "tote": "T-92380",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-65"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-94848",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-75"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert"
+          ]
+        }
+      ],
+      "error": "planner exited 1: not implemented"
+    },
+    "overflow": {
+      "test_cases": 36,
+      "test_cases_passed": 0,
+      "test_cases_failed": 36,
+      "mismatches_by_family": {
+        "design-export": 17,
+        "old-ribbon": 16,
+        "fixed-page-orientation": 28,
+        "survey-only": 14,
+        "omit-alignment": 7,
+        "myopic": 9,
+        "forget-storage": 11,
+        "omit-rollback": 4,
+        "omit-termination": 2,
+        "omit-insert": 1
+      },
+      "mismatches_by_carousel": {
+        "CT-42": 9,
+        "CT-58": 9,
+        "CT-84": 9,
+        "CT-63": 9
+      },
+      "cases": [
+        {
+          "tote": "T-22849",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-23109",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-29281",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-30227",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-32787",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-40947",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-42876",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-45843",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-46604",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-46674",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-47483",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-47606",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-49385",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-49935",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-51164",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination"
+          ]
+        },
+        {
+          "tote": "T-53333",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-58978",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert"
+          ]
+        },
+        {
+          "tote": "T-59511",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-88"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-63274",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-64444",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-64541",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-64784",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-65322",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-69134",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-69504",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-11"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-70109",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-72784",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": []
+        },
+        {
+          "tote": "T-75670",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-76567",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-57"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-80165",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-82216",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-83534",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-85431",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-alignment"
+          ]
+        },
+        {
+          "tote": "T-90184",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-58",
+          "families": []
+        },
+        {
+          "tote": "T-94038",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-82"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-94118",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "forget-storage"
+          ]
+        }
+      ],
+      "error": "planner exited 1: not implemented"
+    },
+    "month_end": {
+      "test_cases": 36,
+      "test_cases_passed": 0,
+      "test_cases_failed": 36,
+      "mismatches_by_family": {
+        "fixed-page-orientation": 18,
+        "design-export": 11,
+        "old-ribbon": 11,
+        "forget-storage": 7,
+        "myopic": 10,
+        "survey-only": 8,
+        "omit-termination": 5,
+        "omit-rollback": 1,
+        "omit-insert": 2
+      },
+      "mismatches_by_carousel": {
+        "CT-63": 9,
+        "CT-79": 9,
+        "CT-42": 9,
+        "CT-84": 9
+      },
+      "cases": [
+        {
+          "tote": "T-20675",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-20933",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-27415",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-31068",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-38719",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-38927",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": []
+        },
+        {
+          "tote": "T-39905",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-41232",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-41489",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-43485",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination",
+            "forget-storage"
+          ]
+        },
+        {
+          "tote": "T-48783",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-rollback"
+          ]
+        },
+        {
+          "tote": "T-50992",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-51267",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-51289",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination"
+          ]
+        },
+        {
+          "tote": "T-53995",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination"
+          ]
+        },
+        {
+          "tote": "T-58969",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert"
+          ]
+        },
+        {
+          "tote": "T-62700",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "fixed-page-orientation",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-63782",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": []
+        },
+        {
+          "tote": "T-63850",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-64275",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-64743",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-65904",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-67977",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": []
+        },
+        {
+          "tote": "T-68042",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation"
+          ]
+        },
+        {
+          "tote": "T-71167",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-72966",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-73984",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-75628",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-19"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon"
+          ]
+        },
+        {
+          "tote": "T-80137",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-insert"
+          ]
+        },
+        {
+          "tote": "T-80406",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": []
+        },
+        {
+          "tote": "T-80582",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": []
+        },
+        {
+          "tote": "T-85085",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-92645",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-79",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-92971",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-85"
+          },
+          "actual": null,
+          "carousel": "CT-63",
+          "families": [
+            "design-export",
+            "old-ribbon",
+            "fixed-page-orientation",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-93117",
+          "passed": false,
+          "expected": {
+            "status": "delivered",
+            "window": "R-32"
+          },
+          "actual": null,
+          "carousel": "CT-42",
+          "families": [
+            "fixed-page-orientation",
+            "survey-only",
+            "omit-termination",
+            "forget-storage",
+            "myopic"
+          ]
+        },
+        {
+          "tote": "T-94487",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "carousel": "CT-84",
+          "families": []
+        }
+      ],
+      "error": "planner exited 1: not implemented"
+    }
+  }
+}

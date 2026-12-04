@@ -1,0 +1,19 @@
+{
+  "id": "742d78fc-e99b-44b5-8b22-668552eb753f",
+  "task_name": "dusker-ai/royalty-statement-cutover",
+  "trial_name": "royalty-statement-cutover__FRB2tYb",
+  "task_checksum": "a05497e1d8e00332ac5c884b6567d360613e838457890e4b1fc574d8dfa39f32",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T06:07:39.893451Z",
+  "finished_at": "2026-11-22T06:08:05.840572Z",
+  "exception_type": null
+}

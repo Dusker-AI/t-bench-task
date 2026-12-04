@@ -1,0 +1,19 @@
+{
+  "id": "2895582b-7fdb-4f34-bfcf-9814d5dabbe9",
+  "task_name": "dusker-ai/customs-duty-cutover",
+  "trial_name": "customs-duty-cutover__ZoVS2Y5",
+  "task_checksum": "7371752ede6d89d5a7e039615be161435a064d9ff7ecb0021b5257d8c66da7a6",
+  "agent_info": {
+    "name": "nop",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "started_at": "2026-11-22T03:55:39.679246Z",
+  "finished_at": "2026-11-22T03:56:05.164190Z",
+  "exception_type": null
+}

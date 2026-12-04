@@ -1,0 +1,19 @@
+{
+  "id": "079999c5-2aad-4037-9cd9-a62690ca5881",
+  "task_name": "dusker-ai/archive-crate-returns",
+  "trial_name": "archive-crate-returns__iwByxsk",
+  "task_checksum": "5742fde35f5487d74c2f7802304703a5e485e20aa042c16655b7c28e5439ab70",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T08:59:30.977842Z",
+  "finished_at": "2026-11-22T09:00:30.003156Z",
+  "exception_type": null
+}

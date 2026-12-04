@@ -1,0 +1,1 @@
+Complete independent planner snapshot passed 223/223. Stopped remaining self-tests when version 1.4.2 replaced this revision.

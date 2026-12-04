@@ -1,0 +1,19 @@
+{
+  "id": "c49ba177-92d2-445d-995a-83dc2b900915",
+  "task_name": "dusker-ai/trade-deduction-cutover",
+  "trial_name": "trade-deduction-cutover__C4LrUKG",
+  "task_checksum": "8bc8da4c4359cc9719dd358c2ed8a3ac69c1d8bc0a1d8283686545ef34238412",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T10:53:56.919922Z",
+  "finished_at": "2026-11-22T10:54:25.400787Z",
+  "exception_type": null
+}

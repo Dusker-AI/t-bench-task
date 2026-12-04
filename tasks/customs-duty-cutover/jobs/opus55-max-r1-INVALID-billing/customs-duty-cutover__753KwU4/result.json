@@ -1,0 +1,22 @@
+{
+  "id": "470a64a5-93fa-45d5-ad78-6d018ecd7eb8",
+  "task_name": "dusker-ai/customs-duty-cutover",
+  "trial_name": "customs-duty-cutover__753KwU4",
+  "task_checksum": "4cac4ddca953ee1ffb255d762c948e23718ac457fff8eda53d3b9a0a8bd5a056",
+  "agent_info": {
+    "name": "claude-code",
+    "version": "2.1.284",
+    "model_info": {
+      "name": "claude-opus-5-5",
+      "provider": "anthropic"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "started_at": "2026-11-22T04:25:45.993567Z",
+  "finished_at": "2026-11-22T04:43:54.909536Z",
+  "exception_type": "NonZeroAgentExitCodeError"
+}

@@ -1,0 +1,824 @@
+{
+  "summary": {
+    "passed": true,
+    "test_cases": 188,
+    "test_cases_passed": 188
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 8,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-2132989BD",
+          "passed": true
+        },
+        {
+          "spot": "P-30A2FB53C",
+          "passed": true
+        },
+        {
+          "spot": "P-313C5FD88",
+          "passed": true
+        },
+        {
+          "spot": "P-49D34F94C",
+          "passed": true
+        },
+        {
+          "spot": "P-6153A275C",
+          "passed": true
+        },
+        {
+          "spot": "P-BBBC1C32D",
+          "passed": true
+        },
+        {
+          "spot": "P-C1891E474",
+          "passed": true
+        },
+        {
+          "spot": "P-E53B165A3",
+          "passed": true
+        }
+      ]
+    },
+    "rainbreak": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-116CB851C",
+          "passed": true
+        },
+        {
+          "spot": "P-11BE0F990",
+          "passed": true
+        },
+        {
+          "spot": "P-1F835E08B",
+          "passed": true
+        },
+        {
+          "spot": "P-25378B580",
+          "passed": true
+        },
+        {
+          "spot": "P-328DF6896",
+          "passed": true
+        },
+        {
+          "spot": "P-3497F1578",
+          "passed": true
+        },
+        {
+          "spot": "P-3CD22A8A6",
+          "passed": true
+        },
+        {
+          "spot": "P-4CF96A805",
+          "passed": true
+        },
+        {
+          "spot": "P-4F583DB3A",
+          "passed": true
+        },
+        {
+          "spot": "P-57580F17C",
+          "passed": true
+        },
+        {
+          "spot": "P-582D893A1",
+          "passed": true
+        },
+        {
+          "spot": "P-5D2D65BAD",
+          "passed": true
+        },
+        {
+          "spot": "P-6959E0D60",
+          "passed": true
+        },
+        {
+          "spot": "P-69CE8CB9E",
+          "passed": true
+        },
+        {
+          "spot": "P-6EDD7F93D",
+          "passed": true
+        },
+        {
+          "spot": "P-6F899AF4B",
+          "passed": true
+        },
+        {
+          "spot": "P-701DE6CBC",
+          "passed": true
+        },
+        {
+          "spot": "P-7D209A57C",
+          "passed": true
+        },
+        {
+          "spot": "P-837E438D9",
+          "passed": true
+        },
+        {
+          "spot": "P-86C784BB1",
+          "passed": true
+        },
+        {
+          "spot": "P-883211024",
+          "passed": true
+        },
+        {
+          "spot": "P-A55790EFC",
+          "passed": true
+        },
+        {
+          "spot": "P-AE676E642",
+          "passed": true
+        },
+        {
+          "spot": "P-BBD6673C3",
+          "passed": true
+        },
+        {
+          "spot": "P-C6E53492A",
+          "passed": true
+        },
+        {
+          "spot": "P-CC0BFFA44",
+          "passed": true
+        },
+        {
+          "spot": "P-CCD5F1D26",
+          "passed": true
+        },
+        {
+          "spot": "P-D7BF83C19",
+          "passed": true
+        },
+        {
+          "spot": "P-E7D632EE6",
+          "passed": true
+        },
+        {
+          "spot": "P-FAAB17EBB",
+          "passed": true
+        }
+      ]
+    },
+    "lunchtime": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-01AADC9EA",
+          "passed": true
+        },
+        {
+          "spot": "P-04A75F5C2",
+          "passed": true
+        },
+        {
+          "spot": "P-0EC1C484F",
+          "passed": true
+        },
+        {
+          "spot": "P-1A8B3C23D",
+          "passed": true
+        },
+        {
+          "spot": "P-2815F0DCB",
+          "passed": true
+        },
+        {
+          "spot": "P-2AF58E55D",
+          "passed": true
+        },
+        {
+          "spot": "P-2C636B37B",
+          "passed": true
+        },
+        {
+          "spot": "P-3966C581E",
+          "passed": true
+        },
+        {
+          "spot": "P-3C96C11CF",
+          "passed": true
+        },
+        {
+          "spot": "P-44F580A03",
+          "passed": true
+        },
+        {
+          "spot": "P-4C0CC1767",
+          "passed": true
+        },
+        {
+          "spot": "P-57CEECE70",
+          "passed": true
+        },
+        {
+          "spot": "P-5C3A9F643",
+          "passed": true
+        },
+        {
+          "spot": "P-5D00E4F3D",
+          "passed": true
+        },
+        {
+          "spot": "P-6A106B4AB",
+          "passed": true
+        },
+        {
+          "spot": "P-6E5F82D37",
+          "passed": true
+        },
+        {
+          "spot": "P-788A0D9F1",
+          "passed": true
+        },
+        {
+          "spot": "P-80D4BA30B",
+          "passed": true
+        },
+        {
+          "spot": "P-926010B9E",
+          "passed": true
+        },
+        {
+          "spot": "P-967333AB7",
+          "passed": true
+        },
+        {
+          "spot": "P-AC99BEB04",
+          "passed": true
+        },
+        {
+          "spot": "P-AD8F79853",
+          "passed": true
+        },
+        {
+          "spot": "P-B59DEDCA0",
+          "passed": true
+        },
+        {
+          "spot": "P-B9861993C",
+          "passed": true
+        },
+        {
+          "spot": "P-C780C578E",
+          "passed": true
+        },
+        {
+          "spot": "P-D331F0AD4",
+          "passed": true
+        },
+        {
+          "spot": "P-D47B5F905",
+          "passed": true
+        },
+        {
+          "spot": "P-DAB8A0946",
+          "passed": true
+        },
+        {
+          "spot": "P-E3621D9D0",
+          "passed": true
+        },
+        {
+          "spot": "P-EB0EF8415",
+          "passed": true
+        }
+      ]
+    },
+    "markets": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-03C673AB5",
+          "passed": true
+        },
+        {
+          "spot": "P-0BB3CF3F0",
+          "passed": true
+        },
+        {
+          "spot": "P-157596255",
+          "passed": true
+        },
+        {
+          "spot": "P-15AAECED5",
+          "passed": true
+        },
+        {
+          "spot": "P-21B4F0FAA",
+          "passed": true
+        },
+        {
+          "spot": "P-21ED43D60",
+          "passed": true
+        },
+        {
+          "spot": "P-25087BE6C",
+          "passed": true
+        },
+        {
+          "spot": "P-316608FAD",
+          "passed": true
+        },
+        {
+          "spot": "P-5745547F3",
+          "passed": true
+        },
+        {
+          "spot": "P-5ADEEEF57",
+          "passed": true
+        },
+        {
+          "spot": "P-602F918C4",
+          "passed": true
+        },
+        {
+          "spot": "P-6D5F89250",
+          "passed": true
+        },
+        {
+          "spot": "P-8FE3C1C6E",
+          "passed": true
+        },
+        {
+          "spot": "P-94158B6B9",
+          "passed": true
+        },
+        {
+          "spot": "P-94D5BF2FA",
+          "passed": true
+        },
+        {
+          "spot": "P-987A44654",
+          "passed": true
+        },
+        {
+          "spot": "P-9A2E9A2B4",
+          "passed": true
+        },
+        {
+          "spot": "P-A269DA146",
+          "passed": true
+        },
+        {
+          "spot": "P-B5271C24B",
+          "passed": true
+        },
+        {
+          "spot": "P-BE4C35717",
+          "passed": true
+        },
+        {
+          "spot": "P-C815F5A88",
+          "passed": true
+        },
+        {
+          "spot": "P-D51CEEBAE",
+          "passed": true
+        },
+        {
+          "spot": "P-DCE1CDF44",
+          "passed": true
+        },
+        {
+          "spot": "P-DD1405FEB",
+          "passed": true
+        },
+        {
+          "spot": "P-DD67EC6C9",
+          "passed": true
+        },
+        {
+          "spot": "P-E412ECDA1",
+          "passed": true
+        },
+        {
+          "spot": "P-E94C9B0E7",
+          "passed": true
+        },
+        {
+          "spot": "P-E9EE0874C",
+          "passed": true
+        },
+        {
+          "spot": "P-F69E8A522",
+          "passed": true
+        },
+        {
+          "spot": "P-FAA735709",
+          "passed": true
+        }
+      ]
+    },
+    "relays": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-0922CF1F4",
+          "passed": true
+        },
+        {
+          "spot": "P-1ABA95970",
+          "passed": true
+        },
+        {
+          "spot": "P-257902033",
+          "passed": true
+        },
+        {
+          "spot": "P-2F08C48C9",
+          "passed": true
+        },
+        {
+          "spot": "P-3278D5A02",
+          "passed": true
+        },
+        {
+          "spot": "P-392922381",
+          "passed": true
+        },
+        {
+          "spot": "P-3D7AF1F14",
+          "passed": true
+        },
+        {
+          "spot": "P-45E5AFEDF",
+          "passed": true
+        },
+        {
+          "spot": "P-48B5B82F0",
+          "passed": true
+        },
+        {
+          "spot": "P-48E395775",
+          "passed": true
+        },
+        {
+          "spot": "P-4CA61D976",
+          "passed": true
+        },
+        {
+          "spot": "P-4E3E8168F",
+          "passed": true
+        },
+        {
+          "spot": "P-4E7853FE3",
+          "passed": true
+        },
+        {
+          "spot": "P-52290FEA5",
+          "passed": true
+        },
+        {
+          "spot": "P-54A376A6E",
+          "passed": true
+        },
+        {
+          "spot": "P-62DAA33C1",
+          "passed": true
+        },
+        {
+          "spot": "P-7480913E2",
+          "passed": true
+        },
+        {
+          "spot": "P-7DD8468F8",
+          "passed": true
+        },
+        {
+          "spot": "P-813A73B34",
+          "passed": true
+        },
+        {
+          "spot": "P-898E96CBD",
+          "passed": true
+        },
+        {
+          "spot": "P-94CB4E3A8",
+          "passed": true
+        },
+        {
+          "spot": "P-9AFD204ED",
+          "passed": true
+        },
+        {
+          "spot": "P-A44AD26B1",
+          "passed": true
+        },
+        {
+          "spot": "P-A5F9FC9D8",
+          "passed": true
+        },
+        {
+          "spot": "P-A9AEEB7C6",
+          "passed": true
+        },
+        {
+          "spot": "P-B8071DD2D",
+          "passed": true
+        },
+        {
+          "spot": "P-BC6A7367D",
+          "passed": true
+        },
+        {
+          "spot": "P-C59FBC99C",
+          "passed": true
+        },
+        {
+          "spot": "P-EE71516F1",
+          "passed": true
+        },
+        {
+          "spot": "P-F72432C77",
+          "passed": true
+        }
+      ]
+    },
+    "matinee": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-0971967EB",
+          "passed": true
+        },
+        {
+          "spot": "P-0EC15C7C3",
+          "passed": true
+        },
+        {
+          "spot": "P-10C7BF079",
+          "passed": true
+        },
+        {
+          "spot": "P-123576009",
+          "passed": true
+        },
+        {
+          "spot": "P-276371A36",
+          "passed": true
+        },
+        {
+          "spot": "P-288AB32CD",
+          "passed": true
+        },
+        {
+          "spot": "P-299950144",
+          "passed": true
+        },
+        {
+          "spot": "P-2B7FB3FD8",
+          "passed": true
+        },
+        {
+          "spot": "P-493193033",
+          "passed": true
+        },
+        {
+          "spot": "P-5F5647C45",
+          "passed": true
+        },
+        {
+          "spot": "P-6A023B238",
+          "passed": true
+        },
+        {
+          "spot": "P-70F5D6B15",
+          "passed": true
+        },
+        {
+          "spot": "P-7A8A62F2D",
+          "passed": true
+        },
+        {
+          "spot": "P-82D4B559A",
+          "passed": true
+        },
+        {
+          "spot": "P-8BCDE78A1",
+          "passed": true
+        },
+        {
+          "spot": "P-8C09E34ED",
+          "passed": true
+        },
+        {
+          "spot": "P-8F2423686",
+          "passed": true
+        },
+        {
+          "spot": "P-9A23FCDEE",
+          "passed": true
+        },
+        {
+          "spot": "P-A301110F8",
+          "passed": true
+        },
+        {
+          "spot": "P-A44562EDA",
+          "passed": true
+        },
+        {
+          "spot": "P-B52EC6486",
+          "passed": true
+        },
+        {
+          "spot": "P-BE1997A32",
+          "passed": true
+        },
+        {
+          "spot": "P-C50E433B8",
+          "passed": true
+        },
+        {
+          "spot": "P-D815BE04C",
+          "passed": true
+        },
+        {
+          "spot": "P-DD2A37D5A",
+          "passed": true
+        },
+        {
+          "spot": "P-E5CE01540",
+          "passed": true
+        },
+        {
+          "spot": "P-E73EFC85C",
+          "passed": true
+        },
+        {
+          "spot": "P-F0DA8BEB6",
+          "passed": true
+        },
+        {
+          "spot": "P-F2936B9C3",
+          "passed": true
+        },
+        {
+          "spot": "P-F86478A83",
+          "passed": true
+        }
+      ]
+    },
+    "overnight": {
+      "test_cases": 30,
+      "test_cases_passed": 30,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_incident": {},
+      "cases": [
+        {
+          "spot": "P-02A309D3D",
+          "passed": true
+        },
+        {
+          "spot": "P-049A65D5A",
+          "passed": true
+        },
+        {
+          "spot": "P-05D3D4E08",
+          "passed": true
+        },
+        {
+          "spot": "P-12ED60646",
+          "passed": true
+        },
+        {
+          "spot": "P-141AFA348",
+          "passed": true
+        },
+        {
+          "spot": "P-1B33712ED",
+          "passed": true
+        },
+        {
+          "spot": "P-1C2DF3E33",
+          "passed": true
+        },
+        {
+          "spot": "P-1F1E28ED2",
+          "passed": true
+        },
+        {
+          "spot": "P-33E43AC72",
+          "passed": true
+        },
+        {
+          "spot": "P-40B2E78FD",
+          "passed": true
+        },
+        {
+          "spot": "P-4417A685E",
+          "passed": true
+        },
+        {
+          "spot": "P-46A26F9C7",
+          "passed": true
+        },
+        {
+          "spot": "P-5114446D1",
+          "passed": true
+        },
+        {
+          "spot": "P-564B289AA",
+          "passed": true
+        },
+        {
+          "spot": "P-5ED86790C",
+          "passed": true
+        },
+        {
+          "spot": "P-61BDE45AE",
+          "passed": true
+        },
+        {
+          "spot": "P-67F2AFAC2",
+          "passed": true
+        },
+        {
+          "spot": "P-6F6861B81",
+          "passed": true
+        },
+        {
+          "spot": "P-70B09DBE1",
+          "passed": true
+        },
+        {
+          "spot": "P-843C0A7D9",
+          "passed": true
+        },
+        {
+          "spot": "P-A23DA9A41",
+          "passed": true
+        },
+        {
+          "spot": "P-AD4D963FE",
+          "passed": true
+        },
+        {
+          "spot": "P-CAF621C3A",
+          "passed": true
+        },
+        {
+          "spot": "P-DA358C2D0",
+          "passed": true
+        },
+        {
+          "spot": "P-DAF4537DE",
+          "passed": true
+        },
+        {
+          "spot": "P-DCA2E532D",
+          "passed": true
+        },
+        {
+          "spot": "P-E84218EE8",
+          "passed": true
+        },
+        {
+          "spot": "P-EA87A067A",
+          "passed": true
+        },
+        {
+          "spot": "P-EAB3DE67E",
+          "passed": true
+        },
+        {
+          "spot": "P-EE9B7CF01",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

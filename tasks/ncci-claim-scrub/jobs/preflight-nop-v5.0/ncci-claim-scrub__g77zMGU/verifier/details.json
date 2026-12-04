@@ -1,0 +1,33 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": false,
+   "expected_rows": 216,
+   "error": "editor exited 1: editor: not implemented\n"
+  },
+  "hidden_mke": {
+   "passed": false,
+   "expected_rows": 239,
+   "error": "editor exited 1: editor: not implemented\n"
+  },
+  "hidden_ind": {
+   "passed": false,
+   "expected_rows": 232,
+   "error": "editor exited 1: editor: not implemented\n"
+  },
+  "hidden_stl": {
+   "passed": false,
+   "expected_rows": 240,
+   "error": "editor exited 1: editor: not implemented\n"
+  }
+ },
+ "summary": {
+  "passed": false,
+  "mismatches_by_case_family": {
+   "visible:editor-failed": 1,
+   "hidden_mke:editor-failed": 1,
+   "hidden_ind:editor-failed": 1,
+   "hidden_stl:editor-failed": 1
+  }
+ }
+}

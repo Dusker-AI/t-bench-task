@@ -1,0 +1,18 @@
+{
+  "id": "3c5d1f0b-644e-41ad-ae29-78bbf8974d2e",
+  "task_name": "dusker-ai/ncci-claim-scrub",
+  "trial_name": "ncci-claim-scrub__gJx3SPd",
+  "task_checksum": "2a5d2a17d71b5a0698f5c118f57308304703f045bb719c72296df8ae46ca0ef3",
+  "agent_info": {
+    "name": "claude-code",
+    "version": "2.1.284",
+    "model_info": {
+      "name": "claude-opus-5-5",
+      "provider": "anthropic"
+    }
+  },
+  "verifier_result": null,
+  "started_at": "2026-11-21T07:18:02.603250Z",
+  "finished_at": "2026-11-21T07:24:22.632316Z",
+  "exception_type": "AgentSetupTimeoutError"
+}

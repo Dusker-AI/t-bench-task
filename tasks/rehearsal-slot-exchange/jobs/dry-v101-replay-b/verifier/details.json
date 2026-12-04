@@ -1,0 +1,824 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 152,
+    "test_cases_passed": 138
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 8,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_program": {},
+      "cases": [
+        {
+          "booking": "B-2A9B5A63B2",
+          "passed": true
+        },
+        {
+          "booking": "B-3371F07681",
+          "passed": true
+        },
+        {
+          "booking": "B-3A5DCEA1B4",
+          "passed": true
+        },
+        {
+          "booking": "B-6770A2B7F2",
+          "passed": true
+        },
+        {
+          "booking": "B-79184D3B6E",
+          "passed": true
+        },
+        {
+          "booking": "B-A0405A2D12",
+          "passed": true
+        },
+        {
+          "booking": "B-CEF1A643F3",
+          "passed": true
+        },
+        {
+          "booking": "B-D5A77FF28D",
+          "passed": true
+        }
+      ]
+    },
+    "borrowed-studio": {
+      "test_cases": 24,
+      "test_cases_passed": 24,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_program": {},
+      "cases": [
+        {
+          "booking": "B-0BD844058E",
+          "passed": true
+        },
+        {
+          "booking": "B-0C0DAF66AC",
+          "passed": true
+        },
+        {
+          "booking": "B-1C40FB80F2",
+          "passed": true
+        },
+        {
+          "booking": "B-1CC0A178B9",
+          "passed": true
+        },
+        {
+          "booking": "B-397FD4683F",
+          "passed": true
+        },
+        {
+          "booking": "B-3E2BE314B9",
+          "passed": true
+        },
+        {
+          "booking": "B-569017CEC2",
+          "passed": true
+        },
+        {
+          "booking": "B-621B412844",
+          "passed": true
+        },
+        {
+          "booking": "B-68D49C4A58",
+          "passed": true
+        },
+        {
+          "booking": "B-82D42B6A5F",
+          "passed": true
+        },
+        {
+          "booking": "B-9159AC4F19",
+          "passed": true
+        },
+        {
+          "booking": "B-AEE623CC3E",
+          "passed": true
+        },
+        {
+          "booking": "B-B9E4B3CC41",
+          "passed": true
+        },
+        {
+          "booking": "B-C61A9B506F",
+          "passed": true
+        },
+        {
+          "booking": "B-D3433E0C9A",
+          "passed": true
+        },
+        {
+          "booking": "B-D47810FDB6",
+          "passed": true
+        },
+        {
+          "booking": "B-D7B5D02811",
+          "passed": true
+        },
+        {
+          "booking": "B-E619E9C49C",
+          "passed": true
+        },
+        {
+          "booking": "B-F030DFA6DA",
+          "passed": true
+        },
+        {
+          "booking": "B-F60B2EA5B3",
+          "passed": true
+        },
+        {
+          "booking": "B-F799A9F7F4",
+          "passed": true
+        },
+        {
+          "booking": "B-FB69BE30C1",
+          "passed": true
+        },
+        {
+          "booking": "B-FC0BAC5AE6",
+          "passed": true
+        },
+        {
+          "booking": "B-FE5A70DFF9",
+          "passed": true
+        }
+      ]
+    },
+    "first-call": {
+      "test_cases": 24,
+      "test_cases_passed": 16,
+      "test_cases_failed": 8,
+      "mismatches_by_family": {
+        "first": 2,
+        "earlier": 1,
+        "any": 3,
+        "later": 2
+      },
+      "mismatches_by_program": {
+        "P-C8E460A0BC": 4,
+        "P-E5B9E91D29": 4
+      },
+      "cases": [
+        {
+          "booking": "B-0B9686AE06",
+          "passed": true
+        },
+        {
+          "booking": "B-17952126E0",
+          "passed": true
+        },
+        {
+          "booking": "B-1BB6DFEE51",
+          "passed": true
+        },
+        {
+          "booking": "B-2ED0DC9FC0",
+          "passed": false,
+          "expected": {
+            "slot": "S-F489BDC0B6"
+          },
+          "actual": {
+            "slot": "S-3C56001F58",
+            "proof": "R-F4AA77C7EF"
+          },
+          "program": "P-C8E460A0BC",
+          "family": "first"
+        },
+        {
+          "booking": "B-315BE9A323",
+          "passed": true
+        },
+        {
+          "booking": "B-37A825314E",
+          "passed": true
+        },
+        {
+          "booking": "B-3B2015DD68",
+          "passed": true
+        },
+        {
+          "booking": "B-3D64BE4616",
+          "passed": true
+        },
+        {
+          "booking": "B-3D9ED31846",
+          "passed": true
+        },
+        {
+          "booking": "B-5411B25349",
+          "passed": false,
+          "expected": {
+            "proof": "R-41D1B5EAD4",
+            "slot": "S-2AD851C6AE"
+          },
+          "actual": {
+            "slot": "S-891978F8BB"
+          },
+          "program": "P-C8E460A0BC",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-7309DFA081",
+          "passed": false,
+          "expected": {
+            "proof": "R-7F6D31CC8B",
+            "slot": "S-13D89E7279"
+          },
+          "actual": {
+            "slot": "S-11392F6774",
+            "proof": "R-7F6D31CC8B"
+          },
+          "program": "P-E5B9E91D29",
+          "family": "any"
+        },
+        {
+          "booking": "B-7471C83AFB",
+          "passed": true
+        },
+        {
+          "booking": "B-7984B061C9",
+          "passed": false,
+          "expected": {
+            "proof": "R-E955F39F55",
+            "slot": "S-57F7D896AD"
+          },
+          "actual": {
+            "slot": "S-59B2257BFB"
+          },
+          "program": "P-E5B9E91D29",
+          "family": "any"
+        },
+        {
+          "booking": "B-8DEFC2CBF8",
+          "passed": false,
+          "expected": {
+            "proof": "R-DC0BEB0888",
+            "slot": "S-B52716821E"
+          },
+          "actual": {
+            "slot": "S-13D89E7279"
+          },
+          "program": "P-E5B9E91D29",
+          "family": "later"
+        },
+        {
+          "booking": "B-9C9A8D01E8",
+          "passed": true
+        },
+        {
+          "booking": "B-9E1377AB3F",
+          "passed": true
+        },
+        {
+          "booking": "B-AAAC26B9D8",
+          "passed": true
+        },
+        {
+          "booking": "B-CB98F6010A",
+          "passed": true
+        },
+        {
+          "booking": "B-D93C0749BA",
+          "passed": false,
+          "expected": {
+            "proof": "R-1A1963D4F6",
+            "slot": "S-3C56001F58"
+          },
+          "actual": {
+            "slot": "S-E90315BA0D"
+          },
+          "program": "P-C8E460A0BC",
+          "family": "later"
+        },
+        {
+          "booking": "B-E1B09D091A",
+          "passed": true
+        },
+        {
+          "booking": "B-E74F5A8B62",
+          "passed": false,
+          "expected": {
+            "proof": "R-A939D2A368",
+            "slot": "S-E90315BA0D"
+          },
+          "actual": {
+            "slot": "S-AB96E0DBB2",
+            "proof": "R-A939D2A368"
+          },
+          "program": "P-C8E460A0BC",
+          "family": "any"
+        },
+        {
+          "booking": "B-E92F509A47",
+          "passed": false,
+          "expected": {
+            "slot": "S-D8042447F8"
+          },
+          "actual": {
+            "slot": "S-B52716821E",
+            "proof": "R-CBC6ED7970"
+          },
+          "program": "P-E5B9E91D29",
+          "family": "first"
+        },
+        {
+          "booking": "B-F278A7F5E9",
+          "passed": true
+        },
+        {
+          "booking": "B-F784741E12",
+          "passed": true
+        }
+      ]
+    },
+    "paper-handoff": {
+      "test_cases": 24,
+      "test_cases_passed": 24,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_program": {},
+      "cases": [
+        {
+          "booking": "B-0126E7661B",
+          "passed": true
+        },
+        {
+          "booking": "B-07BE304430",
+          "passed": true
+        },
+        {
+          "booking": "B-1DA578663A",
+          "passed": true
+        },
+        {
+          "booking": "B-1FB1EE353F",
+          "passed": true
+        },
+        {
+          "booking": "B-232DEC7264",
+          "passed": true
+        },
+        {
+          "booking": "B-232F3AD6D2",
+          "passed": true
+        },
+        {
+          "booking": "B-27429B9C0D",
+          "passed": true
+        },
+        {
+          "booking": "B-35DCD47920",
+          "passed": true
+        },
+        {
+          "booking": "B-42D7B8C261",
+          "passed": true
+        },
+        {
+          "booking": "B-4787E2903C",
+          "passed": true
+        },
+        {
+          "booking": "B-50BB38E516",
+          "passed": true
+        },
+        {
+          "booking": "B-5274BCA890",
+          "passed": true
+        },
+        {
+          "booking": "B-5D17830FC7",
+          "passed": true
+        },
+        {
+          "booking": "B-6AD6FA602B",
+          "passed": true
+        },
+        {
+          "booking": "B-856D6DB691",
+          "passed": true
+        },
+        {
+          "booking": "B-A4334B876A",
+          "passed": true
+        },
+        {
+          "booking": "B-A747040A3F",
+          "passed": true
+        },
+        {
+          "booking": "B-A9C3ADD794",
+          "passed": true
+        },
+        {
+          "booking": "B-D6431D5C83",
+          "passed": true
+        },
+        {
+          "booking": "B-D8E3A6026F",
+          "passed": true
+        },
+        {
+          "booking": "B-DB2289B7F2",
+          "passed": true
+        },
+        {
+          "booking": "B-EB7577DCE3",
+          "passed": true
+        },
+        {
+          "booking": "B-EBDE125F09",
+          "passed": true
+        },
+        {
+          "booking": "B-F0B4F85236",
+          "passed": true
+        }
+      ]
+    },
+    "piano-call": {
+      "test_cases": 24,
+      "test_cases_passed": 24,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_program": {},
+      "cases": [
+        {
+          "booking": "B-04F8B5880B",
+          "passed": true
+        },
+        {
+          "booking": "B-1027D89FE6",
+          "passed": true
+        },
+        {
+          "booking": "B-14D93AA0D8",
+          "passed": true
+        },
+        {
+          "booking": "B-19D6BCB615",
+          "passed": true
+        },
+        {
+          "booking": "B-2ACC4CA6C7",
+          "passed": true
+        },
+        {
+          "booking": "B-2E7CBFF924",
+          "passed": true
+        },
+        {
+          "booking": "B-341FFB6917",
+          "passed": true
+        },
+        {
+          "booking": "B-38D457E8E2",
+          "passed": true
+        },
+        {
+          "booking": "B-459F97A5D1",
+          "passed": true
+        },
+        {
+          "booking": "B-4A57D8E876",
+          "passed": true
+        },
+        {
+          "booking": "B-60923175AA",
+          "passed": true
+        },
+        {
+          "booking": "B-6611B84DB0",
+          "passed": true
+        },
+        {
+          "booking": "B-676445CAE4",
+          "passed": true
+        },
+        {
+          "booking": "B-73071F27BF",
+          "passed": true
+        },
+        {
+          "booking": "B-7A32F6978A",
+          "passed": true
+        },
+        {
+          "booking": "B-879CE03185",
+          "passed": true
+        },
+        {
+          "booking": "B-91AE4D3EB9",
+          "passed": true
+        },
+        {
+          "booking": "B-946019019F",
+          "passed": true
+        },
+        {
+          "booking": "B-971085398B",
+          "passed": true
+        },
+        {
+          "booking": "B-BE5D02D7BE",
+          "passed": true
+        },
+        {
+          "booking": "B-C234AEFDF1",
+          "passed": true
+        },
+        {
+          "booking": "B-D04D676D29",
+          "passed": true
+        },
+        {
+          "booking": "B-FF92FDFB7D",
+          "passed": true
+        },
+        {
+          "booking": "B-FF93D9931D",
+          "passed": true
+        }
+      ]
+    },
+    "late-change": {
+      "test_cases": 24,
+      "test_cases_passed": 24,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_program": {},
+      "cases": [
+        {
+          "booking": "B-01641A43D0",
+          "passed": true
+        },
+        {
+          "booking": "B-2A79D2B1C5",
+          "passed": true
+        },
+        {
+          "booking": "B-48B216CF62",
+          "passed": true
+        },
+        {
+          "booking": "B-530AB36835",
+          "passed": true
+        },
+        {
+          "booking": "B-554752928E",
+          "passed": true
+        },
+        {
+          "booking": "B-593D7EA98C",
+          "passed": true
+        },
+        {
+          "booking": "B-5DC82E9E0E",
+          "passed": true
+        },
+        {
+          "booking": "B-6D4A4B0C9C",
+          "passed": true
+        },
+        {
+          "booking": "B-77CD6209DD",
+          "passed": true
+        },
+        {
+          "booking": "B-7A72D4CBA2",
+          "passed": true
+        },
+        {
+          "booking": "B-7BF271FBE8",
+          "passed": true
+        },
+        {
+          "booking": "B-8D26EE4C8B",
+          "passed": true
+        },
+        {
+          "booking": "B-977F36BD59",
+          "passed": true
+        },
+        {
+          "booking": "B-98D0B5AAA6",
+          "passed": true
+        },
+        {
+          "booking": "B-A3FB45571C",
+          "passed": true
+        },
+        {
+          "booking": "B-B14C280723",
+          "passed": true
+        },
+        {
+          "booking": "B-C014FBF9F3",
+          "passed": true
+        },
+        {
+          "booking": "B-D4556716D0",
+          "passed": true
+        },
+        {
+          "booking": "B-DEDA031DA7",
+          "passed": true
+        },
+        {
+          "booking": "B-E500273C0A",
+          "passed": true
+        },
+        {
+          "booking": "B-E64FA75582",
+          "passed": true
+        },
+        {
+          "booking": "B-F0911E5637",
+          "passed": true
+        },
+        {
+          "booking": "B-F6887EE9E3",
+          "passed": true
+        },
+        {
+          "booking": "B-FA2DA2C1C7",
+          "passed": true
+        }
+      ]
+    },
+    "public-reading": {
+      "test_cases": 24,
+      "test_cases_passed": 18,
+      "test_cases_failed": 6,
+      "mismatches_by_family": {
+        "any": 2,
+        "soundcheck": 1,
+        "later": 1,
+        "earlier": 1,
+        "first": 1
+      },
+      "mismatches_by_program": {
+        "P-A7E9EDE1E8": 6
+      },
+      "cases": [
+        {
+          "booking": "B-00517287A5",
+          "passed": false,
+          "expected": {
+            "proof": "R-6EB2840678",
+            "slot": "S-6167799145"
+          },
+          "actual": {
+            "slot": "S-353E663B71"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "any"
+        },
+        {
+          "booking": "B-15928A0EC2",
+          "passed": true
+        },
+        {
+          "booking": "B-862C091ED5",
+          "passed": true
+        },
+        {
+          "booking": "B-8BC60FB27B",
+          "passed": false,
+          "expected": {
+            "proof": "R-B308D36824",
+            "slot": "S-353E663B71"
+          },
+          "actual": {
+            "slot": "S-B56FDD9906"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-9A1BE6D0B6",
+          "passed": true
+        },
+        {
+          "booking": "B-AB3A58DDC6",
+          "passed": true
+        },
+        {
+          "booking": "B-BA3FABB622",
+          "passed": false,
+          "expected": {
+            "proof": "R-A122700A38",
+            "slot": "S-07A295284A"
+          },
+          "actual": {
+            "slot": "S-6167799145"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "later"
+        },
+        {
+          "booking": "B-CAE7F79A38",
+          "passed": false,
+          "expected": {
+            "slot": "S-8615A65135"
+          },
+          "actual": {
+            "slot": "S-99BE83B29F",
+            "proof": "R-C70F578CB8"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-CBC2449733",
+          "passed": true
+        },
+        {
+          "booking": "B-CEC61E7D1A",
+          "passed": true
+        },
+        {
+          "booking": "B-CEF555CF7B",
+          "passed": true
+        },
+        {
+          "booking": "B-CF56BC9023",
+          "passed": true
+        },
+        {
+          "booking": "B-D0CB9277D5",
+          "passed": true
+        },
+        {
+          "booking": "B-D4991F4BDD",
+          "passed": true
+        },
+        {
+          "booking": "B-D960B0A3FD",
+          "passed": true
+        },
+        {
+          "booking": "B-D9ED3BA06B",
+          "passed": true
+        },
+        {
+          "booking": "B-DA5427CCBD",
+          "passed": true
+        },
+        {
+          "booking": "B-DECE1E9B49",
+          "passed": true
+        },
+        {
+          "booking": "B-E17F4F70D0",
+          "passed": true
+        },
+        {
+          "booking": "B-E18212E9B2",
+          "passed": true
+        },
+        {
+          "booking": "B-E1B3E35D7C",
+          "passed": true
+        },
+        {
+          "booking": "B-E1FB2B2398",
+          "passed": true
+        },
+        {
+          "booking": "B-E97F2FDF71",
+          "passed": false,
+          "expected": {
+            "proof": "R-BB3F07C7F1",
+            "slot": "S-99BE83B29F"
+          },
+          "actual": {
+            "slot": "S-07A295284A"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "first"
+        },
+        {
+          "booking": "B-FFDAF60688",
+          "passed": false,
+          "expected": {
+            "slot": "S-6BCB7ACD69"
+          },
+          "actual": {
+            "slot": "S-8615A65135",
+            "proof": "R-43578F8323"
+          },
+          "program": "P-A7E9EDE1E8",
+          "family": "any"
+        }
+      ]
+    }
+  }
+}

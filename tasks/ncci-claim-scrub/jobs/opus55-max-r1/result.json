@@ -1,0 +1,47 @@
+{
+  "id": "5ad77135-2b6f-4bdb-abde-11a7db2cec00",
+  "started_at": "2026-11-21T12:48:01.196425",
+  "updated_at": "2026-11-21T12:54:25.035679",
+  "finished_at": "2026-11-21T12:54:25.035679",
+  "n_total_trials": 5,
+  "stats": {
+    "n_completed_trials": 5,
+    "n_errored_trials": 5,
+    "n_running_trials": 0,
+    "n_pending_trials": 0,
+    "n_cancelled_trials": 0,
+    "n_retries": 0,
+    "evals": {
+      "claude-code__claude-opus-5-5__adhoc": {
+        "n_trials": 0,
+        "n_errors": 5,
+        "metrics": [
+          {
+            "mean": 0.0
+          }
+        ],
+        "pass_at_k": {
+          "2": 0.0,
+          "4": 0.0,
+          "5": 0.0
+        },
+        "reward_stats": {},
+        "exception_stats": {
+          "AgentSetupTimeoutError": [
+            "ncci-claim-scrub__VAnueuA",
+            "ncci-claim-scrub__gJx3SPd",
+            "ncci-claim-scrub__L8ycpSA",
+            "ncci-claim-scrub__HS3eCA9",
+            "ncci-claim-scrub__iexf8pG"
+          ]
+        }
+      }
+    },
+    "n_input_tokens": null,
+    "n_cache_tokens": null,
+    "n_output_tokens": null,
+    "cost_usd": null
+  },
+  "measurement_status": "invalid",
+  "reason": "All five attempts timed out during agent setup."
+}

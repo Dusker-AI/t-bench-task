@@ -1,0 +1,2711 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 188,
+    "test_cases_passed": 103
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 8,
+      "test_cases_failed": 0,
+      "mismatches_by_family": {},
+      "mismatches_by_batch": {},
+      "cases": [
+        {
+          "crate": "C-156650",
+          "passed": true
+        },
+        {
+          "crate": "C-239915",
+          "passed": true
+        },
+        {
+          "crate": "C-309914",
+          "passed": true
+        },
+        {
+          "crate": "C-380161",
+          "passed": true
+        },
+        {
+          "crate": "C-465119",
+          "passed": true
+        },
+        {
+          "crate": "C-653014",
+          "passed": true
+        },
+        {
+          "crate": "C-739417",
+          "passed": true
+        },
+        {
+          "crate": "C-752670",
+          "passed": true
+        }
+      ]
+    },
+    "matinee": {
+      "test_cases": 30,
+      "test_cases_passed": 18,
+      "test_cases_failed": 12,
+      "mismatches_by_family": {
+        "signed-means-completed": 7,
+        "one-signed-account": 7,
+        "trust-newest-preview": 12,
+        "paperwork-is-custody": 5,
+        "reject-compound-accounts": 12,
+        "cite-extra-previews": 12,
+        "ignore-corrections": 7,
+        "trust-preview-attempt": 5,
+        "allow-post-transfer-reseal": 3,
+        "allow-return-to-packing": 2,
+        "reset-rack-stock": 1,
+        "greedy": 3
+      },
+      "mismatches_by_batch": {
+        "B-819132": 5,
+        "B-925725": 5,
+        "B-932835": 2
+      },
+      "cases": [
+        {
+          "crate": "C-116310",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-707344",
+              "R-531739"
+            ],
+            "status": "staged",
+            "window": "W-304841"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-819132",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-119399",
+          "passed": true
+        },
+        {
+          "crate": "C-144166",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-350694",
+              "R-646450"
+            ],
+            "status": "staged",
+            "window": "W-982643"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-925725",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-155357",
+          "passed": true
+        },
+        {
+          "crate": "C-229813",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-707344",
+              "R-531739"
+            ],
+            "status": "staged",
+            "window": "W-722217"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-819132",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-251056",
+          "passed": true
+        },
+        {
+          "crate": "C-271485",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-707344",
+              "R-531739"
+            ],
+            "status": "staged",
+            "window": "W-318387"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-819132",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "paperwork-is-custody",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-273075",
+          "passed": true
+        },
+        {
+          "crate": "C-274844",
+          "passed": true
+        },
+        {
+          "crate": "C-336219",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-350694",
+              "R-646450"
+            ],
+            "status": "staged",
+            "window": "W-722217"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-925725",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-352934",
+          "passed": true
+        },
+        {
+          "crate": "C-367989",
+          "passed": true
+        },
+        {
+          "crate": "C-434204",
+          "passed": true
+        },
+        {
+          "crate": "C-497120",
+          "passed": true
+        },
+        {
+          "crate": "C-541078",
+          "passed": true
+        },
+        {
+          "crate": "C-547421",
+          "passed": true
+        },
+        {
+          "crate": "C-555691",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-707344",
+              "R-531739"
+            ],
+            "status": "staged",
+            "window": "W-318387"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-819132",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "paperwork-is-custody",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-640468",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-140523",
+              "R-743749"
+            ],
+            "status": "staged",
+            "window": "W-722217"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-932835",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-702340",
+          "passed": true
+        },
+        {
+          "crate": "C-714221",
+          "passed": true
+        },
+        {
+          "crate": "C-724208",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-350694",
+              "R-646450"
+            ],
+            "status": "staged",
+            "window": "W-318387"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-925725",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-725586",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-350694",
+              "R-646450"
+            ],
+            "status": "staged",
+            "window": "W-304841"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-925725",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-741248",
+          "passed": true
+        },
+        {
+          "crate": "C-799281",
+          "passed": true
+        },
+        {
+          "crate": "C-838293",
+          "passed": true
+        },
+        {
+          "crate": "C-846396",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-707344",
+              "R-531739"
+            ],
+            "status": "staged",
+            "window": "W-722217"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-819132",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "trust-newest-preview",
+            "paperwork-is-custody",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-895656",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-140523",
+              "R-743749"
+            ],
+            "status": "staged",
+            "window": "W-722217"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-932835",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-916305",
+          "passed": true
+        },
+        {
+          "crate": "C-924250",
+          "passed": true
+        },
+        {
+          "crate": "C-972965",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-350694",
+              "R-646450"
+            ],
+            "status": "staged",
+            "window": "W-318387"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-925725",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        }
+      ]
+    },
+    "south_hall": {
+      "test_cases": 30,
+      "test_cases_passed": 20,
+      "test_cases_failed": 10,
+      "mismatches_by_family": {
+        "guide-phrase-reader": 5,
+        "first-qualifying-attempt": 5,
+        "trust-newest-preview": 10,
+        "equipment-return-is-custody-loss": 5,
+        "cite-extra-previews": 10,
+        "trust-preview-attempt": 7,
+        "reject-compound-accounts": 7,
+        "greedy": 2,
+        "signed-means-completed": 5,
+        "one-signed-account": 5,
+        "ignore-corrections": 5,
+        "allow-return-to-packing": 5,
+        "reset-rack-stock": 1
+      },
+      "mismatches_by_batch": {
+        "B-640865": 5,
+        "B-245638": 5
+      },
+      "cases": [
+        {
+          "crate": "C-109402",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-629167",
+              "R-429467"
+            ],
+            "status": "staged",
+            "window": "W-523929"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-640865",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-124484",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-629167",
+              "R-429467"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-640865",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-166606",
+          "passed": true
+        },
+        {
+          "crate": "C-213533",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-988037",
+              "R-159346"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-245638",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-220701",
+          "passed": true
+        },
+        {
+          "crate": "C-226991",
+          "passed": true
+        },
+        {
+          "crate": "C-244774",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-988037",
+              "R-159346"
+            ],
+            "status": "staged",
+            "window": "W-360471"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-245638",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-299385",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-629167",
+              "R-429467"
+            ],
+            "status": "staged",
+            "window": "W-360471"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-640865",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "equipment-return-is-custody-loss",
+            "reset-rack-stock",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-313596",
+          "passed": true
+        },
+        {
+          "crate": "C-344095",
+          "passed": true
+        },
+        {
+          "crate": "C-360650",
+          "passed": true
+        },
+        {
+          "crate": "C-460660",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-629167",
+              "R-429467"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-640865",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-505753",
+          "passed": true
+        },
+        {
+          "crate": "C-509651",
+          "passed": true
+        },
+        {
+          "crate": "C-522186",
+          "passed": true
+        },
+        {
+          "crate": "C-534068",
+          "passed": true
+        },
+        {
+          "crate": "C-540517",
+          "passed": true
+        },
+        {
+          "crate": "C-591013",
+          "passed": true
+        },
+        {
+          "crate": "C-600760",
+          "passed": true
+        },
+        {
+          "crate": "C-639490",
+          "passed": true
+        },
+        {
+          "crate": "C-651183",
+          "passed": true
+        },
+        {
+          "crate": "C-726831",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-629167",
+              "R-429467"
+            ],
+            "status": "staged",
+            "window": "W-567450"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-640865",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-728012",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-988037",
+              "R-159346"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-245638",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-734947",
+          "passed": true
+        },
+        {
+          "crate": "C-771160",
+          "passed": true
+        },
+        {
+          "crate": "C-804038",
+          "passed": true
+        },
+        {
+          "crate": "C-824644",
+          "passed": true
+        },
+        {
+          "crate": "C-846624",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-988037",
+              "R-159346"
+            ],
+            "status": "staged",
+            "window": "W-712408"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-245638",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-859730",
+          "passed": true
+        },
+        {
+          "crate": "C-897024",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-988037",
+              "R-159346"
+            ],
+            "status": "staged",
+            "window": "W-567450"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-245638",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        }
+      ]
+    },
+    "annex": {
+      "test_cases": 30,
+      "test_cases_passed": 14,
+      "test_cases_failed": 16,
+      "mismatches_by_family": {
+        "ignore-corrections": 11,
+        "reject-compound-accounts": 13,
+        "cite-extra-previews": 11,
+        "signed-means-completed": 6,
+        "one-signed-account": 6,
+        "allow-return-to-packing": 5,
+        "guide-phrase-reader": 5,
+        "first-qualifying-attempt": 5,
+        "trust-newest-preview": 6,
+        "trust-preview-attempt": 6,
+        "equipment-return-is-custody-loss": 5,
+        "greedy": 7,
+        "paperwork-is-custody": 1,
+        "reset-rack-stock": 1
+      },
+      "mismatches_by_batch": {
+        "B-246611": 5,
+        "B-958758": 5,
+        "B-964774": 5,
+        "B-583318": 1
+      },
+      "cases": [
+        {
+          "crate": "C-154509",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-573515",
+              "R-145184"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-246611",
+          "families": [
+            "ignore-corrections",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-270071",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-354807",
+              "R-421338"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-958758",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "allow-return-to-packing",
+            "reject-compound-accounts"
+          ]
+        },
+        {
+          "crate": "C-322638",
+          "passed": true
+        },
+        {
+          "crate": "C-380351",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-354807",
+              "R-421338"
+            ],
+            "status": "staged",
+            "window": "W-444813"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-958758",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "allow-return-to-packing",
+            "reject-compound-accounts"
+          ]
+        },
+        {
+          "crate": "C-429504",
+          "passed": true
+        },
+        {
+          "crate": "C-432182",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-354807",
+              "R-421338"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-958758",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "allow-return-to-packing",
+            "reject-compound-accounts"
+          ]
+        },
+        {
+          "crate": "C-441513",
+          "passed": true
+        },
+        {
+          "crate": "C-489150",
+          "passed": true
+        },
+        {
+          "crate": "C-524008",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555394",
+              "R-716553"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-964774",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-575648",
+          "passed": true
+        },
+        {
+          "crate": "C-618931",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-917369",
+              "R-325484"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-531655",
+            "evidence": [
+              "F-917369",
+              "R-325484"
+            ]
+          },
+          "batch": "B-583318",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-666878",
+          "passed": true
+        },
+        {
+          "crate": "C-673042",
+          "passed": true
+        },
+        {
+          "crate": "C-681472",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-354807",
+              "R-421338"
+            ],
+            "status": "staged",
+            "window": "W-531655"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-958758",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-689992",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555394",
+              "R-716553"
+            ],
+            "status": "staged",
+            "window": "W-138314"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-964774",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-691288",
+          "passed": true
+        },
+        {
+          "crate": "C-701941",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-573515",
+              "R-145184"
+            ],
+            "status": "staged",
+            "window": "W-531655"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-246611",
+          "families": [
+            "ignore-corrections",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-710759",
+          "passed": true
+        },
+        {
+          "crate": "C-719564",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-573515",
+              "R-145184"
+            ],
+            "status": "staged",
+            "window": "W-531655"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-246611",
+          "families": [
+            "ignore-corrections",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-722862",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-573515",
+              "R-145184"
+            ],
+            "status": "staged",
+            "window": "W-444813"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-246611",
+          "families": [
+            "ignore-corrections",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-723168",
+          "passed": true
+        },
+        {
+          "crate": "C-726690",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555394",
+              "R-716553"
+            ],
+            "status": "staged",
+            "window": "W-444813"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-964774",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-751772",
+          "passed": true
+        },
+        {
+          "crate": "C-775757",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-354807",
+              "R-421338"
+            ],
+            "status": "staged",
+            "window": "W-531655"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-958758",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-781246",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-573515",
+              "R-145184"
+            ],
+            "status": "staged",
+            "window": "W-138314"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-246611",
+          "families": [
+            "ignore-corrections",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-826504",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555394",
+              "R-716553"
+            ],
+            "status": "staged",
+            "window": "W-219507"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-964774",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-856503",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555394",
+              "R-716553"
+            ],
+            "status": "staged",
+            "window": "W-138314"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-964774",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-875286",
+          "passed": true
+        },
+        {
+          "crate": "C-878601",
+          "passed": true
+        },
+        {
+          "crate": "C-928109",
+          "passed": true
+        }
+      ]
+    },
+    "turnover": {
+      "test_cases": 30,
+      "test_cases_passed": 16,
+      "test_cases_failed": 14,
+      "mismatches_by_family": {
+        "signed-means-completed": 7,
+        "one-signed-account": 7,
+        "ignore-corrections": 9,
+        "trust-newest-preview": 9,
+        "trust-preview-attempt": 9,
+        "allow-return-to-packing": 4,
+        "reject-compound-accounts": 10,
+        "reset-rack-stock": 2,
+        "cite-extra-previews": 14,
+        "greedy": 6,
+        "guide-phrase-reader": 5,
+        "first-qualifying-attempt": 5,
+        "equipment-return-is-custody-loss": 5,
+        "allow-post-transfer-reseal": 3
+      },
+      "mismatches_by_batch": {
+        "B-626880": 4,
+        "B-660073": 5,
+        "B-549309": 5
+      },
+      "cases": [
+        {
+          "crate": "C-111128",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-372360",
+              "R-700293"
+            ],
+            "status": "staged",
+            "window": "W-426709"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-626880",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-136576",
+          "passed": true
+        },
+        {
+          "crate": "C-165292",
+          "passed": true
+        },
+        {
+          "crate": "C-194916",
+          "passed": true
+        },
+        {
+          "crate": "C-211517",
+          "passed": true
+        },
+        {
+          "crate": "C-331256",
+          "passed": true
+        },
+        {
+          "crate": "C-370376",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-416027",
+              "R-365395"
+            ],
+            "status": "staged",
+            "window": "W-112912"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-660073",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-375387",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-416027",
+              "R-365395"
+            ],
+            "status": "staged",
+            "window": "W-246117"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-660073",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-432065",
+          "passed": true
+        },
+        {
+          "crate": "C-459568",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-372360",
+              "R-700293"
+            ],
+            "status": "staged",
+            "window": "W-112912"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-626880",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-474535",
+          "passed": true
+        },
+        {
+          "crate": "C-513663",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-416027",
+              "R-365395"
+            ],
+            "status": "staged",
+            "window": "W-426709"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-660073",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-538059",
+          "passed": true
+        },
+        {
+          "crate": "C-542769",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555311",
+              "R-294746"
+            ],
+            "status": "staged",
+            "window": "W-112912"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-549309",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-590916",
+          "passed": true
+        },
+        {
+          "crate": "C-635506",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-372360",
+              "R-700293"
+            ],
+            "status": "staged",
+            "window": "W-367135"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-626880",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-685818",
+          "passed": true
+        },
+        {
+          "crate": "C-711265",
+          "passed": true
+        },
+        {
+          "crate": "C-713350",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555311",
+              "R-294746"
+            ],
+            "status": "staged",
+            "window": "W-112912"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-549309",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-750200",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555311",
+              "R-294746"
+            ],
+            "status": "staged",
+            "window": "W-426709"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-549309",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-post-transfer-reseal",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-763967",
+          "passed": true
+        },
+        {
+          "crate": "C-842819",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-416027",
+              "R-365395"
+            ],
+            "status": "staged",
+            "window": "W-367135"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-660073",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-preview-attempt",
+            "equipment-return-is-custody-loss",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-843532",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-372360",
+              "R-700293"
+            ],
+            "status": "staged",
+            "window": "W-426709"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-626880",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-865886",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555311",
+              "R-294746"
+            ],
+            "status": "staged",
+            "window": "W-367135"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-549309",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-907626",
+          "passed": true
+        },
+        {
+          "crate": "C-932894",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-555311",
+              "R-294746"
+            ],
+            "status": "staged",
+            "window": "W-367135"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-549309",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-940000",
+          "passed": true
+        },
+        {
+          "crate": "C-944080",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-416027",
+              "R-365395"
+            ],
+            "status": "staged",
+            "window": "W-246117"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-660073",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-975976",
+          "passed": true
+        },
+        {
+          "crate": "C-991150",
+          "passed": true
+        }
+      ]
+    },
+    "early_call": {
+      "test_cases": 30,
+      "test_cases_passed": 17,
+      "test_cases_failed": 13,
+      "mismatches_by_family": {
+        "ignore-corrections": 10,
+        "trust-newest-preview": 12,
+        "trust-preview-attempt": 5,
+        "reject-compound-accounts": 13,
+        "cite-extra-previews": 12,
+        "signed-means-completed": 5,
+        "one-signed-account": 5,
+        "allow-return-to-packing": 5,
+        "reset-rack-stock": 7,
+        "greedy": 6
+      },
+      "mismatches_by_batch": {
+        "B-943978": 4,
+        "B-917087": 5,
+        "B-707529": 3,
+        "B-490555": 1
+      },
+      "cases": [
+        {
+          "crate": "C-100043",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-960648",
+              "R-179477"
+            ],
+            "status": "staged",
+            "window": "W-255516"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-943978",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-123469",
+          "passed": true
+        },
+        {
+          "crate": "C-128179",
+          "passed": true
+        },
+        {
+          "crate": "C-182315",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-235149",
+              "R-363808"
+            ],
+            "status": "staged",
+            "window": "W-255516"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-917087",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-224574",
+          "passed": true
+        },
+        {
+          "crate": "C-293501",
+          "passed": true
+        },
+        {
+          "crate": "C-297986",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ],
+            "status": "staged",
+            "window": "W-612975"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-565777",
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ]
+          },
+          "batch": "B-707529",
+          "families": [
+            "trust-newest-preview",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-340705",
+          "passed": true
+        },
+        {
+          "crate": "C-347724",
+          "passed": true
+        },
+        {
+          "crate": "C-373847",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-960648",
+              "R-179477"
+            ],
+            "status": "staged",
+            "window": "W-612975"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-943978",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-378685",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ],
+            "status": "staged",
+            "window": "W-612975"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-255516",
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ]
+          },
+          "batch": "B-707529",
+          "families": [
+            "trust-newest-preview",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-379062",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-960648",
+              "R-179477"
+            ],
+            "status": "staged",
+            "window": "W-496941"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-943978",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-406001",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-235149",
+              "R-363808"
+            ],
+            "status": "staged",
+            "window": "W-255516"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-917087",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-428566",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ],
+            "status": "staged",
+            "window": "W-565777"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-496941",
+            "evidence": [
+              "F-398858",
+              "R-696160"
+            ]
+          },
+          "batch": "B-707529",
+          "families": [
+            "trust-newest-preview",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-488167",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-235149",
+              "R-363808"
+            ],
+            "status": "staged",
+            "window": "W-612975"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-917087",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-517626",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-235149",
+              "R-363808"
+            ],
+            "status": "staged",
+            "window": "W-255516"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-917087",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-556733",
+          "passed": true
+        },
+        {
+          "crate": "C-574845",
+          "passed": true
+        },
+        {
+          "crate": "C-590693",
+          "passed": true
+        },
+        {
+          "crate": "C-610272",
+          "passed": true
+        },
+        {
+          "crate": "C-613563",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-496941",
+            "evidence": [
+              "F-456208",
+              "R-732969"
+            ]
+          },
+          "batch": "B-490555",
+          "families": [
+            "ignore-corrections",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "reset-rack-stock"
+          ]
+        },
+        {
+          "crate": "C-614135",
+          "passed": true
+        },
+        {
+          "crate": "C-627457",
+          "passed": true
+        },
+        {
+          "crate": "C-720460",
+          "passed": true
+        },
+        {
+          "crate": "C-724341",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-960648",
+              "R-179477"
+            ],
+            "status": "staged",
+            "window": "W-496941"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-943978",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-768974",
+          "passed": true
+        },
+        {
+          "crate": "C-779276",
+          "passed": true
+        },
+        {
+          "crate": "C-855685",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-235149",
+              "R-363808"
+            ],
+            "status": "staged",
+            "window": "W-496941"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-917087",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-900186",
+          "passed": true
+        },
+        {
+          "crate": "C-958680",
+          "passed": true
+        }
+      ]
+    },
+    "final_week": {
+      "test_cases": 30,
+      "test_cases_passed": 10,
+      "test_cases_failed": 20,
+      "mismatches_by_family": {
+        "guide-phrase-reader": 5,
+        "first-qualifying-attempt": 5,
+        "equipment-return-is-custody-loss": 5,
+        "cite-extra-previews": 20,
+        "signed-means-completed": 11,
+        "one-signed-account": 11,
+        "ignore-corrections": 15,
+        "trust-newest-preview": 15,
+        "allow-return-to-packing": 5,
+        "reject-compound-accounts": 15,
+        "greedy": 6,
+        "trust-preview-attempt": 10,
+        "paperwork-is-custody": 5,
+        "reset-rack-stock": 2,
+        "allow-post-transfer-reseal": 1
+      },
+      "mismatches_by_batch": {
+        "B-234934": 5,
+        "B-610280": 5,
+        "B-805345": 5,
+        "B-131763": 5
+      },
+      "cases": [
+        {
+          "crate": "C-164419",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-168968",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-661517",
+              "R-795647"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-610280",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-256847",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-661517",
+              "R-795647"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-610280",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-286281",
+          "passed": true
+        },
+        {
+          "crate": "C-290120",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-980865"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-368576",
+          "passed": true
+        },
+        {
+          "crate": "C-435159",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ],
+            "status": "staged",
+            "window": "W-980865"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-942925",
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ]
+          },
+          "batch": "B-805345",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-475216",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-211221",
+              "R-449228"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-131763",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-493189",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-211221",
+              "R-449228"
+            ],
+            "status": "staged",
+            "window": "W-230988"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-131763",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-522067",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-211221",
+              "R-449228"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-131763",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-548752",
+          "passed": true
+        },
+        {
+          "crate": "C-560184",
+          "passed": true
+        },
+        {
+          "crate": "C-589144",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ],
+            "status": "staged",
+            "window": "W-980865"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-942925",
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ]
+          },
+          "batch": "B-805345",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "reset-rack-stock",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-640970",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "signed-means-completed",
+            "one-signed-account",
+            "first-qualifying-attempt",
+            "allow-post-transfer-reseal",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-664725",
+          "passed": true
+        },
+        {
+          "crate": "C-676907",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ],
+            "status": "staged",
+            "window": "W-230988"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-571423",
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ]
+          },
+          "batch": "B-805345",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-704398",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-211221",
+              "R-449228"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-131763",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-704979",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-211221",
+              "R-449228"
+            ],
+            "status": "staged",
+            "window": "W-980865"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-131763",
+          "families": [
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-719615",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-661517",
+              "R-795647"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-610280",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-756731",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-661517",
+              "R-795647"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-610280",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-787721",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-571423",
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ]
+          },
+          "batch": "B-805345",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-802628",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-571423"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-819152",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-755736",
+              "R-246032"
+            ],
+            "status": "staged",
+            "window": "W-230988"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-234934",
+          "families": [
+            "guide-phrase-reader",
+            "first-qualifying-attempt",
+            "equipment-return-is-custody-loss",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-844943",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-661517",
+              "R-795647"
+            ],
+            "status": "staged",
+            "window": "W-230988"
+          },
+          "actual": {
+            "status": "open"
+          },
+          "batch": "B-610280",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "allow-return-to-packing",
+            "reject-compound-accounts",
+            "cite-extra-previews"
+          ]
+        },
+        {
+          "crate": "C-916637",
+          "passed": true
+        },
+        {
+          "crate": "C-929014",
+          "passed": true
+        },
+        {
+          "crate": "C-934355",
+          "passed": false,
+          "expected": {
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ],
+            "status": "staged",
+            "window": "W-942925"
+          },
+          "actual": {
+            "status": "staged",
+            "window": "W-230988",
+            "evidence": [
+              "F-757694",
+              "R-862591"
+            ]
+          },
+          "batch": "B-805345",
+          "families": [
+            "signed-means-completed",
+            "one-signed-account",
+            "ignore-corrections",
+            "trust-newest-preview",
+            "trust-preview-attempt",
+            "paperwork-is-custody",
+            "reject-compound-accounts",
+            "cite-extra-previews",
+            "greedy"
+          ]
+        },
+        {
+          "crate": "C-943643",
+          "passed": true
+        },
+        {
+          "crate": "C-953989",
+          "passed": true
+        },
+        {
+          "crate": "C-963927",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

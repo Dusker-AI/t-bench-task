@@ -1,0 +1,19 @@
+{
+  "id": "8ae7ac26-e05a-40ea-8f2e-6385ee6ff076",
+  "task_name": "dusker-ai/rehearsal-slot-exchange",
+  "trial_name": "rehearsal-slot-exchange__7eZErpB",
+  "task_checksum": "3460a64dff6edc99c3e6cdfc28c37180a87feb845fb167abef6ee9a840302a81",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-22T10:56:40.465053Z",
+  "finished_at": "2026-11-22T10:56:55.169933Z",
+  "exception_type": null
+}

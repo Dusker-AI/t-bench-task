@@ -1,0 +1,2626 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": true,
+   "packages": 170,
+   "packages_passed": 170,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  },
+  "hidden_mem": {
+   "passed": false,
+   "packages": 170,
+   "packages_passed": 140,
+   "packages_failed": 30,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": [
+    {
+     "package": "MEM-124548#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "51.23"
+      ],
+      [
+       "FUEL",
+       "10.03"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "51.23"
+      ],
+      [
+       "FUEL",
+       "12.87"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-132911#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "27.50"
+      ],
+      [
+       "BASE",
+       "103.01"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "26.18"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "27.50"
+      ],
+      [
+       "BASE",
+       "103.01"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "29.02"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-193882#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "9.79"
+      ],
+      [
+       "FUEL",
+       "2.11"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "9.79"
+      ],
+      [
+       "FUEL",
+       "3.30"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-201644#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "44.19"
+      ],
+      [
+       "FUEL",
+       "7.85"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "44.19"
+      ],
+      [
+       "FUEL",
+       "10.70"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-219262#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "49.39"
+      ],
+      [
+       "FUEL",
+       "9.70"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "49.39"
+      ],
+      [
+       "FUEL",
+       "13.99"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-243599#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "16.96"
+      ],
+      [
+       "FUEL",
+       "2.48"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "16.96"
+      ],
+      [
+       "FUEL",
+       "3.50"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-292392#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "25.90"
+      ],
+      [
+       "FUEL",
+       "7.41"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "25.90"
+      ],
+      [
+       "FUEL",
+       "8.60"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-292392#2",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "23.27"
+      ],
+      [
+       "FUEL",
+       "7.02"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "23.27"
+      ],
+      [
+       "FUEL",
+       "8.21"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-353131#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "47.75"
+      ],
+      [
+       "FUEL",
+       "9.41"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "47.75"
+      ],
+      [
+       "FUEL",
+       "12.25"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-382629#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S3_tie_das",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "27.33"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "EDAS",
+       "7.40"
+      ],
+      [
+       "FUEL",
+       "5.75"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "27.33"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "EDAS",
+       "7.40"
+      ],
+      [
+       "FUEL",
+       "6.95"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-396682#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "11.86"
+      ],
+      [
+       "FUEL",
+       "2.41"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "11.86"
+      ],
+      [
+       "FUEL",
+       "3.60"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-422934#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "T3_dv_full_hundreds",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "22.61"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "3.31"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "22.61"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "4.50"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-448103#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "13.48"
+      ],
+      [
+       "FUEL",
+       "1.97"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "13.48"
+      ],
+      [
+       "FUEL",
+       "2.99"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-466899#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "34.55"
+      ],
+      [
+       "FUEL",
+       "7.06"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "34.55"
+      ],
+      [
+       "FUEL",
+       "8.30"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-514389#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "20.70"
+      ],
+      [
+       "FUEL",
+       "3.70"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "20.70"
+      ],
+      [
+       "FUEL",
+       "4.89"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-544548#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.07"
+      ],
+      [
+       "FUEL",
+       "2.15"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "10.07"
+      ],
+      [
+       "FUEL",
+       "3.16"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-551075#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "76.02"
+      ],
+      [
+       "FUEL",
+       "14.43"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "76.02"
+      ],
+      [
+       "FUEL",
+       "17.28"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-590376#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "12.15"
+      ],
+      [
+       "FUEL",
+       "1.78"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "12.15"
+      ],
+      [
+       "FUEL",
+       "2.97"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-590376#2",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "16.51"
+      ],
+      [
+       "FUEL",
+       "2.41"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "16.51"
+      ],
+      [
+       "FUEL",
+       "3.61"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-635951#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "47.57"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "10.37"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "47.57"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "13.21"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-638824#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.56"
+      ],
+      [
+       "EDAS",
+       "7.40"
+      ],
+      [
+       "FUEL",
+       "3.30"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "10.56"
+      ],
+      [
+       "EDAS",
+       "7.40"
+      ],
+      [
+       "FUEL",
+       "4.32"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-761111#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "13.66"
+      ],
+      [
+       "FUEL",
+       "2.00"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "13.66"
+      ],
+      [
+       "FUEL",
+       "3.01"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-771838#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "20.97"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "4.56"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "20.97"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "5.58"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-771838#2",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up",
+      "S7_res_once"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "19.31"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "7.94"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "19.31"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "8.95"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-771838#3",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up",
+      "S5_half_even",
+      "S7_res_once"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.33"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "3.00"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "10.33"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "4.02"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-882338#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "17.22"
+      ],
+      [
+       "EDAS",
+       "5.15"
+      ],
+      [
+       "FUEL",
+       "3.27"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "17.22"
+      ],
+      [
+       "EDAS",
+       "5.15"
+      ],
+      [
+       "FUEL",
+       "4.46"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-897266#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.33"
+      ],
+      [
+       "FUEL",
+       "2.18"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "10.33"
+      ],
+      [
+       "FUEL",
+       "3.38"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-917273#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "T3_dv_full_hundreds",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.95"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "2.28"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "10.95"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "3.47"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-982949#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "50.72"
+      ],
+      [
+       "FUEL",
+       "9.93"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "50.72"
+      ],
+      [
+       "FUEL",
+       "12.78"
+      ],
+      [
+       "PEAK_RES",
+       "1.45"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "MEM-986939#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "13.48"
+      ],
+      [
+       "FUEL",
+       "2.65"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "13.48"
+      ],
+      [
+       "FUEL",
+       "3.84"
+      ],
+      [
+       "PEAK_RES",
+       "1.10"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    }
+   ]
+  },
+  "hidden_abe": {
+   "passed": false,
+   "packages": 150,
+   "packages_passed": 127,
+   "packages_failed": 23,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": [
+    {
+     "package": "ABE-110474#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "51.71"
+      ],
+      [
+       "FUEL",
+       "9.73"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "51.71"
+      ],
+      [
+       "FUEL",
+       "12.54"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-121302#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "11.02"
+      ],
+      [
+       "FUEL",
+       "1.59"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "11.02"
+      ],
+      [
+       "FUEL",
+       "2.59"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-123972#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "30.98"
+      ],
+      [
+       "DAS",
+       "4.20"
+      ],
+      [
+       "FUEL",
+       "6.17"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "30.98"
+      ],
+      [
+       "DAS",
+       "4.20"
+      ],
+      [
+       "FUEL",
+       "8.98"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-124380#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "T5_b15_replaces_all"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "11.62"
+      ],
+      [
+       "FUEL",
+       "5.24"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "11.62"
+      ],
+      [
+       "FUEL",
+       "6.24"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-131912#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "9.65"
+      ],
+      [
+       "FUEL",
+       "1.90"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "9.65"
+      ],
+      [
+       "FUEL",
+       "3.07"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-159268#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "T3_dv_full_hundreds",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "18.76"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "3.21"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "18.76"
+      ],
+      [
+       "DVC",
+       "1.15"
+      ],
+      [
+       "FUEL",
+       "4.21"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-222102#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up",
+      "S2_dims_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "17.56"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "3.84"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ACC",
+       "21.00"
+      ],
+      [
+       "BASE",
+       "17.56"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "4.84"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-359495#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "T5_b15_replaces_all"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "22.69"
+      ],
+      [
+       "FUEL",
+       "7.34"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "22.69"
+      ],
+      [
+       "FUEL",
+       "8.34"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-374652#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "54.64"
+      ],
+      [
+       "FUEL",
+       "10.24"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "54.64"
+      ],
+      [
+       "FUEL",
+       "14.27"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-377034#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "35.13"
+      ],
+      [
+       "FUEL",
+       "6.82"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "35.13"
+      ],
+      [
+       "FUEL",
+       "9.63"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-418734#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "9.79"
+      ],
+      [
+       "FUEL",
+       "1.41"
+      ]
+     ],
+     "got": [
+      [
+       "ACC",
+       "21.00"
+      ],
+      [
+       "BASE",
+       "9.79"
+      ],
+      [
+       "FUEL",
+       "2.41"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-445529#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "11.38"
+      ],
+      [
+       "FUEL",
+       "2.14"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "11.38"
+      ],
+      [
+       "FUEL",
+       "3.32"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-456169#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.82"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "2.87"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ACC",
+       "21.00"
+      ],
+      [
+       "BASE",
+       "10.82"
+      ],
+      [
+       "DAS",
+       "5.60"
+      ],
+      [
+       "FUEL",
+       "2.87"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-460197#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up",
+      "T4_fuel_on_all"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.12"
+      ],
+      [
+       "DVC",
+       "26.45"
+      ],
+      [
+       "FUEL",
+       "1.46"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "10.12"
+      ],
+      [
+       "DVC",
+       "26.45"
+      ],
+      [
+       "FUEL",
+       "2.63"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-515709#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "10.30"
+      ],
+      [
+       "FUEL",
+       "1.99"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "10.30"
+      ],
+      [
+       "FUEL",
+       "2.99"
+      ],
+      [
+       "RES",
+       "3.51"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-534509#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "41.07"
+      ],
+      [
+       "FUEL",
+       "7.86"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "41.07"
+      ],
+      [
+       "FUEL",
+       "10.67"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-565289#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P5_no_fuel_discount",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "51.10"
+      ],
+      [
+       "FUEL",
+       "8.97"
+      ]
+     ],
+     "got": [
+      [
+       "BASE",
+       "51.10"
+      ],
+      [
+       "FUEL",
+       "11.78"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-580177#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up",
+      "S5_half_even"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "13.07"
+      ],
+      [
+       "FUEL",
+       "2.39"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "13.07"
+      ],
+      [
+       "FUEL",
+       "3.56"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-816756#1",
+     "case_families": [
+      "P2_a2_minimums",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "9.25"
+      ],
+      [
+       "FUEL",
+       "1.84"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ACC",
+       "21.00"
+      ],
+      [
+       "BASE",
+       "9.25"
+      ],
+      [
+       "FUEL",
+       "1.84"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-819341#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "9.99"
+      ],
+      [
+       "FUEL",
+       "1.44"
+      ]
+     ],
+     "got": [
+      [
+       "ASR",
+       "8.15"
+      ],
+      [
+       "BASE",
+       "9.99"
+      ],
+      [
+       "FUEL",
+       "2.61"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-839871#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "T5_b15_replaces_all"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "15.74"
+      ],
+      [
+       "FUEL",
+       "5.83"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "15.74"
+      ],
+      [
+       "FUEL",
+       "6.83"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "SIG",
+       "6.95"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-870787#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P4_divisor_139",
+      "P5_no_fuel_discount",
+      "P6_b14_peak",
+      "S1_all_options",
+      "S2_dims_up"
+     ],
+     "expected": [
+      [
+       "BASE",
+       "15.74"
+      ],
+      [
+       "FUEL",
+       "2.77"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ],
+     "got": [
+      [
+       "ACC",
+       "21.00"
+      ],
+      [
+       "BASE",
+       "15.74"
+      ],
+      [
+       "FUEL",
+       "2.77"
+      ],
+      [
+       "RES",
+       "3.51"
+      ]
+     ]
+    },
+    {
+     "package": "ABE-944581#1",
+     "case_families": [
+      "P1_a2_discounts",
+      "P3_a2_res_discount",
+      "P5_no_fuel_discount",
+      "S1_all_options",
+      "S2_dims_up",
+      "T5_b15_replaces_all"
+     ],
+     "expected": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "61.70"
+      ],
+      [
+       "FUEL",
+       "15.82"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "RES",
+       "3.72"
+      ]
+     ],
+     "got": [
+      [
+       "AHS",
+       "18.75"
+      ],
+      [
+       "BASE",
+       "61.70"
+      ],
+      [
+       "FUEL",
+       "18.63"
+      ],
+      [
+       "PEAK_AHS",
+       "6.00"
+      ],
+      [
+       "RES",
+       "3.72"
+      ],
+      [
+       "SAT",
+       "16.00"
+      ]
+     ]
+    }
+   ]
+  },
+  "hidden_ftw": {
+   "passed": true,
+   "packages": 170,
+   "packages_passed": 170,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  }
+ },
+ "summary": {
+  "passed": false,
+  "test_cases": 660,
+  "test_cases_passed": 607,
+  "mismatches_by_case_family": {
+   "hidden_mem:P1_a2_discounts": 30,
+   "hidden_mem:P3_a2_res_discount": 20,
+   "hidden_mem:P5_no_fuel_discount": 30,
+   "hidden_mem:P6_b14_peak": 20,
+   "hidden_mem:S1_all_options": 30,
+   "hidden_mem:P4_divisor_139": 21,
+   "hidden_mem:S2_dims_half_even": 4,
+   "hidden_mem:S2_dims_up": 7,
+   "hidden_mem:S3_tie_das": 1,
+   "hidden_mem:T4_fuel_on_all": 4,
+   "hidden_mem:T3_dv_full_hundreds": 2,
+   "hidden_mem:S7_res_once": 2,
+   "hidden_mem:S5_half_even": 1,
+   "hidden_abe:P1_a2_discounts": 22,
+   "hidden_abe:P3_a2_res_discount": 15,
+   "hidden_abe:P5_no_fuel_discount": 23,
+   "hidden_abe:S1_all_options": 23,
+   "hidden_abe:P4_divisor_139": 13,
+   "hidden_abe:T5_b15_replaces_all": 4,
+   "hidden_abe:P6_b14_peak": 10,
+   "hidden_abe:T3_dv_full_hundreds": 1,
+   "hidden_abe:T4_fuel_on_all": 2,
+   "hidden_abe:S2_dims_up": 6,
+   "hidden_abe:S2_dims_half_even": 1,
+   "hidden_abe:S5_half_even": 1,
+   "hidden_abe:P2_a2_minimums": 1
+  }
+ }
+}

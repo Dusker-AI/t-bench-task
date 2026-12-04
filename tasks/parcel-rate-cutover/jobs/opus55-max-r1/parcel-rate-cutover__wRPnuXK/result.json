@@ -1,0 +1,22 @@
+{
+  "id": "a75d629a-2573-4778-a8fa-60cdb3c93842",
+  "task_name": "dusker-ai/parcel-rate-cutover",
+  "trial_name": "parcel-rate-cutover__wRPnuXK",
+  "task_checksum": "d7c1069778268d2896e65a5cd3161ffe30bd879c0b355185bfb45adcc0cb44bd",
+  "agent_info": {
+    "name": "claude-code",
+    "version": "2.1.284",
+    "model_info": {
+      "name": "claude-opus-5-5",
+      "provider": "anthropic"
+    }
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "started_at": "2026-11-21T16:21:35.018981Z",
+  "finished_at": "2026-11-21T16:59:47.419391Z",
+  "exception_type": null
+}

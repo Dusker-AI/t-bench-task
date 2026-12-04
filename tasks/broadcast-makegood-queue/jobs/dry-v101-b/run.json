@@ -1,0 +1,8 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "max",
+  "exit": 0,
+  "submitted": true,
+  "agent_seconds": 2904.87,
+  "public_sha256": "82378bed7df38bf54c07aeb31a5044559295cf83bd0b53c044d93a7bd069e8e5"
+}

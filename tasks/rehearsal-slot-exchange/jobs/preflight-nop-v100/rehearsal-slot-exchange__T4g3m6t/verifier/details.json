@@ -1,0 +1,1749 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 152,
+    "test_cases_passed": 0
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 0,
+      "test_cases_failed": 8,
+      "mismatches_by_family": {
+        "second": 1,
+        "first": 2,
+        "none": 3,
+        "any": 1,
+        "unsigned": 1
+      },
+      "mismatches_by_program": {
+        "P-7B9DE1BD9B": 8
+      },
+      "cases": [
+        {
+          "booking": "B-2A9B5A63B2",
+          "passed": false,
+          "expected": {
+            "slot": "S-847B08A811"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "second"
+        },
+        {
+          "booking": "B-3371F07681",
+          "passed": false,
+          "expected": {
+            "proof": "R-7C608D28E3",
+            "slot": "S-E310515698"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "first"
+        },
+        {
+          "booking": "B-3A5DCEA1B4",
+          "passed": false,
+          "expected": {
+            "slot": "S-9CC11DE823"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "first"
+        },
+        {
+          "booking": "B-6770A2B7F2",
+          "passed": false,
+          "expected": {
+            "slot": "S-A3D45FF9C5"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "none"
+        },
+        {
+          "booking": "B-79184D3B6E",
+          "passed": false,
+          "expected": {
+            "slot": "S-69442203B9"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "none"
+        },
+        {
+          "booking": "B-A0405A2D12",
+          "passed": false,
+          "expected": {
+            "proof": "R-5BE9D7D529",
+            "slot": "S-9E8B50AE56"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "any"
+        },
+        {
+          "booking": "B-CEF1A643F3",
+          "passed": false,
+          "expected": {
+            "slot": "S-46641E9D76"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "unsigned"
+        },
+        {
+          "booking": "B-D5A77FF28D",
+          "passed": false,
+          "expected": {
+            "slot": "S-3FAEF64806"
+          },
+          "actual": null,
+          "program": "P-7B9DE1BD9B",
+          "family": "none"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "borrowed-studio": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "any": 6,
+        "first": 10,
+        "none": 4,
+        "second": 2,
+        "duration-scope": 2
+      },
+      "mismatches_by_program": {
+        "P-D5A25A859A": 8,
+        "P-D7A3D38106": 8,
+        "P-947C5C568B": 8
+      },
+      "cases": [
+        {
+          "booking": "B-0BD844058E",
+          "passed": false,
+          "expected": {
+            "slot": "S-6D08171327"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "any"
+        },
+        {
+          "booking": "B-0C0DAF66AC",
+          "passed": false,
+          "expected": {
+            "slot": "S-6F81A51269"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "first"
+        },
+        {
+          "booking": "B-1C40FB80F2",
+          "passed": false,
+          "expected": {
+            "slot": "S-70F8F658CD"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "none"
+        },
+        {
+          "booking": "B-1CC0A178B9",
+          "passed": false,
+          "expected": {
+            "proof": "R-6F64EB8EA4",
+            "slot": "S-887C79DA30"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "first"
+        },
+        {
+          "booking": "B-397FD4683F",
+          "passed": false,
+          "expected": {
+            "slot": "S-A3C822CAA1"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "none"
+        },
+        {
+          "booking": "B-3E2BE314B9",
+          "passed": false,
+          "expected": {
+            "proof": "R-44A0D19A62",
+            "slot": "S-C35AAF6C01"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "second"
+        },
+        {
+          "booking": "B-569017CEC2",
+          "passed": false,
+          "expected": {
+            "proof": "R-020F08EFBE",
+            "slot": "S-910F89D13E"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "any"
+        },
+        {
+          "booking": "B-621B412844",
+          "passed": false,
+          "expected": {
+            "slot": "S-851C45223C"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "first"
+        },
+        {
+          "booking": "B-68D49C4A58",
+          "passed": false,
+          "expected": {
+            "slot": "S-47B71F52A1"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "none"
+        },
+        {
+          "booking": "B-82D42B6A5F",
+          "passed": false,
+          "expected": {
+            "proof": "R-E3E243C602",
+            "slot": "S-013E1C7C7B"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "first"
+        },
+        {
+          "booking": "B-9159AC4F19",
+          "passed": false,
+          "expected": {
+            "slot": "S-7B6DC30CB6"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "first"
+        },
+        {
+          "booking": "B-AEE623CC3E",
+          "passed": false,
+          "expected": {
+            "proof": "R-7545AE11F0",
+            "slot": "S-F31D268E7F"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "any"
+        },
+        {
+          "booking": "B-B9E4B3CC41",
+          "passed": false,
+          "expected": {
+            "proof": "R-A7BB031328",
+            "slot": "S-FA6C1D33F4"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "duration-scope"
+        },
+        {
+          "booking": "B-C61A9B506F",
+          "passed": false,
+          "expected": {
+            "proof": "R-65A9E12949",
+            "slot": "S-EB14EA30C3"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "second"
+        },
+        {
+          "booking": "B-D3433E0C9A",
+          "passed": false,
+          "expected": {
+            "slot": "S-AB65D717AD"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "any"
+        },
+        {
+          "booking": "B-D47810FDB6",
+          "passed": false,
+          "expected": {
+            "slot": "S-107BD8A629"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "duration-scope"
+        },
+        {
+          "booking": "B-D7B5D02811",
+          "passed": false,
+          "expected": {
+            "proof": "R-44A1AA8EB0",
+            "slot": "S-13F826048A"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "first"
+        },
+        {
+          "booking": "B-E619E9C49C",
+          "passed": false,
+          "expected": {
+            "proof": "R-1E88441D01",
+            "slot": "S-02FD0319F3"
+          },
+          "actual": null,
+          "program": "P-D5A25A859A",
+          "family": "any"
+        },
+        {
+          "booking": "B-F030DFA6DA",
+          "passed": false,
+          "expected": {
+            "proof": "R-A0099BB839",
+            "slot": "S-709CB0C2E8"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "first"
+        },
+        {
+          "booking": "B-F60B2EA5B3",
+          "passed": false,
+          "expected": {
+            "slot": "S-AE8BAA99DC"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "none"
+        },
+        {
+          "booking": "B-F799A9F7F4",
+          "passed": false,
+          "expected": {
+            "proof": "R-0F5F24180E",
+            "slot": "S-9AB7C6DB08"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "first"
+        },
+        {
+          "booking": "B-FB69BE30C1",
+          "passed": false,
+          "expected": {
+            "proof": "R-C0CD21494B",
+            "slot": "S-E2A5900077"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "first"
+        },
+        {
+          "booking": "B-FC0BAC5AE6",
+          "passed": false,
+          "expected": {
+            "proof": "R-63BE4E925D",
+            "slot": "S-7649D78AF8"
+          },
+          "actual": null,
+          "program": "P-D7A3D38106",
+          "family": "first"
+        },
+        {
+          "booking": "B-FE5A70DFF9",
+          "passed": false,
+          "expected": {
+            "proof": "R-98B08BBA41",
+            "slot": "S-F763EE0A1F"
+          },
+          "actual": null,
+          "program": "P-947C5C568B",
+          "family": "any"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "first-call": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "none": 6,
+        "first": 6,
+        "any": 8,
+        "earlier": 2,
+        "later": 2
+      },
+      "mismatches_by_program": {
+        "P-C72E4BA65E": 8,
+        "P-C8E460A0BC": 8,
+        "P-E5B9E91D29": 8
+      },
+      "cases": [
+        {
+          "booking": "B-0B9686AE06",
+          "passed": false,
+          "expected": {
+            "slot": "S-9D8C53687E"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "none"
+        },
+        {
+          "booking": "B-17952126E0",
+          "passed": false,
+          "expected": {
+            "slot": "S-0ACF034B3E"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "first"
+        },
+        {
+          "booking": "B-1BB6DFEE51",
+          "passed": false,
+          "expected": {
+            "slot": "S-B1545CDA6E"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "first"
+        },
+        {
+          "booking": "B-2ED0DC9FC0",
+          "passed": false,
+          "expected": {
+            "slot": "S-F489BDC0B6"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "first"
+        },
+        {
+          "booking": "B-315BE9A323",
+          "passed": false,
+          "expected": {
+            "slot": "S-3FEC7C97A5"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "none"
+        },
+        {
+          "booking": "B-37A825314E",
+          "passed": false,
+          "expected": {
+            "proof": "R-98DEDAE9E5",
+            "slot": "S-AE7DCCCA23"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "any"
+        },
+        {
+          "booking": "B-3B2015DD68",
+          "passed": false,
+          "expected": {
+            "proof": "R-4E05CEB176",
+            "slot": "S-F5C1BC6BB1"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "any"
+        },
+        {
+          "booking": "B-3D64BE4616",
+          "passed": false,
+          "expected": {
+            "proof": "R-BAD4CA46EE",
+            "slot": "S-BD8A69C6AA"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "first"
+        },
+        {
+          "booking": "B-3D9ED31846",
+          "passed": false,
+          "expected": {
+            "slot": "S-E34D8913F2"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "none"
+        },
+        {
+          "booking": "B-5411B25349",
+          "passed": false,
+          "expected": {
+            "proof": "R-41D1B5EAD4",
+            "slot": "S-2AD851C6AE"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-7309DFA081",
+          "passed": false,
+          "expected": {
+            "proof": "R-7F6D31CC8B",
+            "slot": "S-13D89E7279"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "any"
+        },
+        {
+          "booking": "B-7471C83AFB",
+          "passed": false,
+          "expected": {
+            "proof": "R-E2A7812977",
+            "slot": "S-B1CA88C476"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "any"
+        },
+        {
+          "booking": "B-7984B061C9",
+          "passed": false,
+          "expected": {
+            "proof": "R-E955F39F55",
+            "slot": "S-57F7D896AD"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "any"
+        },
+        {
+          "booking": "B-8DEFC2CBF8",
+          "passed": false,
+          "expected": {
+            "proof": "R-DC0BEB0888",
+            "slot": "S-B52716821E"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "later"
+        },
+        {
+          "booking": "B-9C9A8D01E8",
+          "passed": false,
+          "expected": {
+            "proof": "R-11A13F4B9B",
+            "slot": "S-A1360C7774"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "any"
+        },
+        {
+          "booking": "B-9E1377AB3F",
+          "passed": false,
+          "expected": {
+            "slot": "S-0D871C156D"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "none"
+        },
+        {
+          "booking": "B-AAAC26B9D8",
+          "passed": false,
+          "expected": {
+            "proof": "R-CAC3CECF68",
+            "slot": "S-C1B3EADB5C"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "first"
+        },
+        {
+          "booking": "B-CB98F6010A",
+          "passed": false,
+          "expected": {
+            "proof": "R-DE87329EF3",
+            "slot": "S-6A3A9F995C"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "any"
+        },
+        {
+          "booking": "B-D93C0749BA",
+          "passed": false,
+          "expected": {
+            "proof": "R-1A1963D4F6",
+            "slot": "S-3C56001F58"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "later"
+        },
+        {
+          "booking": "B-E1B09D091A",
+          "passed": false,
+          "expected": {
+            "slot": "S-59223ACFCF"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "none"
+        },
+        {
+          "booking": "B-E74F5A8B62",
+          "passed": false,
+          "expected": {
+            "proof": "R-A939D2A368",
+            "slot": "S-E90315BA0D"
+          },
+          "actual": null,
+          "program": "P-C8E460A0BC",
+          "family": "any"
+        },
+        {
+          "booking": "B-E92F509A47",
+          "passed": false,
+          "expected": {
+            "slot": "S-D8042447F8"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "first"
+        },
+        {
+          "booking": "B-F278A7F5E9",
+          "passed": false,
+          "expected": {
+            "slot": "S-10818D3568"
+          },
+          "actual": null,
+          "program": "P-E5B9E91D29",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-F784741E12",
+          "passed": false,
+          "expected": {
+            "slot": "S-2C522069F4"
+          },
+          "actual": null,
+          "program": "P-C72E4BA65E",
+          "family": "none"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "paper-handoff": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "first": 10,
+        "soundcheck": 2,
+        "any": 8,
+        "none": 2,
+        "unsigned": 2
+      },
+      "mismatches_by_program": {
+        "P-EFB79CE1F8": 8,
+        "P-9CA01A21B0": 8,
+        "P-35FD89093F": 8
+      },
+      "cases": [
+        {
+          "booking": "B-0126E7661B",
+          "passed": false,
+          "expected": {
+            "slot": "S-CF3C09F414"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "first"
+        },
+        {
+          "booking": "B-07BE304430",
+          "passed": false,
+          "expected": {
+            "slot": "S-52CA4C3556"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-1DA578663A",
+          "passed": false,
+          "expected": {
+            "proof": "R-986BCAF009",
+            "slot": "S-C912D45049"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "any"
+        },
+        {
+          "booking": "B-1FB1EE353F",
+          "passed": false,
+          "expected": {
+            "slot": "S-5A0C2DD62E"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "none"
+        },
+        {
+          "booking": "B-232DEC7264",
+          "passed": false,
+          "expected": {
+            "slot": "S-AB05902ECF"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "unsigned"
+        },
+        {
+          "booking": "B-232F3AD6D2",
+          "passed": false,
+          "expected": {
+            "slot": "S-85B3051D01"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "first"
+        },
+        {
+          "booking": "B-27429B9C0D",
+          "passed": false,
+          "expected": {
+            "slot": "S-4CC3FC53B8"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "first"
+        },
+        {
+          "booking": "B-35DCD47920",
+          "passed": false,
+          "expected": {
+            "proof": "R-5CFDC11153",
+            "slot": "S-5C72FB6EDE"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "first"
+        },
+        {
+          "booking": "B-42D7B8C261",
+          "passed": false,
+          "expected": {
+            "proof": "R-D68A4E6690",
+            "slot": "S-EB8486644B"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "any"
+        },
+        {
+          "booking": "B-4787E2903C",
+          "passed": false,
+          "expected": {
+            "slot": "S-83AA3EA595"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-50BB38E516",
+          "passed": false,
+          "expected": {
+            "proof": "R-E3703CC6D7",
+            "slot": "S-D0CE5C3EA2"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "first"
+        },
+        {
+          "booking": "B-5274BCA890",
+          "passed": false,
+          "expected": {
+            "proof": "R-6E0A5C374E",
+            "slot": "S-6B92D71EFB"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "any"
+        },
+        {
+          "booking": "B-5D17830FC7",
+          "passed": false,
+          "expected": {
+            "proof": "R-D6456A19AB",
+            "slot": "S-58CF56DD93"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "any"
+        },
+        {
+          "booking": "B-6AD6FA602B",
+          "passed": false,
+          "expected": {
+            "proof": "R-5B8EFA0C0E",
+            "slot": "S-D2FF406100"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "any"
+        },
+        {
+          "booking": "B-856D6DB691",
+          "passed": false,
+          "expected": {
+            "slot": "S-05FFCBBD23"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "none"
+        },
+        {
+          "booking": "B-A4334B876A",
+          "passed": false,
+          "expected": {
+            "proof": "R-493A2C3B87",
+            "slot": "S-B34C3D9B27"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "any"
+        },
+        {
+          "booking": "B-A747040A3F",
+          "passed": false,
+          "expected": {
+            "slot": "S-E04DACEE17"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "first"
+        },
+        {
+          "booking": "B-A9C3ADD794",
+          "passed": false,
+          "expected": {
+            "proof": "R-AA42284E10",
+            "slot": "S-F10645E75F"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "any"
+        },
+        {
+          "booking": "B-D6431D5C83",
+          "passed": false,
+          "expected": {
+            "slot": "S-E7987BC8AF"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "unsigned"
+        },
+        {
+          "booking": "B-D8E3A6026F",
+          "passed": false,
+          "expected": {
+            "slot": "S-D9CEBE0910"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "first"
+        },
+        {
+          "booking": "B-DB2289B7F2",
+          "passed": false,
+          "expected": {
+            "proof": "R-2A69C73A04",
+            "slot": "S-22632C78EB"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "first"
+        },
+        {
+          "booking": "B-EB7577DCE3",
+          "passed": false,
+          "expected": {
+            "proof": "R-D71089B59C",
+            "slot": "S-04E2224D4A"
+          },
+          "actual": null,
+          "program": "P-EFB79CE1F8",
+          "family": "first"
+        },
+        {
+          "booking": "B-EBDE125F09",
+          "passed": false,
+          "expected": {
+            "slot": "S-3CBD875131"
+          },
+          "actual": null,
+          "program": "P-9CA01A21B0",
+          "family": "first"
+        },
+        {
+          "booking": "B-F0B4F85236",
+          "passed": false,
+          "expected": {
+            "proof": "R-7B0C0EE9FE",
+            "slot": "S-29C5E776DC"
+          },
+          "actual": null,
+          "program": "P-35FD89093F",
+          "family": "any"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "piano-call": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "any": 10,
+        "first": 8,
+        "none": 4,
+        "paired-piano": 2
+      },
+      "mismatches_by_program": {
+        "P-1F3A748692": 8,
+        "P-B2D90AE741": 8,
+        "P-60C42C785A": 8
+      },
+      "cases": [
+        {
+          "booking": "B-04F8B5880B",
+          "passed": false,
+          "expected": {
+            "slot": "S-1FA9E795DA"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "any"
+        },
+        {
+          "booking": "B-1027D89FE6",
+          "passed": false,
+          "expected": {
+            "proof": "R-AAC05864BE",
+            "slot": "S-B681EA5AE7"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "any"
+        },
+        {
+          "booking": "B-14D93AA0D8",
+          "passed": false,
+          "expected": {
+            "slot": "S-7A2C32ABAA"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "first"
+        },
+        {
+          "booking": "B-19D6BCB615",
+          "passed": false,
+          "expected": {
+            "proof": "R-EB70BC5528",
+            "slot": "S-E5B31B1CDA"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "any"
+        },
+        {
+          "booking": "B-2ACC4CA6C7",
+          "passed": false,
+          "expected": {
+            "proof": "R-A77A62B100",
+            "slot": "S-D89ED3C229"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "first"
+        },
+        {
+          "booking": "B-2E7CBFF924",
+          "passed": false,
+          "expected": {
+            "slot": "S-F3271BD192"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "any"
+        },
+        {
+          "booking": "B-341FFB6917",
+          "passed": false,
+          "expected": {
+            "slot": "S-5E2DE39D80"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "none"
+        },
+        {
+          "booking": "B-38D457E8E2",
+          "passed": false,
+          "expected": {
+            "proof": "R-E46207EA5C",
+            "slot": "S-031CCE70CD"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "first"
+        },
+        {
+          "booking": "B-459F97A5D1",
+          "passed": false,
+          "expected": {
+            "proof": "R-12C31D4736",
+            "slot": "S-EBB2772C32"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "any"
+        },
+        {
+          "booking": "B-4A57D8E876",
+          "passed": false,
+          "expected": {
+            "proof": "R-5F6CC79562",
+            "slot": "S-D29C748203"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "any"
+        },
+        {
+          "booking": "B-60923175AA",
+          "passed": false,
+          "expected": {
+            "slot": "S-E3EF5E0C77"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "any"
+        },
+        {
+          "booking": "B-6611B84DB0",
+          "passed": false,
+          "expected": {
+            "proof": "R-42A468A989",
+            "slot": "S-B2DA51A8A3"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "any"
+        },
+        {
+          "booking": "B-676445CAE4",
+          "passed": false,
+          "expected": {
+            "slot": "S-7C77242793"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "none"
+        },
+        {
+          "booking": "B-73071F27BF",
+          "passed": false,
+          "expected": {
+            "proof": "R-393F9721BD",
+            "slot": "S-7BB547BFA5"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "first"
+        },
+        {
+          "booking": "B-7A32F6978A",
+          "passed": false,
+          "expected": {
+            "slot": "S-57B907A03C"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "none"
+        },
+        {
+          "booking": "B-879CE03185",
+          "passed": false,
+          "expected": {
+            "slot": "S-178FD06610"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "none"
+        },
+        {
+          "booking": "B-91AE4D3EB9",
+          "passed": false,
+          "expected": {
+            "proof": "R-81FBB6F245",
+            "slot": "S-285A8A116D"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "any"
+        },
+        {
+          "booking": "B-946019019F",
+          "passed": false,
+          "expected": {
+            "proof": "R-B93B0F102E",
+            "slot": "S-64ECE85EC4"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "first"
+        },
+        {
+          "booking": "B-971085398B",
+          "passed": false,
+          "expected": {
+            "slot": "S-2A9892A682"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "first"
+        },
+        {
+          "booking": "B-BE5D02D7BE",
+          "passed": false,
+          "expected": {
+            "slot": "S-8685F369E8"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "paired-piano"
+        },
+        {
+          "booking": "B-C234AEFDF1",
+          "passed": false,
+          "expected": {
+            "proof": "R-25A2F44F3B",
+            "slot": "S-27225B6D2F"
+          },
+          "actual": null,
+          "program": "P-1F3A748692",
+          "family": "first"
+        },
+        {
+          "booking": "B-D04D676D29",
+          "passed": false,
+          "expected": {
+            "proof": "R-AAFD5400D1",
+            "slot": "S-06134D623B"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "any"
+        },
+        {
+          "booking": "B-FF92FDFB7D",
+          "passed": false,
+          "expected": {
+            "slot": "S-44D5470FF5"
+          },
+          "actual": null,
+          "program": "P-B2D90AE741",
+          "family": "first"
+        },
+        {
+          "booking": "B-FF93D9931D",
+          "passed": false,
+          "expected": {
+            "proof": "R-E75EE534F8",
+            "slot": "S-73A85BD766"
+          },
+          "actual": null,
+          "program": "P-60C42C785A",
+          "family": "paired-piano"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "late-change": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "any": 12,
+        "first": 4,
+        "soundcheck": 2,
+        "none": 4,
+        "duration-scope": 2
+      },
+      "mismatches_by_program": {
+        "P-B999F3794D": 8,
+        "P-3F77DE0C6A": 8,
+        "P-8EB44E080C": 8
+      },
+      "cases": [
+        {
+          "booking": "B-01641A43D0",
+          "passed": false,
+          "expected": {
+            "proof": "R-526E44FA09",
+            "slot": "S-74BC9CC8AC"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "any"
+        },
+        {
+          "booking": "B-2A79D2B1C5",
+          "passed": false,
+          "expected": {
+            "slot": "S-A7DCA14E25"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "first"
+        },
+        {
+          "booking": "B-48B216CF62",
+          "passed": false,
+          "expected": {
+            "slot": "S-3137E94071"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "first"
+        },
+        {
+          "booking": "B-530AB36835",
+          "passed": false,
+          "expected": {
+            "proof": "R-37BE3690C2",
+            "slot": "S-AAC973B73B"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "any"
+        },
+        {
+          "booking": "B-554752928E",
+          "passed": false,
+          "expected": {
+            "proof": "R-43706A1F02",
+            "slot": "S-C92227BBC5"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "any"
+        },
+        {
+          "booking": "B-593D7EA98C",
+          "passed": false,
+          "expected": {
+            "slot": "S-81BB1CD26F"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-5DC82E9E0E",
+          "passed": false,
+          "expected": {
+            "proof": "R-D1B94C7A56",
+            "slot": "S-E718CC37EA"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "first"
+        },
+        {
+          "booking": "B-6D4A4B0C9C",
+          "passed": false,
+          "expected": {
+            "proof": "R-4AAB28E0B6",
+            "slot": "S-6D57BFDF56"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "any"
+        },
+        {
+          "booking": "B-77CD6209DD",
+          "passed": false,
+          "expected": {
+            "slot": "S-3844FA724C"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "none"
+        },
+        {
+          "booking": "B-7A72D4CBA2",
+          "passed": false,
+          "expected": {
+            "proof": "R-647DB4FDEF",
+            "slot": "S-8D1D388D49"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "any"
+        },
+        {
+          "booking": "B-7BF271FBE8",
+          "passed": false,
+          "expected": {
+            "slot": "S-223335E2E1"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "none"
+        },
+        {
+          "booking": "B-8D26EE4C8B",
+          "passed": false,
+          "expected": {
+            "slot": "S-43FCF49A58"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-977F36BD59",
+          "passed": false,
+          "expected": {
+            "slot": "S-5982D4C395"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "none"
+        },
+        {
+          "booking": "B-98D0B5AAA6",
+          "passed": false,
+          "expected": {
+            "proof": "R-381E1168B8",
+            "slot": "S-6141990523"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "first"
+        },
+        {
+          "booking": "B-A3FB45571C",
+          "passed": false,
+          "expected": {
+            "proof": "R-5254D4F2D0",
+            "slot": "S-8BB505B6AC"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "any"
+        },
+        {
+          "booking": "B-B14C280723",
+          "passed": false,
+          "expected": {
+            "proof": "R-50762D4852",
+            "slot": "S-A5ABE94D4C"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "any"
+        },
+        {
+          "booking": "B-C014FBF9F3",
+          "passed": false,
+          "expected": {
+            "slot": "S-D20279D4E0"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "none"
+        },
+        {
+          "booking": "B-D4556716D0",
+          "passed": false,
+          "expected": {
+            "proof": "R-1C57104BC2",
+            "slot": "S-F96BA38B77"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "duration-scope"
+        },
+        {
+          "booking": "B-DEDA031DA7",
+          "passed": false,
+          "expected": {
+            "slot": "S-387A810D83"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "any"
+        },
+        {
+          "booking": "B-E500273C0A",
+          "passed": false,
+          "expected": {
+            "slot": "S-6C0D56834C"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "any"
+        },
+        {
+          "booking": "B-E64FA75582",
+          "passed": false,
+          "expected": {
+            "proof": "R-CF52A6437B",
+            "slot": "S-D9C4B6D25E"
+          },
+          "actual": null,
+          "program": "P-3F77DE0C6A",
+          "family": "any"
+        },
+        {
+          "booking": "B-F0911E5637",
+          "passed": false,
+          "expected": {
+            "proof": "R-1D5F634A73",
+            "slot": "S-7FE8ECEBE2"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "duration-scope"
+        },
+        {
+          "booking": "B-F6887EE9E3",
+          "passed": false,
+          "expected": {
+            "slot": "S-7C3DF35ED8"
+          },
+          "actual": null,
+          "program": "P-B999F3794D",
+          "family": "any"
+        },
+        {
+          "booking": "B-FA2DA2C1C7",
+          "passed": false,
+          "expected": {
+            "proof": "R-9EE7025D77",
+            "slot": "S-0EEB02191E"
+          },
+          "actual": null,
+          "program": "P-8EB44E080C",
+          "family": "any"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    },
+    "public-reading": {
+      "test_cases": 24,
+      "test_cases_passed": 0,
+      "test_cases_failed": 24,
+      "mismatches_by_family": {
+        "any": 8,
+        "first": 6,
+        "soundcheck": 2,
+        "unsigned": 2,
+        "later": 2,
+        "earlier": 2,
+        "none": 2
+      },
+      "mismatches_by_program": {
+        "P-A7E9EDE1E8": 8,
+        "P-39E1D61067": 8,
+        "P-947D7F1ABE": 8
+      },
+      "cases": [
+        {
+          "booking": "B-00517287A5",
+          "passed": false,
+          "expected": {
+            "proof": "R-6EB2840678",
+            "slot": "S-6167799145"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "any"
+        },
+        {
+          "booking": "B-15928A0EC2",
+          "passed": false,
+          "expected": {
+            "proof": "R-B5BCB36F48",
+            "slot": "S-6F4D588FC1"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "any"
+        },
+        {
+          "booking": "B-862C091ED5",
+          "passed": false,
+          "expected": {
+            "slot": "S-F38CBDBE3E"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "first"
+        },
+        {
+          "booking": "B-8BC60FB27B",
+          "passed": false,
+          "expected": {
+            "proof": "R-B308D36824",
+            "slot": "S-353E663B71"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-9A1BE6D0B6",
+          "passed": false,
+          "expected": {
+            "slot": "S-CD4B48C7AF"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "unsigned"
+        },
+        {
+          "booking": "B-AB3A58DDC6",
+          "passed": false,
+          "expected": {
+            "proof": "R-DEE44757F1",
+            "slot": "S-B4BE41818A"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "first"
+        },
+        {
+          "booking": "B-BA3FABB622",
+          "passed": false,
+          "expected": {
+            "proof": "R-A122700A38",
+            "slot": "S-07A295284A"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "later"
+        },
+        {
+          "booking": "B-CAE7F79A38",
+          "passed": false,
+          "expected": {
+            "slot": "S-8615A65135"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-CBC2449733",
+          "passed": false,
+          "expected": {
+            "slot": "S-E0314AB300"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "none"
+        },
+        {
+          "booking": "B-CEC61E7D1A",
+          "passed": false,
+          "expected": {
+            "proof": "R-E52FE3A883",
+            "slot": "S-F897DEE521"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "first"
+        },
+        {
+          "booking": "B-CEF555CF7B",
+          "passed": false,
+          "expected": {
+            "proof": "R-240CD9FCF2",
+            "slot": "S-0A8C44ABE2"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "first"
+        },
+        {
+          "booking": "B-CF56BC9023",
+          "passed": false,
+          "expected": {
+            "slot": "S-E1166FC3CB"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "soundcheck"
+        },
+        {
+          "booking": "B-D0CB9277D5",
+          "passed": false,
+          "expected": {
+            "proof": "R-98DDD5BBD4",
+            "slot": "S-3211D253E3"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "any"
+        },
+        {
+          "booking": "B-D4991F4BDD",
+          "passed": false,
+          "expected": {
+            "slot": "S-6EE0B5B5DD"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "any"
+        },
+        {
+          "booking": "B-D960B0A3FD",
+          "passed": false,
+          "expected": {
+            "slot": "S-2C2E6A7EF4"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "unsigned"
+        },
+        {
+          "booking": "B-D9ED3BA06B",
+          "passed": false,
+          "expected": {
+            "proof": "R-4CE385A62D",
+            "slot": "S-EBA2844E89"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "first"
+        },
+        {
+          "booking": "B-DA5427CCBD",
+          "passed": false,
+          "expected": {
+            "slot": "S-9CFB05B18D"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "none"
+        },
+        {
+          "booking": "B-DECE1E9B49",
+          "passed": false,
+          "expected": {
+            "proof": "R-DB925356AA",
+            "slot": "S-C096F8DD04"
+          },
+          "actual": null,
+          "program": "P-39E1D61067",
+          "family": "any"
+        },
+        {
+          "booking": "B-E17F4F70D0",
+          "passed": false,
+          "expected": {
+            "slot": "S-8CC281CA39"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "earlier"
+        },
+        {
+          "booking": "B-E18212E9B2",
+          "passed": false,
+          "expected": {
+            "proof": "R-4D44780EEF",
+            "slot": "S-C2100AA3B4"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "any"
+        },
+        {
+          "booking": "B-E1B3E35D7C",
+          "passed": false,
+          "expected": {
+            "proof": "R-4B4F36AD55",
+            "slot": "S-7AEB54CEED"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "any"
+        },
+        {
+          "booking": "B-E1FB2B2398",
+          "passed": false,
+          "expected": {
+            "proof": "R-C8F4F904E6",
+            "slot": "S-B89B5EBBF0"
+          },
+          "actual": null,
+          "program": "P-947D7F1ABE",
+          "family": "later"
+        },
+        {
+          "booking": "B-E97F2FDF71",
+          "passed": false,
+          "expected": {
+            "proof": "R-BB3F07C7F1",
+            "slot": "S-99BE83B29F"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "first"
+        },
+        {
+          "booking": "B-FFDAF60688",
+          "passed": false,
+          "expected": {
+            "slot": "S-6BCB7ACD69"
+          },
+          "actual": null,
+          "program": "P-A7E9EDE1E8",
+          "family": "any"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    approvals = authorized_moves(shift, reports)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/approvals.py\", line 5, in authorized_moves\n    raise NotImplementedError(\"resolve the holder's signed approval\")\nNotImplementedError: resolve the holder's signed approval"
+    }
+  }
+}

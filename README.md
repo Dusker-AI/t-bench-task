@@ -30,3 +30,11 @@ To run one task, replace `-p tasks` with its directory, for example `-p tasks/ar
 ## Task layout
 
 Each `task.toml` declares the submitted package and resource limits. Harbor builds the participant's container from `environment/`. The seven legacy replacement tasks also start a service defined in that directory's Compose file. The oracle runs `solution/solve.sh`, and a separate verifier runs `tests/test.sh` against the submitted package.
+
+## Recorded jobs
+
+Each task keeps its results in `jobs/`. Open `jobs/packaged-oracle/result.json` and `jobs/packaged-nop/result.json` for the two checks of the packaged task. All 11 reference solutions earned 1 and all 11 starters earned 0. Each check includes the verifier's reward and case details.
+
+Other job directories preserve historical results from the source tasks. Harbor jobs have a top-level `result.json` and individual trial results. Standalone runs record their model in `run.json` or `replay.json` when available. For example, the broadcast task has a [model run](tasks/broadcast-makegood-queue/jobs/dry-v101-d/run.json) and its [188-case verifier result](tasks/broadcast-makegood-queue/jobs/dry-v101-d/verifier/details.json).
+
+Historical jobs can cover earlier task revisions. Replays and snapshot scores reuse submissions. The customs billing run, carousel follow-up cohort, and first NCCI model job carry an invalid-measurement flag because billing or setup failures interrupted them. Five early broadcast attempts had only process logs and yielded no recorded score.

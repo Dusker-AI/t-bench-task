@@ -1,0 +1,2346 @@
+{
+  "summary": {
+    "passed": false,
+    "test_cases": 188,
+    "test_cases_passed": 0
+  },
+  "scenarios": {
+    "training": {
+      "test_cases": 8,
+      "test_cases_passed": 0,
+      "test_cases_failed": 8,
+      "mismatches_by_family": {
+        "complete": 2,
+        "wrong-audio": 2,
+        "audition-stopped": 1,
+        "dropped-close": 3
+      },
+      "mismatches_by_incident": {
+        "I-8132219A9": 2,
+        "I-8EFEF8683": 2,
+        "I-4ECFF1C79": 1,
+        "I-1B07BAA3D": 3
+      },
+      "cases": [
+        {
+          "spot": "P-2132989BD",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8132219A9",
+          "family": "complete"
+        },
+        {
+          "spot": "P-30A2FB53C",
+          "passed": false,
+          "expected": {
+            "break": "Q-F684B51BC",
+            "proof": "R-FFF297B78",
+            "start": 776,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-8EFEF8683",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-313C5FD88",
+          "passed": false,
+          "expected": {
+            "break": "Q-B0B38FCC0",
+            "proof": "R-FFF297B78",
+            "start": 770,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-8EFEF8683",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-49D34F94C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-4ECFF1C79",
+          "family": "audition-stopped"
+        },
+        {
+          "spot": "P-6153A275C",
+          "passed": false,
+          "expected": {
+            "break": "Q-B0B38FCC0",
+            "proof": "R-A20622D04",
+            "start": 772,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1B07BAA3D",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-BBBC1C32D",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8132219A9",
+          "family": "complete"
+        },
+        {
+          "spot": "P-C1891E474",
+          "passed": false,
+          "expected": {
+            "break": "Q-41CBF1B03",
+            "proof": "R-A20622D04",
+            "start": 766,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1B07BAA3D",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-E53B165A3",
+          "passed": false,
+          "expected": {
+            "break": "Q-41CBF1B03",
+            "proof": "R-A20622D04",
+            "start": 764,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1B07BAA3D",
+          "family": "dropped-close"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "rainbreak": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "switch-after-open": 9,
+        "unsettled": 3,
+        "wrong-audio": 6,
+        "complete": 6,
+        "dropped-close": 3,
+        "cut-after-close": 3
+      },
+      "mismatches_by_incident": {
+        "I-9E2508C70": 9,
+        "I-19AABA481": 3,
+        "I-76198064A": 6,
+        "I-125829323": 6,
+        "I-269B1F221": 3,
+        "I-207EB5622": 3
+      },
+      "cases": [
+        {
+          "spot": "P-116CB851C",
+          "passed": false,
+          "expected": {
+            "break": "Q-F89EAA07F",
+            "proof": "R-8DA563E29",
+            "start": 342,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-11BE0F990",
+          "passed": false,
+          "expected": {
+            "break": "Q-F4DE296DD",
+            "proof": "R-8DA563E29",
+            "start": 501,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-1F835E08B",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-19AABA481",
+          "family": "unsettled"
+        },
+        {
+          "spot": "P-25378B580",
+          "passed": false,
+          "expected": {
+            "break": "Q-FB9862D46",
+            "proof": "R-8DA563E29",
+            "start": 511,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-328DF6896",
+          "passed": false,
+          "expected": {
+            "break": "Q-1FBDD9792",
+            "proof": "R-8DA563E29",
+            "start": 400,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-3497F1578",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-3CD22A8A6",
+          "passed": false,
+          "expected": {
+            "break": "Q-F4DE296DD",
+            "proof": "R-FB9B6C562",
+            "start": 502,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-4CF96A805",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-4F583DB3A",
+          "passed": false,
+          "expected": {
+            "break": "Q-0B64C4AC2",
+            "proof": "R-9D8A6844C",
+            "start": 402,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-269B1F221",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-57580F17C",
+          "passed": false,
+          "expected": {
+            "break": "Q-0327AFAC3",
+            "proof": "R-9D8A6844C",
+            "start": 338,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-269B1F221",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-582D893A1",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-5D2D65BAD",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-19AABA481",
+          "family": "unsettled"
+        },
+        {
+          "spot": "P-6959E0D60",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-207EB5622",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-69CE8CB9E",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-6EDD7F93D",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-6F899AF4B",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-19AABA481",
+          "family": "unsettled"
+        },
+        {
+          "spot": "P-701DE6CBC",
+          "passed": false,
+          "expected": {
+            "break": "Q-A32E75DBC",
+            "proof": "R-FB9B6C562",
+            "start": 333,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-7D209A57C",
+          "passed": false,
+          "expected": {
+            "break": "Q-1FBDD9792",
+            "proof": "R-FB9B6C562",
+            "start": 398,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-837E438D9",
+          "passed": false,
+          "expected": {
+            "break": "Q-A32E75DBC",
+            "proof": "R-8DA563E29",
+            "start": 335,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-86C784BB1",
+          "passed": false,
+          "expected": {
+            "break": "Q-481E2A3D4",
+            "proof": "R-8DA563E29",
+            "start": 407,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-883211024",
+          "passed": false,
+          "expected": {
+            "break": "Q-37D543098",
+            "proof": "R-FB9B6C562",
+            "start": 415,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-A55790EFC",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-AE676E642",
+          "passed": false,
+          "expected": {
+            "break": "Q-FB9862D46",
+            "proof": "R-FB9B6C562",
+            "start": 513,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-BBD6673C3",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-C6E53492A",
+          "passed": false,
+          "expected": {
+            "break": "Q-60AF3E780",
+            "proof": "R-9D8A6844C",
+            "start": 505,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-269B1F221",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-CC0BFFA44",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-207EB5622",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-CCD5F1D26",
+          "passed": false,
+          "expected": {
+            "break": "Q-08FC627A8",
+            "proof": "R-FB9B6C562",
+            "start": 347,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-76198064A",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-D7BF83C19",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-9E2508C70",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-E7D632EE6",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-125829323",
+          "family": "complete"
+        },
+        {
+          "spot": "P-FAAB17EBB",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-207EB5622",
+          "family": "cut-after-close"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "lunchtime": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "unsigned": 3,
+        "wrong-audio": 6,
+        "switch-before-open": 3,
+        "dropped-close": 9,
+        "cut-before-close": 3,
+        "proposed-early-cut": 6
+      },
+      "mismatches_by_incident": {
+        "I-37EB74F03": 3,
+        "I-C04A05A70": 6,
+        "I-7CDA99EFE": 3,
+        "I-D390FD59C": 9,
+        "I-C6849A0D1": 3,
+        "I-869735AB9": 6
+      },
+      "cases": [
+        {
+          "spot": "P-01AADC9EA",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-37EB74F03",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-04A75F5C2",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-37EB74F03",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-0EC1C484F",
+          "passed": false,
+          "expected": {
+            "break": "Q-4458B8816",
+            "proof": "R-809C0E41C",
+            "start": 797,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-1A8B3C23D",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7CDA99EFE",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-2815F0DCB",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-37EB74F03",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-2AF58E55D",
+          "passed": false,
+          "expected": {
+            "break": "Q-3A628FB89",
+            "proof": "R-809C0E41C",
+            "start": 310,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-2C636B37B",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-3966C581E",
+          "passed": false,
+          "expected": {
+            "break": "Q-3A628FB89",
+            "proof": "R-E19B3525C",
+            "start": 308,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-3C96C11CF",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7CDA99EFE",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-44F580A03",
+          "passed": false,
+          "expected": {
+            "break": "Q-371A12665",
+            "proof": "R-3535F64AB",
+            "start": 790,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C6849A0D1",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-4C0CC1767",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7CDA99EFE",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-57CEECE70",
+          "passed": false,
+          "expected": {
+            "break": "Q-33174993D",
+            "proof": "R-E19B3525C",
+            "start": 423,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-5C3A9F643",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-5D00E4F3D",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-6A106B4AB",
+          "passed": false,
+          "expected": {
+            "break": "Q-7302D445C",
+            "proof": "R-E19B3525C",
+            "start": 433,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-6E5F82D37",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-788A0D9F1",
+          "passed": false,
+          "expected": {
+            "break": "Q-6C22E9E4B",
+            "proof": "R-3535F64AB",
+            "start": 428,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C6849A0D1",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-80D4BA30B",
+          "passed": false,
+          "expected": {
+            "break": "Q-4458B8816",
+            "proof": "R-E19B3525C",
+            "start": 795,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-926010B9E",
+          "passed": false,
+          "expected": {
+            "break": "Q-235C30562",
+            "proof": "R-809C0E41C",
+            "start": 437,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-967333AB7",
+          "passed": false,
+          "expected": {
+            "break": "Q-9C1D0945E",
+            "proof": "R-E19B3525C",
+            "start": 786,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-AC99BEB04",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-AD8F79853",
+          "passed": false,
+          "expected": {
+            "break": "Q-72DE7BEBA",
+            "proof": "R-E19B3525C",
+            "start": 299,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-B59DEDCA0",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-B9861993C",
+          "passed": false,
+          "expected": {
+            "break": "Q-4458B8816",
+            "proof": "R-809C0E41C",
+            "start": 798,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-C780C578E",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-D390FD59C",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-D331F0AD4",
+          "passed": false,
+          "expected": {
+            "break": "Q-E5601E9E5",
+            "proof": "R-3535F64AB",
+            "start": 304,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C6849A0D1",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-D47B5F905",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-DAB8A0946",
+          "passed": false,
+          "expected": {
+            "break": "Q-7302D445C",
+            "proof": "R-809C0E41C",
+            "start": 432,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-E3621D9D0",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-869735AB9",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-EB0EF8415",
+          "passed": false,
+          "expected": {
+            "break": "Q-540065A87",
+            "proof": "R-809C0E41C",
+            "start": 314,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-C04A05A70",
+          "family": "wrong-audio"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "markets": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "complete": 3,
+        "wrong-audio": 9,
+        "audition-stopped": 3,
+        "switch-before-open": 6,
+        "audition-finished-first": 6,
+        "dropped-close": 3
+      },
+      "mismatches_by_incident": {
+        "I-3EA399B8C": 3,
+        "I-1E4E1C83E": 9,
+        "I-96EDDCCDD": 3,
+        "I-029A72478": 6,
+        "I-B10805D41": 6,
+        "I-EBEB32CEF": 3
+      },
+      "cases": [
+        {
+          "spot": "P-03C673AB5",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-3EA399B8C",
+          "family": "complete"
+        },
+        {
+          "spot": "P-0BB3CF3F0",
+          "passed": false,
+          "expected": {
+            "break": "Q-8AB436FA9",
+            "proof": "R-14F85E8D5",
+            "start": 790,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-157596255",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-15AAECED5",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-21B4F0FAA",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-96EDDCCDD",
+          "family": "audition-stopped"
+        },
+        {
+          "spot": "P-21ED43D60",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-3EA399B8C",
+          "family": "complete"
+        },
+        {
+          "spot": "P-25087BE6C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-96EDDCCDD",
+          "family": "audition-stopped"
+        },
+        {
+          "spot": "P-316608FAD",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-5745547F3",
+          "passed": false,
+          "expected": {
+            "break": "Q-852703517",
+            "proof": "R-14F85E8D5",
+            "start": 800,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-5ADEEEF57",
+          "passed": false,
+          "expected": {
+            "break": "Q-FF3E49D7F",
+            "proof": "R-C76A0634F",
+            "start": 501,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-602F918C4",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-3EA399B8C",
+          "family": "complete"
+        },
+        {
+          "spot": "P-6D5F89250",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-8FE3C1C6E",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-94158B6B9",
+          "passed": false,
+          "expected": {
+            "break": "Q-BF6B4074E",
+            "proof": "R-14F85E8D5",
+            "start": 351,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-94D5BF2FA",
+          "passed": false,
+          "expected": {
+            "break": "Q-852703517",
+            "proof": "R-C76A0634F",
+            "start": 802,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-987A44654",
+          "passed": false,
+          "expected": {
+            "break": "Q-28142C529",
+            "proof": "R-C76A0634F",
+            "start": 515,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-9A2E9A2B4",
+          "passed": false,
+          "expected": {
+            "break": "Q-BF6B4074E",
+            "proof": "R-C76A0634F",
+            "start": 349,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-A269DA146",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-B5271C24B",
+          "passed": false,
+          "expected": {
+            "break": "Q-A9D8B38F9",
+            "proof": "R-E6A8C561A",
+            "start": 505,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-EBEB32CEF",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-BE4C35717",
+          "passed": false,
+          "expected": {
+            "break": "Q-E19118DFD",
+            "proof": "R-C76A0634F",
+            "start": 366,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-C815F5A88",
+          "passed": false,
+          "expected": {
+            "break": "Q-FF3E49D7F",
+            "proof": "R-14F85E8D5",
+            "start": 500,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-D51CEEBAE",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-96EDDCCDD",
+          "family": "audition-stopped"
+        },
+        {
+          "spot": "P-DCE1CDF44",
+          "passed": false,
+          "expected": {
+            "break": "Q-F145A506E",
+            "proof": "R-E6A8C561A",
+            "start": 354,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-EBEB32CEF",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-DD1405FEB",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-DD67EC6C9",
+          "passed": false,
+          "expected": {
+            "break": "Q-6580EC6B6",
+            "proof": "R-E6A8C561A",
+            "start": 794,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-EBEB32CEF",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-E412ECDA1",
+          "passed": false,
+          "expected": {
+            "break": "Q-8AB436FA9",
+            "proof": "R-C76A0634F",
+            "start": 791,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-B10805D41",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-E94C9B0E7",
+          "passed": false,
+          "expected": {
+            "break": "Q-A936CEB3D",
+            "proof": "R-14F85E8D5",
+            "start": 358,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-E9EE0874C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-F69E8A522",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-029A72478",
+          "family": "switch-before-open"
+        },
+        {
+          "spot": "P-FAA735709",
+          "passed": false,
+          "expected": {
+            "break": "Q-00579BE62",
+            "proof": "R-14F85E8D5",
+            "start": 510,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-1E4E1C83E",
+          "family": "wrong-audio"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "relays": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "dropped-close": 15,
+        "proposed-early-cut": 6,
+        "unsettled": 3,
+        "wrong-audio": 3,
+        "switch-after-open": 3
+      },
+      "mismatches_by_incident": {
+        "I-60580BD07": 9,
+        "I-A358D4BFF": 6,
+        "I-5B87941C4": 6,
+        "I-7BB8922E4": 3,
+        "I-5EFC76725": 3,
+        "I-51A123245": 3
+      },
+      "cases": [
+        {
+          "spot": "P-0922CF1F4",
+          "passed": false,
+          "expected": {
+            "break": "Q-F0973EEBB",
+            "proof": "R-3F24CEF67",
+            "start": 248,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-1ABA95970",
+          "passed": false,
+          "expected": {
+            "break": "Q-6ADF4DAC8",
+            "proof": "R-3F24CEF67",
+            "start": 252,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-257902033",
+          "passed": false,
+          "expected": {
+            "break": "Q-E5C1C1E39",
+            "proof": "R-3F24CEF67",
+            "start": 630,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-2F08C48C9",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-3278D5A02",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-392922381",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-3D7AF1F14",
+          "passed": false,
+          "expected": {
+            "break": "Q-519A96FF2",
+            "proof": "R-04A5EFF39",
+            "start": 261,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-45E5AFEDF",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7BB8922E4",
+          "family": "unsettled"
+        },
+        {
+          "spot": "P-48B5B82F0",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7BB8922E4",
+          "family": "unsettled"
+        },
+        {
+          "spot": "P-48E395775",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-4CA61D976",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-4E3E8168F",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-4E7853FE3",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-52290FEA5",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-A358D4BFF",
+          "family": "proposed-early-cut"
+        },
+        {
+          "spot": "P-54A376A6E",
+          "passed": false,
+          "expected": {
+            "break": "Q-519A96FF2",
+            "proof": "R-04A5EFF39",
+            "start": 262,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-62DAA33C1",
+          "passed": false,
+          "expected": {
+            "break": "Q-519A96FF2",
+            "proof": "R-3F24CEF67",
+            "start": 263,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-7480913E2",
+          "passed": false,
+          "expected": {
+            "break": "Q-082533955",
+            "proof": "R-B864E0456",
+            "start": 240,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5EFC76725",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-7DD8468F8",
+          "passed": false,
+          "expected": {
+            "break": "Q-8DAF57B56",
+            "proof": "R-B864E0456",
+            "start": 266,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5EFC76725",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-813A73B34",
+          "passed": false,
+          "expected": {
+            "break": "Q-E5C1C1E39",
+            "proof": "R-04A5EFF39",
+            "start": 629,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-898E96CBD",
+          "passed": false,
+          "expected": {
+            "break": "Q-B0889F9E6",
+            "proof": "R-B864E0456",
+            "start": 625,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5EFC76725",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-94CB4E3A8",
+          "passed": false,
+          "expected": {
+            "break": "Q-B0889F9E6",
+            "proof": "R-04A5EFF39",
+            "start": 624,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-9AFD204ED",
+          "passed": false,
+          "expected": {
+            "break": "Q-F0973EEBB",
+            "proof": "R-04A5EFF39",
+            "start": 247,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-A44AD26B1",
+          "passed": false,
+          "expected": {
+            "break": "Q-A99447380",
+            "proof": "R-9BB987F8F",
+            "start": 620,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-51A123245",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-A5F9FC9D8",
+          "passed": false,
+          "expected": {
+            "break": "Q-8D7145D07",
+            "proof": "R-3F24CEF67",
+            "start": 615,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-A9AEEB7C6",
+          "passed": false,
+          "expected": {
+            "break": "Q-082533955",
+            "proof": "R-04A5EFF39",
+            "start": 239,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-5B87941C4",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-B8071DD2D",
+          "passed": false,
+          "expected": {
+            "break": "Q-6ADF4DAC8",
+            "proof": "R-3F24CEF67",
+            "start": 254,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-BC6A7367D",
+          "passed": false,
+          "expected": {
+            "break": "Q-8F262C0B7",
+            "proof": "R-3F24CEF67",
+            "start": 230,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-60580BD07",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-C59FBC99C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-51A123245",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-EE71516F1",
+          "passed": false,
+          "expected": {
+            "break": "Q-1043C2084",
+            "proof": "R-9BB987F8F",
+            "start": 235,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-51A123245",
+          "family": "switch-after-open"
+        },
+        {
+          "spot": "P-F72432C77",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-7BB8922E4",
+          "family": "unsettled"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "matinee": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "complete": 3,
+        "cut-before-close": 9,
+        "unsigned": 3,
+        "cut-after-close": 6,
+        "proposed-late-cut": 6,
+        "dropped-close": 3
+      },
+      "mismatches_by_incident": {
+        "I-E496E25AC": 3,
+        "I-02AEF3C95": 9,
+        "I-B9A5F1086": 3,
+        "I-F1579A1B1": 6,
+        "I-186FD6A3F": 6,
+        "I-42C2ADE4F": 3
+      },
+      "cases": [
+        {
+          "spot": "P-0971967EB",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E496E25AC",
+          "family": "complete"
+        },
+        {
+          "spot": "P-0EC15C7C3",
+          "passed": false,
+          "expected": {
+            "break": "Q-30827143F",
+            "proof": "R-0D7793F60",
+            "start": 250,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-10C7BF079",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-B9A5F1086",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-123576009",
+          "passed": false,
+          "expected": {
+            "break": "Q-24C6A70CA",
+            "proof": "R-0D7793F60",
+            "start": 260,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-276371A36",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E496E25AC",
+          "family": "complete"
+        },
+        {
+          "spot": "P-288AB32CD",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E496E25AC",
+          "family": "complete"
+        },
+        {
+          "spot": "P-299950144",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-2B7FB3FD8",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-493193033",
+          "passed": false,
+          "expected": {
+            "break": "Q-4C7F2BD96",
+            "proof": "R-0D7793F60",
+            "start": 913,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-5F5647C45",
+          "passed": false,
+          "expected": {
+            "break": "Q-86E7C2AE8",
+            "proof": "R-4230090BC",
+            "start": 334,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-6A023B238",
+          "passed": false,
+          "expected": {
+            "break": "Q-A38CF1827",
+            "proof": "R-0D7793F60",
+            "start": 904,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-70F5D6B15",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-7A8A62F2D",
+          "passed": false,
+          "expected": {
+            "break": "Q-461624744",
+            "proof": "R-B5B181DC0",
+            "start": 328,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-42C2ADE4F",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-82D4B559A",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-8BCDE78A1",
+          "passed": false,
+          "expected": {
+            "break": "Q-C2C99D6BF",
+            "proof": "R-B5B181DC0",
+            "start": 909,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-42C2ADE4F",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-8C09E34ED",
+          "passed": false,
+          "expected": {
+            "break": "Q-24C6A70CA",
+            "proof": "R-4230090BC",
+            "start": 259,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-8F2423686",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-42C2ADE4F",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-9A23FCDEE",
+          "passed": false,
+          "expected": {
+            "break": "Q-86E7C2AE8",
+            "proof": "R-0D7793F60",
+            "start": 335,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-A301110F8",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-A44562EDA",
+          "passed": false,
+          "expected": {
+            "break": "Q-DC6FF4D9D",
+            "proof": "R-0D7793F60",
+            "start": 324,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-B52EC6486",
+          "passed": false,
+          "expected": {
+            "break": "Q-59B5B7E09",
+            "proof": "R-4230090BC",
+            "start": 919,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-BE1997A32",
+          "passed": false,
+          "expected": {
+            "break": "Q-86E7C2AE8",
+            "proof": "R-4230090BC",
+            "start": 337,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-C50E433B8",
+          "passed": false,
+          "expected": {
+            "break": "Q-4C7F2BD96",
+            "proof": "R-4230090BC",
+            "start": 915,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-D815BE04C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-DD2A37D5A",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        },
+        {
+          "spot": "P-E5CE01540",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-B9A5F1086",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-E73EFC85C",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-F1579A1B1",
+          "family": "cut-after-close"
+        },
+        {
+          "spot": "P-F0DA8BEB6",
+          "passed": false,
+          "expected": {
+            "break": "Q-24C6A70CA",
+            "proof": "R-4230090BC",
+            "start": 258,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-186FD6A3F",
+          "family": "proposed-late-cut"
+        },
+        {
+          "spot": "P-F2936B9C3",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-B9A5F1086",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-F86478A83",
+          "passed": false,
+          "expected": {
+            "break": "Q-30827143F",
+            "proof": "R-0D7793F60",
+            "start": 248,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-02AEF3C95",
+          "family": "cut-before-close"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    },
+    "overnight": {
+      "test_cases": 30,
+      "test_cases_passed": 0,
+      "test_cases_failed": 30,
+      "mismatches_by_family": {
+        "wrong-audio": 9,
+        "audition-finished-first": 6,
+        "complete": 6,
+        "audition-cutoff": 3,
+        "unsigned": 3,
+        "dropped-close": 3
+      },
+      "mismatches_by_incident": {
+        "I-34F316810": 9,
+        "I-F6C015311": 6,
+        "I-8034DDCE8": 6,
+        "I-E3159B869": 3,
+        "I-28DFDDE8A": 3,
+        "I-59230B8A8": 3
+      },
+      "cases": [
+        {
+          "spot": "P-02A309D3D",
+          "passed": false,
+          "expected": {
+            "break": "Q-2F32A01E0",
+            "proof": "R-EB204FFEC",
+            "start": 527,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-049A65D5A",
+          "passed": false,
+          "expected": {
+            "break": "Q-92372E84E",
+            "proof": "R-4D9F8DBF6",
+            "start": 293,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-05D3D4E08",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-12ED60646",
+          "passed": false,
+          "expected": {
+            "break": "Q-F4836E6EC",
+            "proof": "R-EB204FFEC",
+            "start": 288,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-141AFA348",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E3159B869",
+          "family": "audition-cutoff"
+        },
+        {
+          "spot": "P-1B33712ED",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-28DFDDE8A",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-1C2DF3E33",
+          "passed": false,
+          "expected": {
+            "break": "Q-2C27E8EAA",
+            "proof": "R-EB204FFEC",
+            "start": 616,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-1F1E28ED2",
+          "passed": false,
+          "expected": {
+            "break": "Q-1A93AD52C",
+            "proof": "R-4D9F8DBF6",
+            "start": 606,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-33E43AC72",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-28DFDDE8A",
+          "family": "unsigned"
+        },
+        {
+          "spot": "P-40B2E78FD",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-4417A685E",
+          "passed": false,
+          "expected": {
+            "break": "Q-5C008684E",
+            "proof": "R-FC256CBDB",
+            "start": 610,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-59230B8A8",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-46A26F9C7",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-5114446D1",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E3159B869",
+          "family": "audition-cutoff"
+        },
+        {
+          "spot": "P-564B289AA",
+          "passed": false,
+          "expected": {
+            "break": "Q-0A307C784",
+            "proof": "R-EB204FFEC",
+            "start": 279,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-5ED86790C",
+          "passed": false,
+          "expected": {
+            "break": "Q-087B5840F",
+            "proof": "R-FC256CBDB",
+            "start": 522,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-59230B8A8",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-61BDE45AE",
+          "passed": false,
+          "expected": {
+            "break": "Q-381064BC5",
+            "proof": "R-4D9F8DBF6",
+            "start": 532,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-67F2AFAC2",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-6F6861B81",
+          "passed": false,
+          "expected": {
+            "break": "Q-F89FF73C2",
+            "proof": "R-4D9F8DBF6",
+            "start": 621,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-70B09DBE1",
+          "passed": false,
+          "expected": {
+            "break": "Q-47901FFF0",
+            "proof": "R-FC256CBDB",
+            "start": 284,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-59230B8A8",
+          "family": "dropped-close"
+        },
+        {
+          "spot": "P-843C0A7D9",
+          "passed": false,
+          "expected": {
+            "break": "Q-0A307C784",
+            "proof": "R-4D9F8DBF6",
+            "start": 280,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-A23DA9A41",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-AD4D963FE",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-8034DDCE8",
+          "family": "complete"
+        },
+        {
+          "spot": "P-CAF621C3A",
+          "passed": false,
+          "expected": {
+            "break": "Q-1A93AD52C",
+            "proof": "R-EB204FFEC",
+            "start": 608,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-DA358C2D0",
+          "passed": false,
+          "expected": {
+            "break": "Q-18A34FF3A",
+            "proof": "R-4D9F8DBF6",
+            "start": 519,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-F6C015311",
+          "family": "audition-finished-first"
+        },
+        {
+          "spot": "P-DAF4537DE",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-E3159B869",
+          "family": "audition-cutoff"
+        },
+        {
+          "spot": "P-DCA2E532D",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-E84218EE8",
+          "passed": false,
+          "expected": {
+            "break": "Q-18A34FF3A",
+            "proof": "R-EB204FFEC",
+            "start": 518,
+            "status": "aired"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-EA87A067A",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-EAB3DE67E",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-34F316810",
+          "family": "wrong-audio"
+        },
+        {
+          "spot": "P-EE9B7CF01",
+          "passed": false,
+          "expected": {
+            "status": "open"
+          },
+          "actual": null,
+          "incident": "I-28DFDDE8A",
+          "family": "unsigned"
+        }
+      ],
+      "error": "planner exited 1: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/app/planner/__main__.py\", line 25, in <module>\n    main()\n  File \"/app/planner/__main__.py\", line 17, in main\n    proofs = eligible_reports(shift, reports)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/planner/eligibility.py\", line 5, in eligible_reports\n    raise NotImplementedError(\"resolve the signed airchecks\")\nNotImplementedError: resolve the signed airchecks"
+    }
+  }
+}

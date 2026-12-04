@@ -1,0 +1,9 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "max",
+  "exit": 0,
+  "submitted": true,
+  "agent_seconds": 3519.98,
+  "source_job": "dry-v111-e",
+  "verifier_version": "1.1.3"
+}

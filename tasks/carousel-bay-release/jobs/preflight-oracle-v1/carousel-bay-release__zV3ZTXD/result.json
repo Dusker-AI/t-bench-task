@@ -1,0 +1,19 @@
+{
+  "id": "19d5cb8b-c9bc-488a-967d-ed06ecd0212e",
+  "task_name": "dusker-ai/carousel-bay-release",
+  "trial_name": "carousel-bay-release__zV3ZTXD",
+  "task_checksum": "0ef816f9caef01d07f828b093275b2d9f2f6f66c16b4c664e4b33a8ccf71e37a",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "started_at": "2026-11-21T22:21:04.651759Z",
+  "finished_at": "2026-11-21T22:21:23.804829Z",
+  "exception_type": null
+}

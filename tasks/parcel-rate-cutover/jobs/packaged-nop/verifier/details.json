@@ -1,0 +1,43 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": false,
+   "packages": 170,
+   "error": "rater exited 1: rater: not implemented\n",
+   "packages_passed": 0,
+   "packages_failed": 170
+  },
+  "hidden_mem": {
+   "passed": false,
+   "packages": 170,
+   "error": "rater exited 1: rater: not implemented\n",
+   "packages_passed": 0,
+   "packages_failed": 170
+  },
+  "hidden_abe": {
+   "passed": false,
+   "packages": 150,
+   "error": "rater exited 1: rater: not implemented\n",
+   "packages_passed": 0,
+   "packages_failed": 150
+  },
+  "hidden_ftw": {
+   "passed": false,
+   "packages": 170,
+   "error": "rater exited 1: rater: not implemented\n",
+   "packages_passed": 0,
+   "packages_failed": 170
+  }
+ },
+ "summary": {
+  "passed": false,
+  "test_cases": 660,
+  "test_cases_passed": 0,
+  "mismatches_by_case_family": {
+   "visible:rater-failed": 170,
+   "hidden_mem:rater-failed": 170,
+   "hidden_abe:rater-failed": 150,
+   "hidden_ftw:rater-failed": 170
+  }
+ }
+}

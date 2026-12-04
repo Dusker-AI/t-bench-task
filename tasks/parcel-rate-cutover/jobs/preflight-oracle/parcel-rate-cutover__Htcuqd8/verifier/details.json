@@ -1,0 +1,46 @@
+{
+ "datasets": {
+  "visible": {
+   "passed": true,
+   "packages": 170,
+   "packages_passed": 170,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  },
+  "hidden_mem": {
+   "passed": true,
+   "packages": 170,
+   "packages_passed": 170,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  },
+  "hidden_abe": {
+   "passed": true,
+   "packages": 150,
+   "packages_passed": 150,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  },
+  "hidden_ftw": {
+   "passed": true,
+   "packages": 170,
+   "packages_passed": 170,
+   "packages_failed": 0,
+   "unknown_packages": [],
+   "unparseable_rows": 0,
+   "failures": []
+  }
+ },
+ "summary": {
+  "passed": true,
+  "test_cases": 660,
+  "test_cases_passed": 660,
+  "mismatches_by_case_family": {}
+ }
+}
