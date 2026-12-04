@@ -1,1 +1,0 @@
-A completed planner snapshot was scored before stopping further self-tests.

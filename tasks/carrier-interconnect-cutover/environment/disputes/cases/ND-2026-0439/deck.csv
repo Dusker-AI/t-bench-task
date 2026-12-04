@@ -1,7 +1,0 @@
-prefix,destination,country,class,rate_peak,rate_offpeak,effective_date
-244,Angola - Fixed,AO,FIXED,0.1180,0.1095,2026-01-01
-2449,Angola - Mobile,AO,MOBILE,0.1640,0.1520,2026-01-01
-55,Brazil - Fixed,BR,FIXED,0.0145,0.0128,2026-04-01
-2389,Cape Verde - Mobile,CV,MOBILE,0.2780,0.2590,2026-01-01
-2588,Mozambique - Mobile,MZ,MOBILE,0.2250,0.2085,2026-07-01
-1,United States,US,FIXED,0.0038,0.0038,2026-04-01

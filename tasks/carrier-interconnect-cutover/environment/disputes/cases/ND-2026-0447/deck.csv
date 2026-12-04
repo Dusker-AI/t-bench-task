@@ -1,4 +1,0 @@
-prefix,destination,country,class,rate_peak,rate_offpeak,effective_date
-52,Mexico - Fixed,MX,FIXED,0.0061,0.0052,2026-07-01
-5255,Mexico - Major Cities,MX,FIXED,0.0039,0.0034,2026-04-01
-1,United States,US,FIXED,0.0038,0.0038,2026-07-01
