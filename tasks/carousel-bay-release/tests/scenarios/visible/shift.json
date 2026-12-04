@@ -1,0 +1,125 @@
+{
+  "carousels": [
+    {
+      "bay_capacity": {
+        "B-17": 3,
+        "B-29": 3,
+        "B-53": 3,
+        "B-57": 3,
+        "B-62": 3,
+        "B-87": 3
+      },
+      "id": "CT-17",
+      "start_detent": 3,
+      "windows": {
+        "R-06": {
+          "cycles": 2,
+          "drain": [],
+          "isolation_card": "IR-384197.png"
+        },
+        "R-19": {
+          "clearance_card": "CR-404785.png",
+          "cycles": 6,
+          "draft_stamp": "04186",
+          "drain": [],
+          "handover": [
+            {
+              "note": "Logged both entries for the next desk.",
+              "seq": 18,
+              "source": "audit"
+            },
+            {
+              "note": "One full turn was logged, and the tote stayed in its seat the whole time.",
+              "seq": 15,
+              "source": "bench",
+              "trial_row": "filled"
+            },
+            {
+              "directive": "filled",
+              "note": "Keep using the row with the solid seal.",
+              "seq": 14,
+              "source": "release"
+            },
+            {
+              "directive": "ratify",
+              "note": "Authorize the row from entry 15 if the full-turn bench test qualified.",
+              "reference": 15,
+              "seq": 17,
+              "source": "release"
+            }
+          ],
+          "isolation_card": "IR-943766.png"
+        }
+      }
+    }
+  ],
+  "totes": [
+    {
+      "bay": "B-17",
+      "carousel": "CT-17",
+      "docket": 12,
+      "first": "R-19",
+      "id": "T-786",
+      "last": "R-19",
+      "points": 8
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-17",
+      "docket": 15,
+      "first": "R-19",
+      "id": "T-823",
+      "last": "R-19",
+      "points": 9
+    },
+    {
+      "bay": "B-57",
+      "carousel": "CT-17",
+      "docket": 18,
+      "first": "R-19",
+      "id": "T-860",
+      "last": "R-19",
+      "points": 10
+    },
+    {
+      "bay": "B-62",
+      "carousel": "CT-17",
+      "docket": 21,
+      "first": "R-19",
+      "id": "T-897",
+      "last": "R-19",
+      "points": 11
+    },
+    {
+      "bay": "B-29",
+      "carousel": "CT-17",
+      "docket": 24,
+      "first": "R-19",
+      "id": "T-934",
+      "last": "R-19",
+      "points": 12
+    },
+    {
+      "bay": "B-87",
+      "carousel": "CT-17",
+      "docket": 27,
+      "first": "R-19",
+      "id": "T-971",
+      "last": "R-19",
+      "points": 13
+    },
+    {
+      "bay": "B-62",
+      "carousel": "CT-17",
+      "docket": 30,
+      "first": "R-06",
+      "id": "T-1008",
+      "last": "R-06",
+      "points": 14
+    }
+  ],
+  "windows": [
+    "R-19",
+    "R-06"
+  ]
+}

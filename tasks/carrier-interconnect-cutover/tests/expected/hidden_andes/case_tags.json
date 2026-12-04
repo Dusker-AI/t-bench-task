@@ -1,0 +1,1018 @@
+{
+ "C:LIM1-2611-0675539": [
+  "S3_half_even",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0675796": [
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0675840": [],
+ "C:LIM1-2611-0675862": [],
+ "C:LIM1-2611-0676095": [
+  "S1_longest_prefix",
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0676217": [
+  "S3_half_even",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0676254": [
+  "S5_end_band",
+  "S3_half_even",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0676318": [],
+ "C:LIM1-2611-0676554": [],
+ "C:LIM1-2611-0676629": [],
+ "C:LIM1-2611-0677060": [
+  "P2_2024_terms",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0677331": [
+  "S1_longest_prefix",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0677707": [
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0677854": [
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0678395": [
+  "S3_half_even",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0678473": [
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0678749": [
+  "S1_longest_prefix",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0679041": [
+  "S3_half_even",
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0679251": [
+  "S3_half_even",
+  "D2_increment_by_period"
+ ],
+ "C:LIM1-2611-0679818": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0680109": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0680490": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0680552": [],
+ "C:LIM1-2611-0680643": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0681407": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0681684": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0681996": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0682736": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0682751": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0682757": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:LIM1-2611-0682857": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0683133": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0683326": [
+  "P1_stated_dates"
+ ],
+ "C:LIM1-2611-0684121": [],
+ "C:LIM1-2611-0684476": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0684719": [],
+ "C:LIM1-2611-0684862": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0685004": [],
+ "C:LIM1-2611-0685252": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0685351": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0685533": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1",
+  "D8_notice_by_destination"
+ ],
+ "C:LIM1-2611-0685786": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S5_end_band",
+  "D3_a2_replaces_a1",
+  "D8_notice_by_destination"
+ ],
+ "C:LIM1-2611-0685824": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0686225": [],
+ "C:LIM1-2611-0686664": [
+  "S4_trunk_zero_removed"
+ ],
+ "C:LIM1-2611-0687178": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0687861": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0687905": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0688078": [],
+ "C:LIM1-2611-0688512": [],
+ "C:LIM1-2611-0688793": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0689180": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0689367": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0690202": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "C:LIM1-2611-0690273": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ],
+ "C:LIM1-2611-0690494": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0690623": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "C:LIM1-2611-0691400": [],
+ "C:LIM1-2611-0691634": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1",
+  "D8_notice_by_destination"
+ ],
+ "C:LIM1-2611-0691730": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0691756": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0691805": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0691826": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt"
+ ],
+ "C:LIM1-2611-0691972": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "D3_a2_replaces_a1"
+ ],
+ "C:LIM1-2611-0692043": [
+  "S2_zero_not_billed"
+ ],
+ "C:LIM1-2611-0692098": [
+  "P3_neo_2026",
+  "S1_longest_prefix"
+ ],
+ "C:LIM1-2611-0692348": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1",
+  "D8_notice_by_destination"
+ ],
+ "C:LIM1-2611-0692451": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0137600": [],
+ "C:MIA2-2611-0138139": [
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0138175": [
+  "S1_longest_prefix",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:MIA2-2611-0138230": [
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0138403": [
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0138541": [
+  "P2_2024_terms",
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0139053": [
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0139298": [
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0139449": [
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D5_neo_by_period"
+ ],
+ "C:MIA2-2611-0139682": [],
+ "C:MIA2-2611-0139800": [],
+ "C:MIA2-2611-0140037": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0140148": [
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0140283": [
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0140338": [
+  "S4_011_kept",
+  "D2_increment_by_period"
+ ],
+ "C:MIA2-2611-0141087": [
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0141271": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt",
+  "D5_neo_by_period"
+ ],
+ "C:MIA2-2611-0141391": [],
+ "C:MIA2-2611-0141639": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:MIA2-2611-0142056": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0142466": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D5_neo_by_period"
+ ],
+ "C:MIA2-2611-0142823": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0142906": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0143331": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0143631": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0143828": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0144332": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0144937": [
+  "P2_2024_terms",
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0146082": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt"
+ ],
+ "C:MIA2-2611-0146161": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0146386": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0146566": [
+  "D1_decrease_notice"
+ ],
+ "C:MIA2-2611-0146639": [
+  "S4_011_kept"
+ ],
+ "C:MIA2-2611-0146893": [],
+ "C:MIA2-2611-0146918": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0147083": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0147135": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0147189": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0147381": [],
+ "C:MIA2-2611-0147913": [
+  "S4_trunk_zero_removed",
+  "D6_no_holidays"
+ ],
+ "C:MIA2-2611-0148060": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0148563": [],
+ "C:MIA2-2611-0148762": [
+  "P2_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:MIA2-2611-0148840": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1"
+ ],
+ "L:Argentina - Fixed|OFFPEAK|0.0092": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Argentina - Fixed|PEAK|0.0105": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Argentina - Mobile|OFFPEAK|0.0415": [
+  "D2_increment_by_period"
+ ],
+ "L:Argentina - Mobile|OFFPEAK|0.0440": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Argentina - Mobile|PEAK|0.0475": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Bolivia - Fixed|OFFPEAK|0.0655": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Bolivia - Fixed|PEAK|0.0710": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Bolivia - Mobile|OFFPEAK|0.0905": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Bolivia - Mobile|PEAK|0.0985": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Chile - Fixed|OFFPEAK|0.0110": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Chile - Fixed|PEAK|0.0125": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Chile - Mobile|OFFPEAK|0.0170": [
+  "S3_half_even"
+ ],
+ "L:Chile - Mobile|OFFPEAK|0.0180": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Chile - Mobile|PEAK|0.0195": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:China - Fixed|OFFPEAK|0.0048": [
+  "S4_011_kept"
+ ],
+ "L:China - Fixed|PEAK|0.0054": [
+  "S4_011_kept"
+ ],
+ "L:China - Mobile|OFFPEAK|0.0055": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:China - Mobile|PEAK|0.0061": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Colombia - Fixed|OFFPEAK|0.0078": [
+  "S5_end_band"
+ ],
+ "L:Colombia - Fixed|PEAK|0.0089": [
+  "S5_end_band",
+  "S4_011_kept"
+ ],
+ "L:Colombia - Mobile|OFFPEAK|0.0105": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Colombia - Mobile|OFFPEAK|0.0115": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Colombia - Mobile|PEAK|0.0118": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Colombia - Mobile|PEAK|0.0129": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Fixed|OFFPEAK|0.0560": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Fixed|PEAK|0.0610": [
+  "S5_end_band",
+  "S3_half_even",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Mobile|OFFPEAK|0.0690": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Mobile|OFFPEAK|0.0735": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Mobile|PEAK|0.0745": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Ecuador - Mobile|PEAK|0.0795": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:France - Fixed|OFFPEAK|0.0060": [
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:France - Fixed|PEAK|0.0071": [
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:France - Mobile|OFFPEAK|0.0380": [
+  "P2_2024_terms",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:France - Mobile|PEAK|0.0395": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Germany - Fixed|OFFPEAK|0.0047": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept"
+ ],
+ "L:Germany - Fixed|PEAK|0.0058": [
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept"
+ ],
+ "L:Germany - Mobile|OFFPEAK|0.0455": [
+  "P2_2024_terms",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1"
+ ],
+ "L:Germany - Mobile|PEAK|0.0475": [
+  "P2_2024_terms",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1"
+ ],
+ "L:Italy - Fixed|OFFPEAK|0.0058": [
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Italy - Fixed|PEAK|0.0069": [
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Italy - Mobile|OFFPEAK|0.0370": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Italy - Mobile|OFFPEAK|0.0395": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Italy - Mobile|PEAK|0.0385": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Italy - Mobile|PEAK|0.0412": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Mexico - Fixed|OFFPEAK|0.0052": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Mexico - Fixed|PEAK|0.0061": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Mexico - Major Cities|OFFPEAK|0.0034": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Mexico - Major Cities|PEAK|0.0039": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Fixed|OFFPEAK|0.0079": [
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Fixed|OFFPEAK|0.0085": [
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Fixed|PEAK|0.0091": [
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Fixed|PEAK|0.0098": [
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Mobile|OFFPEAK|0.0195": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Mobile|OFFPEAK|0.0215": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Mobile|PEAK|0.0215": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Peru - Mobile|PEAK|0.0235": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Spain - Fixed|OFFPEAK|0.0055": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Spain - Fixed|PEAK|0.0064": [
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Spain - Mobile|OFFPEAK|0.0350": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ],
+ "L:Spain - Mobile|OFFPEAK|0.0375": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ],
+ "L:Spain - Mobile|PEAK|0.0368": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S5_end_band",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ],
+ "L:Spain - Mobile|PEAK|0.0395": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S5_end_band",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ],
+ "L:United Kingdom - Fixed|OFFPEAK|0.0041": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:United Kingdom - Fixed|PEAK|0.0052": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:United Kingdom - Mobile|OFFPEAK|0.0195": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:United Kingdom - Mobile|PEAK|0.0215": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:United States|OFFPEAK|0.0038": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:United States|OFFPEAK|0.0042": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:United States|PEAK|0.0038": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:United States|PEAK|0.0042": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Fixed|OFFPEAK|0.0440": [
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Fixed|PEAK|0.0480": [
+  "S4_011_kept",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Mobile|OFFPEAK|0.0835": [
+  "P2_2024_terms",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Mobile|OFFPEAK|0.0880": [
+  "P2_2024_terms",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Mobile|PEAK|0.0905": [
+  "P2_2024_terms",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "L:Venezuela - Mobile|PEAK|0.0955": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D6_no_holidays"
+ ],
+ "S:NEO|0.0120": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt",
+  "D5_neo_by_period"
+ ],
+ "S:NEO|0.0185": [
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "S4_trunk_zero_removed",
+  "S4_011_kept",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt",
+  "D5_neo_by_period"
+ ],
+ "T": [
+  "P1_stated_dates",
+  "P2_2024_terms",
+  "P3_neo_2026",
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S3_invoice_rounding",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S3_half_even",
+  "S4_011_kept",
+  "D1_decrease_notice",
+  "D2_increment_by_period",
+  "D3_a2_replaces_a1",
+  "D4_blank_origin_exempt",
+  "D5_neo_by_period",
+  "D6_no_holidays",
+  "D8_notice_by_destination"
+ ]
+}

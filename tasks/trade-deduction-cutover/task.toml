@@ -1,0 +1,30 @@
+schema_version = "1.0"
+
+artifacts = ["/app/dedcheck"]
+
+[task]
+name = "dusker-ai/trade-deduction-cutover"
+version = "1.2.0"
+description = "Replace a packaged-food manufacturer's legacy trade-promotion deduction engine: settle every retailer claim (approved, disputed, reason code, each deal's allowable and applied amount) and each retailer's totals from a customer trade agreement with superseding amendments, deal sheets and deal amendments, an item master and price list and the deductions team's notes, and reproduce the black-box legacy engine wherever those documents defer to it, despite an outdated vendor guide; graded per claim, deal line and retailer total on hidden deduction batches"
+authors = [{ name = "Dusker AI" }]
+
+[metadata]
+author_name = "Dusker AI"
+category = "Finance"
+subcategory = "Trade promotion deductions"
+tags = ["consumer-goods", "trade-promotion", "deductions", "legacy-replacement", "black-box", "superseding-documents"]
+expert_time_estimate_hours = 6.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

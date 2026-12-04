@@ -1,0 +1,34 @@
+{
+ "version": "1.0.0",
+ "test_cases": 756,
+ "datasets": {
+  "visible": {
+   "period_id": "HLM-US-2026H1",
+   "catalog": "Harrow Lane Music Publishing: main US catalog",
+   "writers": 180,
+   "share_lines": 25,
+   "test_cases": 205
+  },
+  "hidden_acquired": {
+   "period_id": "HLM-BW-2026H1",
+   "catalog": "Bramblewood Songs catalog (acquired by Harrow Lane on 2026-01-31)",
+   "writers": 128,
+   "share_lines": 60,
+   "test_cases": 188
+  },
+  "hidden_foreign": {
+   "period_id": "HLM-INT-2025H2",
+   "catalog": "Harrow Lane Music Publishing: international roster",
+   "writers": 125,
+   "share_lines": 58,
+   "test_cases": 183
+  },
+  "hidden_screen": {
+   "period_id": "HLM-SCR-2026H1",
+   "catalog": "Harrow Lane Screen: film and television catalog",
+   "writers": 120,
+   "share_lines": 60,
+   "test_cases": 180
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+  "approvals": {
+    "B-17952126E0": {
+      "S-B61EFB16BF": "R-D6D828DEDC"
+    },
+    "B-1BB6DFEE51": {
+      "S-0ACF034B3E": "R-355729AA3F"
+    },
+    "B-2ED0DC9FC0": {
+      "S-3C56001F58": "R-F4AA77C7EF"
+    },
+    "B-37A825314E": {
+      "S-AB96E0DBB2": "R-98DEDAE9E5",
+      "S-AE7DCCCA23": "R-98DEDAE9E5"
+    },
+    "B-3B2015DD68": {
+      "S-2AD851C6AE": "R-4E05CEB176",
+      "S-F5C1BC6BB1": "R-4E05CEB176"
+    },
+    "B-3D64BE4616": {
+      "S-BD8A69C6AA": "R-BAD4CA46EE"
+    },
+    "B-5411B25349": {
+      "S-2AD851C6AE": "R-41D1B5EAD4"
+    },
+    "B-7309DFA081": {
+      "S-11392F6774": "R-7F6D31CC8B",
+      "S-13D89E7279": "R-7F6D31CC8B"
+    },
+    "B-7471C83AFB": {
+      "S-B1CA88C476": "R-E2A7812977",
+      "S-F8E81DE33F": "R-E2A7812977"
+    },
+    "B-7984B061C9": {
+      "S-11392F6774": "R-E955F39F55",
+      "S-57F7D896AD": "R-E955F39F55"
+    },
+    "B-8DEFC2CBF8": {
+      "S-B52716821E": "R-DC0BEB0888"
+    },
+    "B-9C9A8D01E8": {
+      "S-A1360C7774": "R-11A13F4B9B",
+      "S-B1CA88C476": "R-11A13F4B9B"
+    },
+    "B-AAAC26B9D8": {
+      "S-C1B3EADB5C": "R-CAC3CECF68"
+    },
+    "B-CB98F6010A": {
+      "S-59B2257BFB": "R-DE87329EF3",
+      "S-6A3A9F995C": "R-DE87329EF3"
+    },
+    "B-D93C0749BA": {
+      "S-3C56001F58": "R-1A1963D4F6"
+    },
+    "B-E74F5A8B62": {
+      "S-AB96E0DBB2": "R-A939D2A368",
+      "S-E90315BA0D": "R-A939D2A368"
+    },
+    "B-E92F509A47": {
+      "S-B52716821E": "R-CBC6ED7970"
+    },
+    "B-F278A7F5E9": {
+      "S-59B2257BFB": "R-EC39DD6E86"
+    }
+  },
+  "families": {
+    "B-0B9686AE06": "none",
+    "B-17952126E0": "first",
+    "B-1BB6DFEE51": "first",
+    "B-2ED0DC9FC0": "first",
+    "B-315BE9A323": "none",
+    "B-37A825314E": "any",
+    "B-3B2015DD68": "any",
+    "B-3D64BE4616": "first",
+    "B-3D9ED31846": "none",
+    "B-5411B25349": "earlier",
+    "B-7309DFA081": "any",
+    "B-7471C83AFB": "any",
+    "B-7984B061C9": "any",
+    "B-8DEFC2CBF8": "later",
+    "B-9C9A8D01E8": "any",
+    "B-9E1377AB3F": "none",
+    "B-AAAC26B9D8": "first",
+    "B-CB98F6010A": "any",
+    "B-D93C0749BA": "later",
+    "B-E1B09D091A": "none",
+    "B-E74F5A8B62": "any",
+    "B-E92F509A47": "first",
+    "B-F278A7F5E9": "earlier",
+    "B-F784741E12": "none"
+  },
+  "records": {
+    "B-0B9686AE06": {
+      "slot": "S-9D8C53687E"
+    },
+    "B-17952126E0": {
+      "slot": "S-0ACF034B3E"
+    },
+    "B-1BB6DFEE51": {
+      "slot": "S-B1545CDA6E"
+    },
+    "B-2ED0DC9FC0": {
+      "slot": "S-F489BDC0B6"
+    },
+    "B-315BE9A323": {
+      "slot": "S-3FEC7C97A5"
+    },
+    "B-37A825314E": {
+      "proof": "R-98DEDAE9E5",
+      "slot": "S-AE7DCCCA23"
+    },
+    "B-3B2015DD68": {
+      "proof": "R-4E05CEB176",
+      "slot": "S-F5C1BC6BB1"
+    },
+    "B-3D64BE4616": {
+      "proof": "R-BAD4CA46EE",
+      "slot": "S-BD8A69C6AA"
+    },
+    "B-3D9ED31846": {
+      "slot": "S-E34D8913F2"
+    },
+    "B-5411B25349": {
+      "proof": "R-41D1B5EAD4",
+      "slot": "S-2AD851C6AE"
+    },
+    "B-7309DFA081": {
+      "proof": "R-7F6D31CC8B",
+      "slot": "S-13D89E7279"
+    },
+    "B-7471C83AFB": {
+      "proof": "R-E2A7812977",
+      "slot": "S-B1CA88C476"
+    },
+    "B-7984B061C9": {
+      "proof": "R-E955F39F55",
+      "slot": "S-57F7D896AD"
+    },
+    "B-8DEFC2CBF8": {
+      "proof": "R-DC0BEB0888",
+      "slot": "S-B52716821E"
+    },
+    "B-9C9A8D01E8": {
+      "proof": "R-11A13F4B9B",
+      "slot": "S-A1360C7774"
+    },
+    "B-9E1377AB3F": {
+      "slot": "S-0D871C156D"
+    },
+    "B-AAAC26B9D8": {
+      "proof": "R-CAC3CECF68",
+      "slot": "S-C1B3EADB5C"
+    },
+    "B-CB98F6010A": {
+      "proof": "R-DE87329EF3",
+      "slot": "S-6A3A9F995C"
+    },
+    "B-D93C0749BA": {
+      "proof": "R-1A1963D4F6",
+      "slot": "S-3C56001F58"
+    },
+    "B-E1B09D091A": {
+      "slot": "S-59223ACFCF"
+    },
+    "B-E74F5A8B62": {
+      "proof": "R-A939D2A368",
+      "slot": "S-E90315BA0D"
+    },
+    "B-E92F509A47": {
+      "slot": "S-D8042447F8"
+    },
+    "B-F278A7F5E9": {
+      "slot": "S-10818D3568"
+    },
+    "B-F784741E12": {
+      "slot": "S-2C522069F4"
+    }
+  }
+}

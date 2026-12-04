@@ -1,0 +1,4299 @@
+{
+ "batch_id": "NBH-PROF-20261031-IND",
+ "cycle_date": "2026-10-31",
+ "claim_count": 122,
+ "claims": [
+  {
+   "claim_id": "NB261025-98743",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T12:30:00-04:00",
+   "member_id": "NBH6358961",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-14",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-17295",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T14:45:00-07:00",
+   "member_id": "NBH5666439",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-13",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-13",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-62610",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T08:40:00-04:00",
+   "member_id": "NBH8505803",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-13",
+     "hcpcs": "85025",
+     "modifiers": [],
+     "units": 1,
+     "charge": 30.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-13",
+     "hcpcs": "85027",
+     "modifiers": [],
+     "units": 1,
+     "charge": 24.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-13",
+     "hcpcs": "36415",
+     "modifiers": [],
+     "units": 1,
+     "charge": 12.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-15446",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T16:10:00-04:00",
+   "member_id": "NBH4811761",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-27",
+     "hcpcs": "99213",
+     "modifiers": [
+      "25"
+     ],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-27",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-54722",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T10:12:00-05:00",
+   "member_id": "NBH9830798",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-05",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-05",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-22027",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T10:48:00-05:00",
+   "member_id": "NBH3128779",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-15",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-15",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": "1904775263"
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-70209",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T17:05:00-05:00",
+   "member_id": "NBH2736326",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-22",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 100.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-22",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP",
+      "XE"
+     ],
+     "units": 2,
+     "charge": 90.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-39777",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T13:40:00-05:00",
+   "member_id": "NBH7676139",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M75.111",
+    "M17.11"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-22",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-22",
+     "hcpcs": "20610",
+     "modifiers": [],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-22",
+     "hcpcs": "20553",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-71605",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T13:00:00-05:00",
+   "member_id": "NBH8563982",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-26",
+     "hcpcs": "11042",
+     "modifiers": [],
+     "units": 1,
+     "charge": 320.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-46248",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T10:00:00-04:00",
+   "member_id": "NBH6358961",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-14",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-89537",
+   "frequency_code": "7",
+   "original_claim_id": "NB261012-62854",
+   "received_at": "2026-10-28T11:35:00-04:00",
+   "member_id": "NBH9450972",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-11",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-11",
+     "hcpcs": "99213",
+     "modifiers": [
+      "25"
+     ],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261020-36122",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-20T09:15:00-04:00",
+   "member_id": "NBH8945119",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-95225",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T18:50:00-05:00",
+   "member_id": "NBH5168411",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-18",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-18",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-19593",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T10:20:00-05:00",
+   "member_id": "NBH3138115",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-23",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-23",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-23",
+     "hcpcs": "96372",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 3,
+     "charge": 165.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-70714",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T18:20:00-05:00",
+   "member_id": "NBH9863774",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 50.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-25",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP",
+      "59"
+     ],
+     "units": 2,
+     "charge": 84.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-72064",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T13:40:00-07:00",
+   "member_id": "NBH9598315",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "99211",
+     "modifiers": [
+      "XE"
+     ],
+     "units": 1,
+     "charge": 28.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-71359",
+   "frequency_code": "7",
+   "original_claim_id": "NB261006-65715",
+   "received_at": "2026-10-27T09:30:00-05:00",
+   "member_id": "NBH7799350",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-03",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-34455",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T09:35:00-05:00",
+   "member_id": "NBH1087340",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-30852",
+   "frequency_code": "7",
+   "original_claim_id": "NB261006-12945",
+   "received_at": "2026-10-27T16:05:00+00:00",
+   "member_id": "NBH2039828",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-25220",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T16:45:00-07:00",
+   "member_id": "NBH6989834",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "99214",
+     "modifiers": [
+      "25"
+     ],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-73593",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T09:20:00-05:00",
+   "member_id": "NBH8563982",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-26",
+     "hcpcs": "11045",
+     "modifiers": [],
+     "units": 2,
+     "charge": 190.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-41149",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T15:30:00-05:00",
+   "member_id": "NBH5955464",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "20610",
+     "modifiers": [
+      "76",
+      "KX",
+      "GA",
+      "GZ",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-70826",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T15:30:00-05:00",
+   "member_id": "NBH1257696",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "96367",
+     "modifiers": [],
+     "units": 1,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-62112",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T14:45:00-05:00",
+   "member_id": "NBH7738429",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-27",
+     "hcpcs": "11042",
+     "modifiers": [],
+     "units": 2,
+     "charge": 640.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-27",
+     "hcpcs": "11045",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-79726",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T11:20:00-04:00",
+   "member_id": "NBH2541791",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-08",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-08",
+     "hcpcs": "76942",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 1,
+     "charge": 160.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-16829",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T15:45:00-04:00",
+   "member_id": "NBH8698153",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-14",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-37484",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T13:20:00-04:00",
+   "member_id": "NBH9477941",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-87923",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T14:05:00-04:00",
+   "member_id": "NBH3482291",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1904775263",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-26",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-26",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": "1467353847"
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-60735",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T11:10:00-05:00",
+   "member_id": "NBH2254891",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-17",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 2,
+     "charge": 170.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-89306",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T11:00:00-04:00",
+   "member_id": "NBH1572991",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-09-26",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-09-26",
+     "hcpcs": "73600",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-70883",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T15:35:00-06:00",
+   "member_id": "NBH6236717",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-06",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-06",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-23127",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T14:15:00-04:00",
+   "member_id": "NBH4820635",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-21",
+     "hcpcs": "96372",
+     "modifiers": [
+      "59"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-60527",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T17:30:00-04:00",
+   "member_id": "NBH3002894",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-21",
+     "hcpcs": "96372",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-58495",
+   "frequency_code": "8",
+   "original_claim_id": "NB261014-24012",
+   "received_at": "2026-10-26T11:30:00-04:00",
+   "member_id": "NBH3215554",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "J06.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-13",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-13",
+     "hcpcs": "81002",
+     "modifiers": [],
+     "units": 1,
+     "charge": 15.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-22606",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T09:30:00-05:00",
+   "member_id": "NBH9647236",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-13",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-13",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT",
+      "25"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-23755",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T15:00:00-04:00",
+   "member_id": "NBH5195018",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-59960",
+   "frequency_code": "7",
+   "original_claim_id": "NB261020-36122",
+   "received_at": "2026-10-22T08:00:00-07:00",
+   "member_id": "NBH8945119",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-13131",
+   "frequency_code": "7",
+   "original_claim_id": "NB261023-94713",
+   "received_at": "2026-10-28T08:15:00-05:00",
+   "member_id": "NBH2736601",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 6,
+     "charge": 12.6,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-75971",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T13:35:00-06:00",
+   "member_id": "NBH3470236",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "93000",
+     "modifiers": [],
+     "units": 1,
+     "charge": 60.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-71290",
+   "frequency_code": "7",
+   "original_claim_id": "NB261006-12945",
+   "received_at": "2026-10-27T16:05:00+00:00",
+   "member_id": "NBH2039828",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-03",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-74057",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T16:20:00-05:00",
+   "member_id": "NBH4598877",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-15",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 50.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-15",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 45.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-69735",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T08:35:00-05:00",
+   "member_id": "NBH3191462",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "J1885",
+     "modifiers": [],
+     "units": 10,
+     "charge": 34.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-72575",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T14:20:00-05:00",
+   "member_id": "NBH2736601",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-29597",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T08:50:00-05:00",
+   "member_id": "NBH7332421",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-22",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-22",
+     "hcpcs": "20610",
+     "modifiers": [
+      " lt",
+      "xs "
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-64536",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T08:35:00-05:00",
+   "member_id": "NBH8202150",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "Z00.00"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "G0439",
+     "modifiers": [],
+     "units": 1,
+     "charge": 175.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-25",
+     "hcpcs": "90686",
+     "modifiers": [],
+     "units": 1,
+     "charge": 42.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-25",
+     "hcpcs": "90471",
+     "modifiers": [],
+     "units": 1,
+     "charge": 28.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-33558",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T11:25:00-05:00",
+   "member_id": "NBH2046117",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1621026164",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 3,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 84.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-25687",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T15:50:00-05:00",
+   "member_id": "NBH2793727",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-13",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-13",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-13",
+     "hcpcs": "96372",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-10558",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T15:30:00-05:00",
+   "member_id": "NBH1235811",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-09-29",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-09-29",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 16,
+     "charge": 33.6,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-63860",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T15:45:00-05:00",
+   "member_id": "NBH8229899",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-06",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-06",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 16,
+     "charge": 33.6,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-50895",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-21T19:10:00-07:00",
+   "member_id": "NBH9742389",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-10",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-10",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 8,
+     "charge": 16.8,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-69636",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T18:05:00-05:00",
+   "member_id": "NBH6134183",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 100.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-25",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 42.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-74934",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T15:40:00-05:00",
+   "member_id": "NBH2998559",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-06",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-06",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-87839",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T11:25:00-04:00",
+   "member_id": "NBH5007010",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M75.111",
+    "M17.11"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-14238",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T12:40:00-04:00",
+   "member_id": "NBH7458137",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-22",
+     "hcpcs": "20610",
+     "modifiers": [
+      "50"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261021-97806",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-21T09:50:00-07:00",
+   "member_id": "NBH9963909",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-01",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-01",
+     "hcpcs": "93000",
+     "modifiers": [],
+     "units": 1,
+     "charge": 60.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-53272",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T07:15:00-05:00",
+   "member_id": "NBH7589651",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-25",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-95592",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T07:30:00-05:00",
+   "member_id": "NBH3513103",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 8,
+     "charge": 16.8,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-85276",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T09:15:00-05:00",
+   "member_id": "NBH7643305",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-16",
+     "hcpcs": "99214",
+     "modifiers": [
+      "25"
+     ],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-16",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-47975",
+   "frequency_code": "7",
+   "original_claim_id": "NB261022-46363",
+   "received_at": "2026-10-27T14:15:00-04:00",
+   "member_id": "NBH9807312",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-78250",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T09:00:00-05:00",
+   "member_id": "NBH9586539",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-18",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-18",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 6,
+     "charge": 12.6,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-46363",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-22T11:00:00-04:00",
+   "member_id": "NBH9807312",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-72375",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T10:00:00-05:00",
+   "member_id": "NBH6803385",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-28",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-28",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-28",
+     "hcpcs": "J3301",
+     "modifiers": [],
+     "units": 4,
+     "charge": 72.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-56993",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T10:40:00-04:00",
+   "member_id": "NBH9920022",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-01",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-01",
+     "hcpcs": "73600",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-48086",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T17:10:00-05:00",
+   "member_id": "NBH6102221",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-24",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-24",
+     "hcpcs": "93000",
+     "modifiers": [],
+     "units": 1,
+     "charge": 60.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-34171",
+   "frequency_code": "7",
+   "original_claim_id": "NB261006-65715",
+   "received_at": "2026-10-27T09:30:00-05:00",
+   "member_id": "NBH7799350",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-45970",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T17:30:00-05:00",
+   "member_id": "NBH2438934",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-24",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 100.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-24",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 90.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-18328",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T14:50:00-07:00",
+   "member_id": "NBH1923003",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-18256",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T10:40:00-05:00",
+   "member_id": "NBH9497810",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-15",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-15",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-24015",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T12:25:00-05:00",
+   "member_id": "NBH6571869",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M75.111",
+    "M17.11"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-23",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-23",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-23",
+     "hcpcs": "20553",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-31721",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T11:05:00-05:00",
+   "member_id": "NBH6114966",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "59"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-31184",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T17:05:00-07:00",
+   "member_id": "NBH1302886",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-79078",
+   "frequency_code": "7",
+   "original_claim_id": "NB261020-36122",
+   "received_at": "2026-10-22T13:30:00+00:00",
+   "member_id": "NBH8945119",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-84113",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T09:40:00-06:00",
+   "member_id": "NBH1218656",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261021-28198",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-21T17:30:00-05:00",
+   "member_id": "NBH5901406",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1724544808",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-10",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 100.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-10",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 90.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-23972",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T16:40:00-06:00",
+   "member_id": "NBH5943246",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-10",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-57276",
+   "frequency_code": "7",
+   "original_claim_id": "NB261029-72375",
+   "received_at": "2026-10-30T09:00:00-05:00",
+   "member_id": "NBH6803385",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-28",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-28",
+     "hcpcs": "J3301",
+     "modifiers": [],
+     "units": 4,
+     "charge": 72.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-22055",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T12:15:00-04:00",
+   "member_id": "NBH4855962",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-27",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-70555",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T07:10:00-05:00",
+   "member_id": "NBH8679752",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "J06.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "81002",
+     "modifiers": [],
+     "units": 1,
+     "charge": 15.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-17429",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T12:25:00-05:00",
+   "member_id": "NBH4955728",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-27",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-27",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "units": 1,
+     "charge": 48.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-27",
+     "hcpcs": "36415",
+     "modifiers": [],
+     "units": 1,
+     "charge": 12.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-37624",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T18:35:00-05:00",
+   "member_id": "NBH1375998",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-36949",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-22T07:45:00-06:00",
+   "member_id": "NBH9990578",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1621026164",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-18",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 3,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-18",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 84.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-81741",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T09:05:00-07:00",
+   "member_id": "NBH3965393",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "I48.91",
+    "R00.2"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261020-24430",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-19T21:40:00-05:00",
+   "member_id": "NBH7057225",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-14",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-14",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "59"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-97860",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T14:15:00-06:00",
+   "member_id": "NBH2047114",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-15",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-16",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-99163",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T08:05:00-04:00",
+   "member_id": "NBH6581359",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-07",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT",
+      "59"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-07",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-75478",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T08:35:00-07:00",
+   "member_id": "NBH1541116",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-85359",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T13:15:00-05:00",
+   "member_id": "NBH9586539",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-18",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 3,
+     "charge": 165.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261020-24037",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-20T12:55:00-05:00",
+   "member_id": "NBH7284423",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-02",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-49219",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T14:40:00-04:00",
+   "member_id": "NBH3482291",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-26",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-36146",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T18:05:00-05:00",
+   "member_id": "NBH6661745",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261025-59052",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-25T16:10:00-04:00",
+   "member_id": "NBH6872476",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-20",
+     "hcpcs": "96372",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-78815",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T12:50:00+00:00",
+   "member_id": "NBH7953378",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "J06.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-26",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-26",
+     "hcpcs": "81002",
+     "modifiers": [],
+     "units": 1,
+     "charge": 15.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-35322",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T11:55:00-05:00",
+   "member_id": "NBH2541544",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "J3301",
+     "modifiers": [],
+     "units": 2,
+     "charge": 36.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-95773",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T09:40:00-04:00",
+   "member_id": "NBH8678608",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-02",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "units": 1,
+     "charge": 48.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-02",
+     "hcpcs": "36415",
+     "modifiers": [],
+     "units": 1,
+     "charge": 12.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-16668",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-22T09:45:00-06:00",
+   "member_id": "NBH9672497",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "J06.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-17",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-17",
+     "hcpcs": "81002",
+     "modifiers": [],
+     "units": 1,
+     "charge": 15.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-10973",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T13:10:00-04:00",
+   "member_id": "NBH3856072",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "96366",
+     "modifiers": [],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-19",
+     "hcpcs": "96372",
+     "modifiers": [
+      "XU"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261021-51523",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-21T08:40:00+00:00",
+   "member_id": "NBH5214318",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261030-24840",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-30T17:50:00+00:00",
+   "member_id": "NBH3038887",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-79389",
+   "frequency_code": "8",
+   "original_claim_id": "NB261027-23755",
+   "received_at": "2026-10-29T16:30:00-04:00",
+   "member_id": "NBH5195018",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-12394",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T13:02:00-05:00",
+   "member_id": "NBH1540224",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-74034",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T08:55:00-05:00",
+   "member_id": "NBH9529408",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M75.111",
+    "M17.11"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 2,
+     "charge": 420.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261022-58782",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-22T15:35:00+00:00",
+   "member_id": "NBH9194657",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1621026164",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-07",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 90.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-07",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 42.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-52263",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T10:15:00-05:00",
+   "member_id": "NBH3556534",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "80048",
+     "modifiers": [],
+     "units": 1,
+     "charge": 38.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "36415",
+     "modifiers": [],
+     "units": 1,
+     "charge": 12.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-93392",
+   "frequency_code": "8",
+   "original_claim_id": "NB261022-46363",
+   "received_at": "2026-10-24T09:30:00-04:00",
+   "member_id": "NBH9807312",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-29059",
+   "frequency_code": "8",
+   "original_claim_id": "NB261010-14385",
+   "received_at": "2026-10-26T10:05:00-05:00",
+   "member_id": "NBH3556534",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1805842600",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-09",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "units": 1,
+     "charge": 48.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-09",
+     "hcpcs": "36415",
+     "modifiers": [],
+     "units": 1,
+     "charge": 12.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-47176",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T15:25:00-05:00",
+   "member_id": "NBH7704807",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-04",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-04",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 8,
+     "charge": 16.8,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-16266",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T09:50:00-04:00",
+   "member_id": "NBH5030898",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-20",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-20",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-20",
+     "hcpcs": "76942",
+     "modifiers": [
+      "XS"
+     ],
+     "units": 1,
+     "charge": 160.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-75931",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T12:10:00-04:00",
+   "member_id": "NBH7573264",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.0"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20610",
+     "modifiers": [
+      "50"
+     ],
+     "units": 2,
+     "charge": 420.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-66722",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T18:40:00-05:00",
+   "member_id": "NBH3287353",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1621026164",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "M62.81"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-19",
+     "hcpcs": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 100.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-19",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP",
+      "XE"
+     ],
+     "units": 2,
+     "charge": 84.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261026-68086",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-26T16:45:00-05:00",
+   "member_id": "NBH9066442",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "20610",
+     "modifiers": [
+      "KX",
+      "GA",
+      "GZ",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-24889",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T10:45:00-04:00",
+   "member_id": "NBH5195018",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-25",
+     "hcpcs": "20610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261028-43593",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-28T16:00:00-05:00",
+   "member_id": "NBH6154810",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-16",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 2,
+     "charge": 110.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-16",
+     "hcpcs": "J3301",
+     "modifiers": [],
+     "units": 4,
+     "charge": 72.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-24825",
+   "frequency_code": "7",
+   "original_claim_id": "NB261025-75971",
+   "received_at": "2026-10-27T08:50:00-06:00",
+   "member_id": "NBH3470236",
+   "billing_npi": "1027039639",
+   "rendering_npi": "1563699291",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-21",
+     "hcpcs": "99214",
+     "modifiers": [],
+     "units": 1,
+     "charge": 195.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-21",
+     "hcpcs": "93000",
+     "modifiers": [],
+     "units": 1,
+     "charge": 60.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 3,
+     "dos": "2026-10-21",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "units": 1,
+     "charge": 95.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-48117",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-24T12:00:00-04:00",
+   "member_id": "NBH3057244",
+   "billing_npi": "1402205938",
+   "rendering_npi": "1467353847",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-08",
+     "hcpcs": "20611",
+     "modifiers": [
+      "LT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-08",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "XS"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-85860",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T19:30:00+00:00",
+   "member_id": "NBH2266126",
+   "billing_npi": "1158378350",
+   "rendering_npi": "1208110258",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "J06.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "99213",
+     "modifiers": [],
+     "units": 1,
+     "charge": 135.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "81002",
+     "modifiers": [],
+     "units": 1,
+     "charge": 15.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-37752",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T13:50:00-05:00",
+   "member_id": "NBH3182110",
+   "billing_npi": "1401781996",
+   "rendering_npi": "1177879073",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "L97.512",
+    "E11.621"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-03",
+     "hcpcs": "97597",
+     "modifiers": [],
+     "units": 1,
+     "charge": 140.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261029-45944",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-29T10:30:00-05:00",
+   "member_id": "NBH8574245",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "K50.90",
+    "D50.9"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-22",
+     "hcpcs": "96365",
+     "modifiers": [],
+     "units": 1,
+     "charge": 260.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-22",
+     "hcpcs": "96372",
+     "modifiers": [
+      "59"
+     ],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261024-13570",
+   "frequency_code": "7",
+   "original_claim_id": "NB261007-92512",
+   "received_at": "2026-10-24T10:10:00-05:00",
+   "member_id": "NBH4639544",
+   "billing_npi": "1834468500",
+   "rendering_npi": "1621026164",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-05",
+     "hcpcs": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 2,
+     "charge": 90.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-05",
+     "hcpcs": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "units": 1,
+     "charge": 42.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-68632",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T13:05:00-05:00",
+   "member_id": "NBH9604521",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-09-30",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-09-30",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 22,
+     "charge": 46.2,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261023-15865",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-23T11:20:00-04:00",
+   "member_id": "NBH1750987",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "S93.401A",
+    "M25.571"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-02",
+     "hcpcs": "73610",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 115.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-02",
+     "hcpcs": "73600",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 85.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261017-58751",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-17T10:00:00-05:00",
+   "member_id": "NBH5678809",
+   "billing_npi": "1375253394",
+   "rendering_npi": "1067936181",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M17.11",
+    "M25.561"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-12",
+     "hcpcs": "20611",
+     "modifiers": [
+      "RT"
+     ],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-12",
+     "hcpcs": "20610",
+     "modifiers": [
+      "LT",
+      "59"
+     ],
+     "units": 1,
+     "charge": 210.0,
+     "rendering_npi": null
+    }
+   ]
+  },
+  {
+   "claim_id": "NB261027-95924",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-27T11:20:00-04:00",
+   "member_id": "NBH6509287",
+   "billing_npi": "1784224416",
+   "rendering_npi": "1004819581",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "M54.50",
+    "J45.909"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-01",
+     "hcpcs": "96372",
+     "modifiers": [],
+     "units": 1,
+     "charge": 55.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-01",
+     "hcpcs": "J1100",
+     "modifiers": [],
+     "units": 8,
+     "charge": 16.8,
+     "rendering_npi": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "batch_id": "BWP-DED-202609-R1086",
+ "retailer_id": "R-1086",
+ "batch_month": "2026-09",
+ "received_from": "2026-09-01",
+ "received_to": "2026-09-30",
+ "claim_files": [
+  "claims.csv"
+ ],
+ "scan_files": [
+  "backup/scan_data.csv"
+ ],
+ "shipment_files": [
+  "backup/shipments.csv"
+ ],
+ "proof_files": [
+  "backup/proof_of_performance.csv"
+ ]
+}

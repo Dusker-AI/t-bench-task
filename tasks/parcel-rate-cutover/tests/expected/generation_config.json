@@ -1,0 +1,25 @@
+{
+ "version": "1.0.0",
+ "datasets": {
+  "visible": {
+   "warehouse": "Reno, NV",
+   "packages": 170,
+   "charge_lines": 743
+  },
+  "hidden_mem": {
+   "warehouse": "Memphis, TN",
+   "packages": 170,
+   "charge_lines": 692
+  },
+  "hidden_abe": {
+   "warehouse": "Allentown, PA",
+   "packages": 150,
+   "charge_lines": 510
+  },
+  "hidden_ftw": {
+   "warehouse": "Fort Worth, TX",
+   "packages": 170,
+   "charge_lines": 723
+  }
+ }
+}

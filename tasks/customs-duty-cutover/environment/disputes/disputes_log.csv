@@ -1,0 +1,6 @@
+dispute_id,filer_code,entry_no,line_no,entry_date,code,dutycalc_amount,broker_amount,outcome,final_amount,reason,case_directory
+KD-2609-114,HLB,HLB-3906356-9,1,2026-09-17,DUTY,1936.48,1928.99,UPHELD,1928.99,"CBP converts foreign currency at the rate certified for the date of exportation (2026-09-14), as the broker did. DutyCalc 5 used the rate for the date of entry.",cases/KD-2609-114
+KD-2609-121,HLB,HLB-3317593-0,1,2026-09-16,S301,963.45,3211.50,UPHELD,3211.50,USTR-2026-0019 raised List 4A to 25% for goods entered on or after 2026-08-17. DutyCalc 5 still charges 7.5%.,cases/KD-2609-121
+KD-2609-127,HLB,HLB-1731209-5,,2026-09-16,MPF,32.71,33.58,UPHELD,33.58,The FY2026 fee notice sets the MPF minimum at $33.58 per entry. DutyCalc 5 still applies the FY2025 minimum of $32.71.,cases/KD-2609-127
+KD-2609-133,HLB,HLB-5913447-2,1,2026-09-17,S301,2327.50,0.00,REJECTED,2327.50,"The broker claimed the 9903.88.68 exclusion. That exclusion was extended only through 2026-09-15 (section 3 of the 2026-08-25 notice, as amended on 2026-09-08), so DutyCalc 5's List 3 duty is right.",cases/KD-2609-133
+KD-2609-138,HLB,HLB-8312539-7,1,2026-09-18,S232,4730.50,0.00,REJECTED,4730.50,"The USMCA claim makes the wire free of regular duty, but Section 232 duty applies whether or not a special program is claimed (Chapter 99 note 2). DutyCalc 5's amount is right.",cases/KD-2609-138

@@ -1,0 +1,2 @@
+deal_no,retailer_id,event,deal_type,rate,start_date,end_date,cap,settled_to_date,issued_date,proof
+BP-26-3791275,R-4471,June Pasta Month,BILLBACK,1.60,2026-06-01,2026-06-28,3000.00,1264.92,2026-04-21,

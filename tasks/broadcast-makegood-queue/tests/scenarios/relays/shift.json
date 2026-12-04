@@ -1,0 +1,455 @@
+{
+  "incidents": [
+    {
+      "id": "I-51A123245",
+      "ledger_missed": false
+    },
+    {
+      "id": "I-7BB8922E4",
+      "ledger_missed": true
+    },
+    {
+      "id": "I-60580BD07",
+      "ledger_missed": true
+    },
+    {
+      "id": "I-5EFC76725",
+      "ledger_missed": false
+    },
+    {
+      "id": "I-A358D4BFF",
+      "ledger_missed": true
+    },
+    {
+      "id": "I-5B87941C4",
+      "ledger_missed": false
+    }
+  ],
+  "spots": [
+    {
+      "docket": 3,
+      "due": "Q-8DAF57B56",
+      "id": "P-62DAA33C1",
+      "incident": "I-60580BD07",
+      "points": 18,
+      "ready": "Q-519A96FF2",
+      "sponsor": "V-9EC74FE68",
+      "station": "S-7FF74CEC5",
+      "ticks": 2
+    },
+    {
+      "docket": 2,
+      "due": "Q-8DAF57B56",
+      "id": "P-54A376A6E",
+      "incident": "I-5B87941C4",
+      "points": 22,
+      "ready": "Q-519A96FF2",
+      "sponsor": "V-3D2679719",
+      "station": "S-7FF74CEC5",
+      "ticks": 1
+    },
+    {
+      "docket": 5,
+      "due": "Q-F0973EEBB",
+      "id": "P-7480913E2",
+      "incident": "I-5EFC76725",
+      "points": 23,
+      "ready": "Q-082533955",
+      "sponsor": "V-A82A7E98C",
+      "station": "S-C8770E277",
+      "ticks": 2
+    },
+    {
+      "docket": 9,
+      "due": "Q-8F262C0B7",
+      "id": "P-F72432C77",
+      "incident": "I-7BB8922E4",
+      "points": 20,
+      "ready": "Q-8F262C0B7",
+      "sponsor": "V-7FE7B7741",
+      "station": "S-C8770E277",
+      "ticks": 1
+    },
+    {
+      "docket": 6,
+      "due": "Q-E5C1C1E39",
+      "id": "P-898E96CBD",
+      "incident": "I-5EFC76725",
+      "points": 26,
+      "ready": "Q-B0889F9E6",
+      "sponsor": "V-63529D26C",
+      "station": "S-77C02E843",
+      "ticks": 2
+    },
+    {
+      "docket": 4,
+      "due": "Q-6ADF4DAC8",
+      "id": "P-45E5AFEDF",
+      "incident": "I-7BB8922E4",
+      "points": 21,
+      "ready": "Q-6ADF4DAC8",
+      "sponsor": "V-9EC74FE68",
+      "station": "S-7FF74CEC5",
+      "ticks": 1
+    },
+    {
+      "docket": 1,
+      "due": "Q-F0973EEBB",
+      "id": "P-9AFD204ED",
+      "incident": "I-5B87941C4",
+      "points": 13,
+      "ready": "Q-1043C2084",
+      "sponsor": "V-CD26BB15B",
+      "station": "S-C8770E277",
+      "ticks": 1
+    },
+    {
+      "docket": 8,
+      "due": "Q-8D7145D07",
+      "id": "P-48B5B82F0",
+      "incident": "I-7BB8922E4",
+      "points": 22,
+      "ready": "Q-8D7145D07",
+      "sponsor": "V-EDD32211A",
+      "station": "S-77C02E843",
+      "ticks": 1
+    },
+    {
+      "docket": 3,
+      "due": "Q-E5C1C1E39",
+      "id": "P-94CB4E3A8",
+      "incident": "I-5B87941C4",
+      "points": 23,
+      "ready": "Q-B0889F9E6",
+      "sponsor": "V-A1D4734B6",
+      "station": "S-77C02E843",
+      "ticks": 1
+    },
+    {
+      "docket": 10,
+      "due": "Q-6ADF4DAC8",
+      "id": "P-1ABA95970",
+      "incident": "I-60580BD07",
+      "points": 30,
+      "ready": "Q-6ADF4DAC8",
+      "sponsor": "V-100038EF5",
+      "station": "S-7FF74CEC5",
+      "ticks": 2
+    },
+    {
+      "docket": 10,
+      "due": "Q-F0973EEBB",
+      "id": "P-52290FEA5",
+      "incident": "I-A358D4BFF",
+      "points": 20,
+      "ready": "Q-082533955",
+      "sponsor": "V-CD26BB15B",
+      "station": "S-C8770E277",
+      "ticks": 1
+    },
+    {
+      "docket": 1,
+      "due": "Q-519A96FF2",
+      "id": "P-3D7AF1F14",
+      "incident": "I-5B87941C4",
+      "points": 13,
+      "ready": "Q-5D760AF21",
+      "sponsor": "V-100038EF5",
+      "station": "S-7FF74CEC5",
+      "ticks": 1
+    },
+    {
+      "docket": 6,
+      "due": "Q-8DAF57B56",
+      "id": "P-4E3E8168F",
+      "incident": "I-A358D4BFF",
+      "points": 19,
+      "ready": "Q-519A96FF2",
+      "sponsor": "V-100038EF5",
+      "station": "S-7FF74CEC5",
+      "ticks": 1
+    },
+    {
+      "docket": 4,
+      "due": "Q-8F262C0B7",
+      "id": "P-BC6A7367D",
+      "incident": "I-60580BD07",
+      "points": 23,
+      "ready": "Q-8F262C0B7",
+      "sponsor": "V-A82A7E98C",
+      "station": "S-C8770E277",
+      "ticks": 1
+    },
+    {
+      "docket": 3,
+      "due": "Q-1043C2084",
+      "id": "P-EE71516F1",
+      "incident": "I-51A123245",
+      "points": 42,
+      "ready": "Q-1043C2084",
+      "sponsor": "V-CD26BB15B",
+      "station": "S-C8770E277",
+      "ticks": 2
+    },
+    {
+      "docket": 2,
+      "due": "Q-F0973EEBB",
+      "id": "P-A9AEEB7C6",
+      "incident": "I-5B87941C4",
+      "points": 25,
+      "ready": "Q-082533955",
+      "sponsor": "V-E10F958CE",
+      "station": "S-C8770E277",
+      "ticks": 1
+    },
+    {
+      "docket": 6,
+      "due": "Q-8F262C0B7",
+      "id": "P-2F08C48C9",
+      "incident": "I-60580BD07",
+      "points": 32,
+      "ready": "Q-8F262C0B7",
+      "sponsor": "V-CD26BB15B",
+      "station": "S-C8770E277",
+      "ticks": 2
+    },
+    {
+      "docket": 5,
+      "due": "Q-8D7145D07",
+      "id": "P-392922381",
+      "incident": "I-60580BD07",
+      "points": 30,
+      "ready": "Q-8D7145D07",
+      "sponsor": "V-7D8DB80EF",
+      "station": "S-77C02E843",
+      "ticks": 2
+    },
+    {
+      "docket": 8,
+      "due": "Q-F0973EEBB",
+      "id": "P-0922CF1F4",
+      "incident": "I-60580BD07",
+      "points": 21,
+      "ready": "Q-082533955",
+      "sponsor": "V-7FE7B7741",
+      "station": "S-C8770E277",
+      "ticks": 2
+    },
+    {
+      "docket": 7,
+      "due": "Q-082533955",
+      "id": "P-48E395775",
+      "incident": "I-A358D4BFF",
+      "points": 26,
+      "ready": "Q-8F262C0B7",
+      "sponsor": "V-E10F958CE",
+      "station": "S-C8770E277",
+      "ticks": 2
+    },
+    {
+      "docket": 2,
+      "due": "Q-A99447380",
+      "id": "P-3278D5A02",
+      "incident": "I-A358D4BFF",
+      "points": 30,
+      "ready": "Q-8D7145D07",
+      "sponsor": "V-A1D4734B6",
+      "station": "S-77C02E843",
+      "ticks": 2
+    },
+    {
+      "docket": 7,
+      "due": "Q-A99447380",
+      "id": "P-A44AD26B1",
+      "incident": "I-51A123245",
+      "points": 40,
+      "ready": "Q-A99447380",
+      "sponsor": "V-7D8DB80EF",
+      "station": "S-77C02E843",
+      "ticks": 2
+    },
+    {
+      "docket": 5,
+      "due": "Q-5D760AF21",
+      "id": "P-C59FBC99C",
+      "incident": "I-51A123245",
+      "points": 40,
+      "ready": "Q-5D760AF21",
+      "sponsor": "V-100038EF5",
+      "station": "S-7FF74CEC5",
+      "ticks": 2
+    },
+    {
+      "docket": 8,
+      "due": "Q-6ADF4DAC8",
+      "id": "P-B8071DD2D",
+      "incident": "I-60580BD07",
+      "points": 24,
+      "ready": "Q-6ADF4DAC8",
+      "sponsor": "V-8F494BC20",
+      "station": "S-7FF74CEC5",
+      "ticks": 1
+    },
+    {
+      "docket": 1,
+      "due": "Q-8D7145D07",
+      "id": "P-A5F9FC9D8",
+      "incident": "I-60580BD07",
+      "points": 26,
+      "ready": "Q-8D7145D07",
+      "sponsor": "V-63529D26C",
+      "station": "S-77C02E843",
+      "ticks": 1
+    },
+    {
+      "docket": 7,
+      "due": "Q-8DAF57B56",
+      "id": "P-7DD8468F8",
+      "incident": "I-5EFC76725",
+      "points": 23,
+      "ready": "Q-519A96FF2",
+      "sponsor": "V-8F494BC20",
+      "station": "S-7FF74CEC5",
+      "ticks": 2
+    },
+    {
+      "docket": 4,
+      "due": "Q-E5C1C1E39",
+      "id": "P-813A73B34",
+      "incident": "I-5B87941C4",
+      "points": 11,
+      "ready": "Q-A99447380",
+      "sponsor": "V-7D8DB80EF",
+      "station": "S-77C02E843",
+      "ticks": 1
+    },
+    {
+      "docket": 9,
+      "due": "Q-5D760AF21",
+      "id": "P-4CA61D976",
+      "incident": "I-A358D4BFF",
+      "points": 27,
+      "ready": "Q-6ADF4DAC8",
+      "sponsor": "V-3D2679719",
+      "station": "S-7FF74CEC5",
+      "ticks": 2
+    },
+    {
+      "docket": 9,
+      "due": "Q-E5C1C1E39",
+      "id": "P-4E7853FE3",
+      "incident": "I-A358D4BFF",
+      "points": 18,
+      "ready": "Q-B0889F9E6",
+      "sponsor": "V-7D8DB80EF",
+      "station": "S-77C02E843",
+      "ticks": 1
+    },
+    {
+      "docket": 10,
+      "due": "Q-E5C1C1E39",
+      "id": "P-257902033",
+      "incident": "I-60580BD07",
+      "points": 18,
+      "ready": "Q-B0889F9E6",
+      "sponsor": "V-EDD32211A",
+      "station": "S-77C02E843",
+      "ticks": 2
+    }
+  ],
+  "stations": [
+    {
+      "breaks": [
+        {
+          "id": "Q-8D7145D07",
+          "start": 615,
+          "ticks": 4
+        },
+        {
+          "id": "Q-A99447380",
+          "start": 620,
+          "ticks": 4
+        },
+        {
+          "id": "Q-B0889F9E6",
+          "start": 624,
+          "ticks": 3
+        },
+        {
+          "id": "Q-E5C1C1E39",
+          "start": 629,
+          "ticks": 3
+        }
+      ],
+      "id": "S-77C02E843",
+      "spacing": {
+        "V-63529D26C": 0,
+        "V-7D8DB80EF": 6,
+        "V-A1D4734B6": 2,
+        "V-EDD32211A": 2
+      }
+    },
+    {
+      "breaks": [
+        {
+          "id": "Q-8F262C0B7",
+          "start": 230,
+          "ticks": 4
+        },
+        {
+          "id": "Q-1043C2084",
+          "start": 235,
+          "ticks": 4
+        },
+        {
+          "id": "Q-082533955",
+          "start": 239,
+          "ticks": 4
+        },
+        {
+          "id": "Q-F0973EEBB",
+          "start": 247,
+          "ticks": 3
+        }
+      ],
+      "id": "S-C8770E277",
+      "spacing": {
+        "V-7FE7B7741": 0,
+        "V-A82A7E98C": 3,
+        "V-CD26BB15B": 7,
+        "V-E10F958CE": 0
+      }
+    },
+    {
+      "breaks": [
+        {
+          "id": "Q-6ADF4DAC8",
+          "start": 252,
+          "ticks": 4
+        },
+        {
+          "id": "Q-5D760AF21",
+          "start": 257,
+          "ticks": 4
+        },
+        {
+          "id": "Q-519A96FF2",
+          "start": 261,
+          "ticks": 4
+        },
+        {
+          "id": "Q-8DAF57B56",
+          "start": 266,
+          "ticks": 3
+        }
+      ],
+      "id": "S-7FF74CEC5",
+      "spacing": {
+        "V-100038EF5": 7,
+        "V-3D2679719": 1,
+        "V-8F494BC20": 2,
+        "V-9EC74FE68": 2
+      }
+    }
+  ]
+}

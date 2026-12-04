@@ -1,0 +1,2 @@
+deal_no,retailer_id,event,deal_type,rate,start_date,end_date,cap,settled_to_date,issued_date,proof
+BP-26-3721157,R-2290,Spring Soup Sale,SCAN,0.40,2026-03-02,2026-03-29,3500.00,1517.27,2026-02-02,

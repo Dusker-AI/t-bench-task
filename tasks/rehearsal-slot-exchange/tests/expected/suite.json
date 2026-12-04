@@ -1,0 +1,11 @@
+{
+  "scenarios": [
+    "training",
+    "borrowed-studio",
+    "first-call",
+    "paper-handoff",
+    "piano-call",
+    "late-change",
+    "public-reading"
+  ]
+}

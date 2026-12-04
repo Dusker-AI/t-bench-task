@@ -1,0 +1,747 @@
+{
+ "TWB-4785127-1#1": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785127-1#2": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785127-1#3": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785127-1#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#1": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#2": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#3": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#4": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#5": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#6": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785166-9#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785178-4#1": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785178-4#2": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785178-4#3": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785178-4#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785215-4#1": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785215-4#2": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785215-4#3": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785215-4#4": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785215-4#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#1": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#2": [
+  "D4_232_full_value",
+  "D5_spi_removes_ch99",
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#3": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#4": [
+  "S5_qty_decimal",
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#5": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#6": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785229-5#entry": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785245-1#1": [
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785245-1#2": [
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785245-1#3": [
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785245-1#4": [
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785245-1#entry": [
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#1": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#2": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#3": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#4": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#5": [
+  "D4_232_full_value",
+  "D5_spi_removes_ch99",
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785279-0#entry": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#1": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#2": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#3": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#4": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#5": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785309-5#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785312-9#1": [
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "S5_qty_decimal",
+  "D8_no_hmf"
+ ],
+ "TWB-4785312-9#2": [
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "S2_half_even",
+  "D2_ignore_notice3",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785312-9#3": [
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785312-9#entry": [
+  "L3_fx_entry_date",
+  "S2_half_even",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#1": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#2": [
+  "L1_fy2025_fees",
+  "S2_half_even",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#3": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#4": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#5": [
+  "L1_fy2025_fees",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785341-8#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#1": [
+  "L2_rev12_301",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#2": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#3": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#4": [
+  "L2_rev12_301",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#5": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#6": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785350-9#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#1": [
+  "S2_half_even",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#2": [
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#3": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#4": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#5": [
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785357-4#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#1": [
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#2": [
+  "L2_rev12_301",
+  "S2_half_even",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#3": [
+  "S2_half_even",
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#4": [
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#5": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#6": [
+  "S2_half_even",
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#7": [
+  "L2_rev12_301",
+  "S3_mpf_on_total",
+  "D2_ignore_notice3",
+  "D8_no_hmf"
+ ],
+ "TWB-4785372-3#entry": [
+  "S3_mpf_on_total",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#1": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#2": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#3": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#4": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#5": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#6": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#7": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#8": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785392-1#entry": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785431-7#1": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785431-7#2": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785431-7#entry": [
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#1": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "S4_alloc_largest",
+  "D2_ignore_notice3",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#2": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#3": [
+  "L1_fy2025_fees",
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#4": [
+  "L1_fy2025_fees",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#5": [
+  "L1_fy2025_fees",
+  "S2_half_even",
+  "D1_no_in_transit",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#6": [
+  "L1_fy2025_fees",
+  "S4_alloc_largest",
+  "D8_no_hmf"
+ ],
+ "TWB-4785456-4#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785483-8#1": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785483-8#2": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785483-8#3": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785483-8#4": [
+  "L1_fy2025_fees",
+  "S2_half_even",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785483-8#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#1": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#2": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "S4_alloc_largest",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#3": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#4": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "D2_ignore_notice3",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#5": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "S2_half_even",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#6": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#7": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "S4_alloc_largest",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785504-1#entry": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "S2_half_even",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#1": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#2": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#3": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#4": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#5": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#6": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#7": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "S4_alloc_largest",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#8": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "S4_alloc_largest",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785521-5#entry": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#1": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#2": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#3": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#4": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#5": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#6": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#7": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785541-3#entry": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D6_fx_next_day",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#1": [
+  "L1_fy2025_fees",
+  "S2_half_even",
+  "S4_alloc_largest",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#2": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#3": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#4": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#5": [
+  "L1_fy2025_fees",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#6": [
+  "L1_fy2025_fees",
+  "S4_alloc_largest",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785544-7#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#1": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "S2_half_even",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#2": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#3": [
+  "L1_fy2025_fees",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#4": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#5": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "S2_half_even",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#6": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#7": [
+  "L1_fy2025_fees",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785574-4#entry": [
+  "L1_fy2025_fees",
+  "D8_no_hmf"
+ ],
+ "TWB-4785602-3#1": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785602-3#2": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785602-3#3": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785602-3#4": [
+  "L1_fy2025_fees",
+  "L2_rev12_301",
+  "L3_fx_entry_date",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785602-3#entry": [
+  "L1_fy2025_fees",
+  "L3_fx_entry_date",
+  "D8_no_hmf"
+ ],
+ "TWB-4785609-8#1": [
+  "S2_half_even",
+  "D4_232_full_value",
+  "D8_no_hmf"
+ ],
+ "TWB-4785609-8#2": [
+  "L2_rev12_301",
+  "D8_no_hmf"
+ ],
+ "TWB-4785609-8#3": [
+  "L2_rev12_301",
+  "S3_mpf_on_total",
+  "D2_notice3_replaces_all",
+  "D8_no_hmf"
+ ],
+ "TWB-4785609-8#entry": [
+  "S2_half_even",
+  "S3_mpf_on_total",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#1": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#2": [
+  "D4_232_full_value",
+  "D5_spi_removes_ch99",
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#3": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#4": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#5": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#6": [
+  "D4_232_full_value",
+  "D5_spi_removes_ch99",
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#7": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#8": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ],
+ "TWB-4785627-0#entry": [
+  "D7_no_usmca_mpf_exemption",
+  "D8_no_hmf"
+ ]
+}

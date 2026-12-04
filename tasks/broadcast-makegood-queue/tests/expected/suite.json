@@ -1,0 +1,11 @@
+{
+  "scenarios": [
+    "training",
+    "rainbreak",
+    "lunchtime",
+    "markets",
+    "relays",
+    "matinee",
+    "overnight"
+  ]
+}

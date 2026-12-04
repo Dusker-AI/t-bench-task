@@ -1,0 +1,138 @@
+{
+  "incidents": [
+    {
+      "id": "I-1B07BAA3D",
+      "ledger_missed": true
+    },
+    {
+      "id": "I-8132219A9",
+      "ledger_missed": false
+    },
+    {
+      "id": "I-4ECFF1C79",
+      "ledger_missed": false
+    },
+    {
+      "id": "I-8EFEF8683",
+      "ledger_missed": true
+    }
+  ],
+  "spots": [
+    {
+      "docket": 7,
+      "due": "Q-F684B51BC",
+      "id": "P-6153A275C",
+      "incident": "I-1B07BAA3D",
+      "points": 16,
+      "ready": "Q-B0B38FCC0",
+      "sponsor": "V-DF6426456",
+      "station": "S-497BAD701",
+      "ticks": 1
+    },
+    {
+      "docket": 1,
+      "due": "Q-41CBF1B03",
+      "id": "P-E53B165A3",
+      "incident": "I-1B07BAA3D",
+      "points": 30,
+      "ready": "Q-41CBF1B03",
+      "sponsor": "V-0B86BB70A",
+      "station": "S-497BAD701",
+      "ticks": 2
+    },
+    {
+      "docket": 5,
+      "due": "Q-F684B51BC",
+      "id": "P-49D34F94C",
+      "incident": "I-4ECFF1C79",
+      "points": 21,
+      "ready": "Q-41CBF1B03",
+      "sponsor": "V-42EAD4E5E",
+      "station": "S-497BAD701",
+      "ticks": 1
+    },
+    {
+      "docket": 2,
+      "due": "Q-B0B38FCC0",
+      "id": "P-313C5FD88",
+      "incident": "I-8EFEF8683",
+      "points": 27,
+      "ready": "Q-B0B38FCC0",
+      "sponsor": "V-0B86BB70A",
+      "station": "S-497BAD701",
+      "ticks": 2
+    },
+    {
+      "docket": 8,
+      "due": "Q-F684B51BC",
+      "id": "P-30A2FB53C",
+      "incident": "I-8EFEF8683",
+      "points": 14,
+      "ready": "Q-F684B51BC",
+      "sponsor": "V-0B86BB70A",
+      "station": "S-497BAD701",
+      "ticks": 1
+    },
+    {
+      "docket": 4,
+      "due": "Q-B0B38FCC0",
+      "id": "P-2132989BD",
+      "incident": "I-8132219A9",
+      "points": 23,
+      "ready": "Q-41CBF1B03",
+      "sponsor": "V-3EAD27C88",
+      "station": "S-497BAD701",
+      "ticks": 1
+    },
+    {
+      "docket": 3,
+      "due": "Q-41CBF1B03",
+      "id": "P-C1891E474",
+      "incident": "I-1B07BAA3D",
+      "points": 25,
+      "ready": "Q-41CBF1B03",
+      "sponsor": "V-DF6426456",
+      "station": "S-497BAD701",
+      "ticks": 1
+    },
+    {
+      "docket": 6,
+      "due": "Q-F684B51BC",
+      "id": "P-BBBC1C32D",
+      "incident": "I-8132219A9",
+      "points": 20,
+      "ready": "Q-41CBF1B03",
+      "sponsor": "V-3EAD27C88",
+      "station": "S-497BAD701",
+      "ticks": 2
+    }
+  ],
+  "stations": [
+    {
+      "breaks": [
+        {
+          "id": "Q-41CBF1B03",
+          "start": 764,
+          "ticks": 4
+        },
+        {
+          "id": "Q-B0B38FCC0",
+          "start": 770,
+          "ticks": 3
+        },
+        {
+          "id": "Q-F684B51BC",
+          "start": 776,
+          "ticks": 3
+        }
+      ],
+      "id": "S-497BAD701",
+      "spacing": {
+        "V-0B86BB70A": 1,
+        "V-3EAD27C88": 0,
+        "V-42EAD4E5E": 0,
+        "V-DF6426456": 0
+      }
+    }
+  ]
+}

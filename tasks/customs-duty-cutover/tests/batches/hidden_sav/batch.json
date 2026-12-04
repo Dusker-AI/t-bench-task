@@ -1,0 +1,13 @@
+{
+ "batch_id": "KHG-TWB-2026W37-38",
+ "broker": "Tidewater Customs Brokerage",
+ "broker_office": "Savannah, GA",
+ "filer_code": "TWB",
+ "importer": "Kestrel Home Goods, Inc.",
+ "importer_number": "27-441830200",
+ "ports": [
+  "1703"
+ ],
+ "first_entry_date": "2026-09-08",
+ "last_entry_date": "2026-09-18"
+}

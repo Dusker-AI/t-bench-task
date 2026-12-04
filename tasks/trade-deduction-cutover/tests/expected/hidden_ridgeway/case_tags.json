@@ -1,0 +1,696 @@
+{
+ "A:RF26-11144|BP-26-3961949": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-12504|BP-26-3962583": [
+  "D4_invoice_date"
+ ],
+ "A:RF26-13960|BP-26-3960447": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-13960|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D4_invoice_date",
+  "D6_latest_price",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-13960|BP-26-3976627": [
+  "S3_row_rounding",
+  "D6_latest_price"
+ ],
+ "A:RF26-14673|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "A:RF26-16017|BP-26-3976627": [
+  "D6_latest_price"
+ ],
+ "A:RF26-16511|BP-26-3965073": [],
+ "A:RF26-16623|BP-26-3961949": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-17415|BP-26-3966548": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-17415|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-18734|BP-26-3965073": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-20183|BP-26-3965073": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-20680|BP-26-3966548": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "A:RF26-22457|BP-26-3961949": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-23579|BP-26-3969457": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-23579|BP-26-3977534": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "D4_invoice_date"
+ ],
+ "A:RF26-24306|BP-26-3961949": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-24529|BP-26-3962583": [
+  "D4_invoice_date"
+ ],
+ "A:RF26-24675|BP-26-3965073": [],
+ "A:RF26-27152|BP-26-3969457": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-27152|BP-26-3977534": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "D4_invoice_date"
+ ],
+ "A:RF26-27501|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-31220|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-31555|BP-26-3967446": [
+  "P2_no_amendments",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-34818|BP-26-3967446": [
+  "P2_no_amendments",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-34818|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-35391|BP-26-3965073": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-37910|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-38351|BP-26-3961949": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-42164|BP-26-3962583": [],
+ "A:RF26-43744|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "A:RF26-44241|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-45278|BP-26-3961949": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-45278|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-45442|BP-26-3960447": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-47216|BP-26-3974194": [
+  "D8_lump_without_proof"
+ ],
+ "A:RF26-48181|BP-26-3977534": [],
+ "A:RF26-48867|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-52333|BP-26-3962583": [],
+ "A:RF26-52629|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-52865|BP-26-3966548": [
+  "S4_strict_codes"
+ ],
+ "A:RF26-54450|BP-26-3976627": [
+  "D4_invoice_date"
+ ],
+ "A:RF26-57093|BP-26-3970402": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-57971|BP-26-3960447": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-64150|BP-26-3966548": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "A:RF26-65090|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-67940|BP-26-3960447": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-67940|BP-26-3961949": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-68446|BP-26-3966548": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-69075|BP-26-3977534": [],
+ "A:RF26-71486|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-71533|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-77484|BP-26-3969457": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-77791|BP-26-3979036": [
+  "D8_lump_without_proof"
+ ],
+ "A:RF26-78366|BP-26-3967951": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:RF26-79935|BP-26-3960447": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-81271|BP-26-3965073": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "A:RF26-86630|BP-26-3969457": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "A:RF26-87986|BP-26-3961723": [
+  "D2_window_every_claim"
+ ],
+ "A:RF26-88139|BP-26-3976627": [
+  "D6_latest_price"
+ ],
+ "A:RF26-89073|BP-26-3965073": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "A:RF26-92220|BP-26-3962583": [
+  "D4_invoice_date"
+ ],
+ "A:RF26-92377|BP-26-3961723": [
+  "D2_window_every_claim",
+  "D4_invoice_date"
+ ],
+ "A:RF26-94819|BP-26-3961723": [
+  "D2_window_every_claim",
+  "D4_invoice_date"
+ ],
+ "A:RF26-95746|BP-26-3961723": [],
+ "A:RF26-99210|BP-26-3966548": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-10955": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-11144": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-11519": [
+  "P2_no_amendments"
+ ],
+ "C:RF26-11585": [
+  "P2_no_amendments",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-12504": [
+  "D4_invoice_date"
+ ],
+ "C:RF26-12981": [],
+ "C:RF26-13960": [
+  "P2_no_amendments",
+  "S3_claim_rounding",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-14673": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "C:RF26-16017": [],
+ "C:RF26-16511": [],
+ "C:RF26-16623": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-17072": [],
+ "C:RF26-17415": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-18734": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-20183": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-20352": [],
+ "C:RF26-20551": [],
+ "C:RF26-20680": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-22457": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-22949": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-23579": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-23872": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-24306": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-24529": [
+  "D4_invoice_date"
+ ],
+ "C:RF26-24675": [],
+ "C:RF26-25820": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-27152": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-27501": [
+  "S3_claim_rounding",
+  "S4_strict_codes"
+ ],
+ "C:RF26-27830": [
+  "D2_window_every_claim"
+ ],
+ "C:RF26-28939": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-29600": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-31220": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-31555": [
+  "P1_2024_terms",
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "D1_claim_date",
+  "D3_a2_replaces_a1",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-31689": [],
+ "C:RF26-32663": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-33349": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-34818": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-35391": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-35890": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-37910": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-38351": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-41578": [],
+ "C:RF26-42164": [],
+ "C:RF26-43339": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-43360": [],
+ "C:RF26-43744": [
+  "S3_claim_rounding",
+  "S4_strict_codes",
+  "S3_half_even"
+ ],
+ "C:RF26-44241": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-44544": [
+  "D4_invoice_date"
+ ],
+ "C:RF26-45278": [
+  "P1_2024_terms",
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even",
+  "D3_a2_replaces_a1",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-45442": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-45663": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-46716": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-46731": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-47216": [
+  "S4_strict_codes",
+  "D8_lump_without_proof",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-47431": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-48157": [
+  "D2_window_every_claim",
+  "D4_invoice_date"
+ ],
+ "C:RF26-48181": [],
+ "C:RF26-48796": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-48867": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-48891": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-49654": [
+  "S4_strict_codes",
+  "D2_window_every_claim",
+  "D4_invoice_date"
+ ],
+ "C:RF26-50599": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-52333": [],
+ "C:RF26-52629": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-52865": [],
+ "C:RF26-53519": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-54450": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D4_invoice_date",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-55777": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-56183": [],
+ "C:RF26-56948": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-57093": [],
+ "C:RF26-57971": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-58780": [],
+ "C:RF26-59026": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-60730": [],
+ "C:RF26-61784": [
+  "P2_no_amendments"
+ ],
+ "C:RF26-63682": [],
+ "C:RF26-63843": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-64150": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-65084": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-65090": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-66511": [],
+ "C:RF26-66832": [
+  "D2_window_every_claim"
+ ],
+ "C:RF26-67609": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-67940": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-68446": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-69075": [],
+ "C:RF26-70882": [
+  "P2_no_amendments"
+ ],
+ "C:RF26-71486": [],
+ "C:RF26-71533": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-73221": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-76613": [
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-77484": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-77791": [
+  "D8_lump_without_proof"
+ ],
+ "C:RF26-78339": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-78366": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-79935": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-80199": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "C:RF26-81271": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "C:RF26-82201": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-82657": [],
+ "C:RF26-86630": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-87986": [
+  "D2_window_every_claim"
+ ],
+ "C:RF26-88139": [],
+ "C:RF26-89073": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-89804": [
+  "P2_no_amendments",
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:RF26-90114": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:RF26-90379": [
+  "D4_invoice_date"
+ ],
+ "C:RF26-91609": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "C:RF26-92220": [
+  "D4_invoice_date"
+ ],
+ "C:RF26-92377": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-92442": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-94819": [
+  "S4_strict_codes",
+  "D2_window_every_claim"
+ ],
+ "C:RF26-94900": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "C:RF26-95746": [],
+ "C:RF26-96247": [],
+ "C:RF26-99210": [
+  "S4_strict_codes"
+ ],
+ "C:RF26-99803": [
+  "P1_2024_terms",
+  "D1_claim_date",
+  "D3_a2_replaces_a1"
+ ],
+ "R:R-3352": [
+  "P1_2024_terms",
+  "P2_no_amendments",
+  "S3_claim_rounding",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even",
+  "D1_claim_date",
+  "D2_window_every_claim",
+  "D3_a2_replaces_a1",
+  "D4_invoice_date",
+  "D8_lump_without_proof",
+  "D9_amend_whole_claim"
+ ]
+}

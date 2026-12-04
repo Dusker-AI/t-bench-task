@@ -1,0 +1,11 @@
+{
+ "period_id": "NGC-0544-202610",
+ "customer_id": "NGC-0544",
+ "billing_month": "2026-10",
+ "period_start": "2026-10-01",
+ "period_end": "2026-10-31",
+ "invoice_date": "2026-11-03",
+ "cdr_files": [
+  "cdrs/BOS1_202610.csv"
+ ]
+}

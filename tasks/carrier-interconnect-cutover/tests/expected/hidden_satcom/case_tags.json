@@ -1,0 +1,532 @@
+{
+ "C:DXB1-2610-0630333": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0630489": [],
+ "C:DXB1-2610-0630623": [
+  "P2_2024_terms"
+ ],
+ "C:DXB1-2610-0630655": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0630739": [],
+ "C:DXB1-2610-0630772": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0630882": [],
+ "C:DXB1-2610-0630985": [],
+ "C:DXB1-2610-0631114": [],
+ "C:DXB1-2610-0631174": [],
+ "C:DXB1-2610-0631302": [],
+ "C:DXB1-2610-0631443": [],
+ "C:DXB1-2610-0631725": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0631800": [],
+ "C:DXB1-2610-0632038": [
+  "S5_end_band"
+ ],
+ "C:DXB1-2610-0632100": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0632224": [],
+ "C:DXB1-2610-0632800": [],
+ "C:DXB1-2610-0632880": [],
+ "C:DXB1-2610-0633407": [
+  "S4_trunk_zero_removed"
+ ],
+ "C:DXB1-2610-0633593": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0633634": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0633704": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0634640": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0636255": [],
+ "C:DXB1-2610-0636272": [],
+ "C:DXB1-2610-0636307": [],
+ "C:DXB1-2610-0636512": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0636659": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0636807": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0636816": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0637424": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0637551": [],
+ "C:DXB1-2610-0637881": [
+  "S4_trunk_zero_removed"
+ ],
+ "C:DXB1-2610-0638148": [],
+ "C:DXB1-2610-0638291": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0638463": [
+  "S3_half_even",
+  "D6_no_holidays"
+ ],
+ "C:DXB1-2610-0638498": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0638525": [],
+ "C:DXB1-2610-0638835": [
+  "S1_longest_prefix",
+  "D6_no_holidays"
+ ],
+ "C:DXB1-2610-0638843": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed"
+ ],
+ "C:DXB1-2610-0639793": [
+  "S4_trunk_zero_removed"
+ ],
+ "C:DXB1-2610-0639827": [],
+ "C:DXB1-2610-0639848": [],
+ "C:DXB1-2610-0640128": [
+  "D4_blank_origin_exempt"
+ ],
+ "C:DXB1-2610-0640749": [],
+ "C:DXB1-2610-0640998": [],
+ "C:DXB1-2610-0641179": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0641213": [],
+ "C:DXB1-2610-0641590": [],
+ "C:DXB1-2610-0641767": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0641882": [],
+ "C:DXB1-2610-0641909": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0642231": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0642327": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0642433": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0642510": [],
+ "C:DXB1-2610-0642819": [],
+ "C:DXB1-2610-0642848": [],
+ "C:DXB1-2610-0643345": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0643408": [],
+ "C:DXB1-2610-0643513": [],
+ "C:DXB1-2610-0644362": [
+  "D1_decrease_notice"
+ ],
+ "C:DXB1-2610-0644398": [
+  "D4_blank_origin_exempt"
+ ],
+ "C:DXB1-2610-0644422": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0644628": [],
+ "C:DXB1-2610-0644740": [],
+ "C:DXB1-2610-0644908": [],
+ "C:DXB1-2610-0645040": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0645072": [],
+ "C:DXB1-2610-0645113": [
+  "S5_end_band"
+ ],
+ "C:DXB1-2610-0645964": [],
+ "C:DXB1-2610-0646174": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0646201": [],
+ "C:DXB1-2610-0646407": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0646568": [],
+ "C:DXB1-2610-0646679": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0646698": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0646717": [
+  "P2_2024_terms"
+ ],
+ "C:DXB1-2610-0646837": [],
+ "C:DXB1-2610-0646848": [
+  "S5_end_band",
+  "D1_decrease_notice"
+ ],
+ "C:DXB1-2610-0646874": [],
+ "C:DXB1-2610-0646907": [],
+ "C:DXB1-2610-0647330": [],
+ "C:DXB1-2610-0647773": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0648307": [
+  "D4_blank_origin_exempt"
+ ],
+ "C:DXB1-2610-0648314": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0648482": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0648611": [
+  "P2_2024_terms"
+ ],
+ "C:DXB1-2610-0648756": [],
+ "C:DXB1-2610-0648917": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0649027": [],
+ "C:DXB1-2610-0649406": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0649502": [],
+ "C:DXB1-2610-0650089": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0650289": [],
+ "C:DXB1-2610-0650365": [],
+ "C:DXB1-2610-0650747": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0650832": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0651006": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0651055": [],
+ "C:DXB1-2610-0651351": [],
+ "C:DXB1-2610-0651595": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0651636": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0651950": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0652131": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0652284": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0652646": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0652809": [
+  "S2_zero_not_billed"
+ ],
+ "C:DXB1-2610-0653391": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0653437": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0653826": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0654275": [
+  "S1_longest_prefix"
+ ],
+ "C:DXB1-2610-0654317": [
+  "S3_half_even"
+ ],
+ "C:DXB1-2610-0654400": [],
+ "C:DXB1-2610-0654419": [],
+ "L:Bangladesh - Mobile|OFFPEAK|0.0220": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Bangladesh - Mobile|PEAK|0.0240": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Germany - Fixed|OFFPEAK|0.0048": [
+  "S4_trunk_zero_removed",
+  "S5_end_band"
+ ],
+ "L:Germany - Fixed|PEAK|0.0060": [
+  "S4_trunk_zero_removed",
+  "S5_end_band"
+ ],
+ "L:Germany - Mobile|OFFPEAK|0.0460": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Germany - Mobile|PEAK|0.0480": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Greece - Fixed|OFFPEAK|0.0095": [],
+ "L:Greece - Fixed|PEAK|0.0110": [],
+ "L:Greece - Mobile|OFFPEAK|0.0495": [
+  "S1_longest_prefix",
+  "S5_end_band"
+ ],
+ "L:Greece - Mobile|PEAK|0.0520": [
+  "S1_longest_prefix",
+  "S5_end_band"
+ ],
+ "L:India - Fixed|OFFPEAK|0.0102": [],
+ "L:India - Fixed|PEAK|0.0115": [],
+ "L:India - Mobile|OFFPEAK|0.0085": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:India - Mobile|PEAK|0.0092": [
+  "P2_2024_terms",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Indonesia - Fixed|OFFPEAK|0.0285": [
+  "S3_half_even"
+ ],
+ "L:Indonesia - Fixed|PEAK|0.0310": [],
+ "L:Indonesia - Mobile|OFFPEAK|0.0355": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Indonesia - Mobile|PEAK|0.0385": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Latvia - Mobile|OFFPEAK|0.0580": [
+  "S1_longest_prefix"
+ ],
+ "L:Latvia - Mobile|PEAK|0.0610": [
+  "S1_longest_prefix"
+ ],
+ "L:Lithuania - Mobile|OFFPEAK|0.0560": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Lithuania - Mobile|PEAK|0.0590": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Myanmar - Mobile|OFFPEAK|0.1455": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Myanmar - Mobile|PEAK|0.1580": [
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Pakistan - Mobile|OFFPEAK|0.0660": [
+  "S5_end_band"
+ ],
+ "L:Pakistan - Mobile|PEAK|0.0715": [
+  "S5_end_band"
+ ],
+ "L:Philippines - Fixed|OFFPEAK|0.0715": [
+  "S5_end_band"
+ ],
+ "L:Philippines - Fixed|PEAK|0.0780": [
+  "S5_end_band"
+ ],
+ "L:Philippines - Mobile|OFFPEAK|0.0955": [],
+ "L:Philippines - Mobile|OFFPEAK|0.0995": [
+  "S3_invoice_rounding",
+  "S5_end_band",
+  "S3_half_even",
+  "D6_no_holidays"
+ ],
+ "L:Philippines - Mobile|PEAK|0.1040": [],
+ "L:Philippines - Mobile|PEAK|0.1085": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat BGAN|OFFPEAK|4.4500": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat BGAN|PEAK|4.4500": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat Fleet One|OFFPEAK|3.8500": [
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat Fleet One|PEAK|3.8500": [
+  "S2_zero_not_billed",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat FleetBroadband|OFFPEAK|3.6500": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat FleetBroadband|PEAK|3.6500": [
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat|OFFPEAK|4.1500": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Inmarsat|PEAK|4.1500": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Iridium|OFFPEAK|5.4500": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Iridium|PEAK|5.4500": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Thuraya|OFFPEAK|1.8900": [
+  "S1_longest_prefix",
+  "D6_no_holidays"
+ ],
+ "L:Satellite - Thuraya|PEAK|1.8900": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "D6_no_holidays"
+ ],
+ "L:Saudi Arabia - Mobile|OFFPEAK|0.0885": [
+  "D6_no_holidays"
+ ],
+ "L:Saudi Arabia - Mobile|PEAK|0.0960": [
+  "D6_no_holidays"
+ ],
+ "L:Somalia - Mobile - Hormuud Special|OFFPEAK|1.1200": [
+  "S2_zero_not_billed"
+ ],
+ "L:Somalia - Mobile - Hormuud Special|PEAK|1.1200": [],
+ "L:Somalia - Mobile|OFFPEAK|0.7400": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Somalia - Mobile|PEAK|0.7400": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Tunisia - Mobile|OFFPEAK|0.3400": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Tunisia - Mobile|PEAK|0.3400": [
+  "S1_longest_prefix",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:Ukraine - Fixed|OFFPEAK|0.1055": [
+  "S5_end_band",
+  "S3_half_even"
+ ],
+ "L:Ukraine - Fixed|PEAK|0.1150": [
+  "S5_end_band",
+  "S3_half_even"
+ ],
+ "L:Ukraine - Mobile|OFFPEAK|0.1340": [
+  "S2_zero_not_billed",
+  "D6_no_holidays"
+ ],
+ "L:Ukraine - Mobile|PEAK|0.1450": [
+  "S2_zero_not_billed",
+  "D6_no_holidays"
+ ],
+ "L:United Arab Emirates - Fixed|OFFPEAK|0.0820": [
+  "S5_end_band"
+ ],
+ "L:United Arab Emirates - Fixed|PEAK|0.0890": [
+  "S5_end_band"
+ ],
+ "L:United Arab Emirates - Mobile|OFFPEAK|0.0985": [
+  "S5_end_band",
+  "D1_decrease_notice"
+ ],
+ "L:United Arab Emirates - Mobile|OFFPEAK|0.1035": [
+  "D1_decrease_notice"
+ ],
+ "L:United Arab Emirates - Mobile|PEAK|0.1065": [
+  "S5_end_band",
+  "D1_decrease_notice"
+ ],
+ "L:United Arab Emirates - Mobile|PEAK|0.1120": [
+  "D1_decrease_notice"
+ ],
+ "L:United Kingdom - Fixed|OFFPEAK|0.0044": [],
+ "L:United Kingdom - Fixed|PEAK|0.0055": [
+  "P2_2024_terms",
+  "S4_trunk_zero_removed"
+ ],
+ "L:United Kingdom - Mobile|OFFPEAK|0.0205": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:United Kingdom - Mobile|PEAK|0.0225": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "D6_no_holidays"
+ ],
+ "L:United Kingdom - Personal Numbering|OFFPEAK|0.2550": [],
+ "L:United Kingdom - Personal Numbering|PEAK|0.2550": [
+  "S2_zero_not_billed"
+ ],
+ "S:NEO|0.0120": [
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S4_trunk_zero_removed",
+  "D4_blank_origin_exempt"
+ ],
+ "T": [
+  "P2_2024_terms",
+  "S1_longest_prefix",
+  "S2_zero_not_billed",
+  "S3_invoice_rounding",
+  "S4_trunk_zero_removed",
+  "S5_end_band",
+  "S3_half_even",
+  "D1_decrease_notice",
+  "D4_blank_origin_exempt",
+  "D6_no_holidays"
+ ]
+}

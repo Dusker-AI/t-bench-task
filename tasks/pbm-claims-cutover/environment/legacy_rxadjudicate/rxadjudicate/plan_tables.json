@@ -1,0 +1,715 @@
+{
+ "formulary": [
+  {
+   "gpi": "34000003100310",
+   "brand_generic": "G",
+   "drug": "Amlodipine besylate 5 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "01200010100110",
+   "brand_generic": "G",
+   "drug": "Amoxicillin 500 mg capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "39400010100320",
+   "brand_generic": "G",
+   "drug": "Atorvastatin calcium 20 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "03400010100305",
+   "brand_generic": "G",
+   "drug": "Azithromycin 250 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58300040107520",
+   "brand_generic": "G",
+   "drug": "Bupropion HCl XL 150 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "02100020000110",
+   "brand_generic": "G",
+   "drug": "Cephalexin 500 mg capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "85158020100320",
+   "brand_generic": "G",
+   "drug": "Clopidogrel bisulfate 75 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58160034100320",
+   "brand_generic": "G",
+   "drug": "Escitalopram oxalate 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58160040100120",
+   "brand_generic": "G",
+   "drug": "Fluoxetine HCl 20 mg capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "72600030000120",
+   "brand_generic": "G",
+   "drug": "Gabapentin 300 mg capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "37600040000310",
+   "brand_generic": "G",
+   "drug": "Hydrochlorothiazide 25 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "28100010100310",
+   "brand_generic": "G",
+   "drug": "Levothyroxine sodium 50 mcg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "36100030000315",
+   "brand_generic": "G",
+   "drug": "Lisinopril 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "36150040100320",
+   "brand_generic": "G",
+   "drug": "Losartan potassium 50 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66100052000320",
+   "brand_generic": "G",
+   "drug": "Meloxicam 15 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "27250050000310",
+   "brand_generic": "G",
+   "drug": "Metformin HCl 500 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "33200030057530",
+   "brand_generic": "G",
+   "drug": "Metoprolol succinate ER 50 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "44505050100320",
+   "brand_generic": "G",
+   "drug": "Montelukast sodium 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "49270060006520",
+   "brand_generic": "G",
+   "drug": "Omeprazole 20 mg delayed-release capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "50250065007220",
+   "brand_generic": "G",
+   "drug": "Ondansetron 4 mg orally disintegrating tab",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "18",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "49270070100640",
+   "brand_generic": "G",
+   "drug": "Pantoprazole sodium 40 mg DR tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "22100045000310",
+   "brand_generic": "G",
+   "drug": "Prednisone 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "39400060100320",
+   "brand_generic": "G",
+   "drug": "Rosuvastatin calcium 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58160060100310",
+   "brand_generic": "G",
+   "drug": "Sertraline HCl 50 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "67406070100320",
+   "brand_generic": "G",
+   "drug": "Sumatriptan succinate 50 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "9",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "56852070100120",
+   "brand_generic": "G",
+   "drug": "Tamsulosin HCl 0.4 mg capsule",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58120080100305",
+   "brand_generic": "G",
+   "drug": "Trazodone HCl 50 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "60204080100320",
+   "brand_generic": "G",
+   "drug": "Zolpidem tartrate 10 mg tablet",
+   "tier": 1,
+   "prior_auth": "N",
+   "ql_quantity": "30",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "44209902708020",
+   "brand_generic": "B",
+   "drug": "Breova (fluticasone/salmeterol) 250/50 inhaler",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "40994002650320",
+   "brand_generic": "B",
+   "drug": "Entrova (sacubitril/valsartan) 49-51 mg tablet",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "27104003002020",
+   "brand_generic": "B",
+   "drug": "Glargo (insulin glargine) 100 units/mL pen, per mL",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "27550070100340",
+   "brand_generic": "B",
+   "drug": "Januvex (sitagliptin) 100 mg tablet",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": "27250050000310"
+  },
+  {
+   "gpi": "27700050000320",
+   "brand_generic": "B",
+   "drug": "Jardane (empagliflozin) 10 mg tablet",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": "27250050000310"
+  },
+  {
+   "gpi": "44100080100120",
+   "brand_generic": "B",
+   "drug": "Spirova (tiotropium) 18 mcg inhalation capsule",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "27170025002030",
+   "brand_generic": "B",
+   "drug": "Trulixa (dulaglutide) 1.5 mg/0.5 mL pen",
+   "tier": 2,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "83370060000340",
+   "brand_generic": "B",
+   "drug": "Xarenta (rivaroxaban) 20 mg tablet",
+   "tier": 2,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "60204080107540",
+   "brand_generic": "B",
+   "drug": "Ambiena CR (zolpidem ER) 12.5 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "30",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "39400010100320",
+   "brand_generic": "B",
+   "drug": "Atorvex (atorvastatin) 20 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "36150008000330",
+   "brand_generic": "B",
+   "drug": "Edarva (azilsartan) 80 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": "36150040100320"
+  },
+  {
+   "gpi": "85155015100320",
+   "brand_generic": "B",
+   "drug": "Elivant (apixaban) 5 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "72600057007530",
+   "brand_generic": "B",
+   "drug": "Lyrexa CR (pregabalin ER) 165 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": "72600030000120"
+  },
+  {
+   "gpi": "49270025106530",
+   "brand_generic": "B",
+   "drug": "Nexova (esomeprazole) 40 mg capsule",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "85158020100320",
+   "brand_generic": "B",
+   "drug": "Plavexa (clopidogrel) 75 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "72600057000130",
+   "brand_generic": "G",
+   "drug": "Pregabalin 75 mg capsule",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "67406025100330",
+   "brand_generic": "B",
+   "drug": "Relvana (eletriptan) 40 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "6",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "39400060100320",
+   "brand_generic": "B",
+   "drug": "Rosuvia (rosuvastatin) 10 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "58160060100310",
+   "brand_generic": "B",
+   "drug": "Serlinta (sertraline) 50 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "44505050100320",
+   "brand_generic": "B",
+   "drug": "Singula (montelukast) 10 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "67406070100320",
+   "brand_generic": "B",
+   "drug": "Sumatrel (sumatriptan) 50 mg tablet",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "9",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66100052000110",
+   "brand_generic": "B",
+   "drug": "Zorvexa (meloxicam) 10 mg capsule",
+   "tier": 3,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": "66100052000320"
+  },
+  {
+   "gpi": "49270023006560",
+   "brand_generic": "B",
+   "drug": "Dexilan (dexlansoprazole) 60 mg capsule",
+   "tier": 4,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "39500040000120",
+   "brand_generic": "B",
+   "drug": "Icosova (icosapent ethyl) 1 g capsule",
+   "tier": 4,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "52557050000120",
+   "brand_generic": "B",
+   "drug": "Linzara (linaclotide) 145 mcg capsule",
+   "tier": 4,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "67406560007220",
+   "brand_generic": "B",
+   "drug": "Nurtava (rimegepant) 75 mg ODT",
+   "tier": 4,
+   "prior_auth": "Y",
+   "ql_quantity": "8",
+   "ql_days": "30",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "27170070002040",
+   "brand_generic": "B",
+   "drug": "Ozemra (semaglutide) 1 mg/dose pen",
+   "tier": 4,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "86720020001820",
+   "brand_generic": "B",
+   "drug": "Restavia (cyclosporine 0.05%) eye emulsion vial",
+   "tier": 4,
+   "prior_auth": "N",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "21402010000320",
+   "brand_generic": "G",
+   "drug": "Abiraterone acetate 250 mg tablet",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "62405530002040",
+   "brand_generic": "B",
+   "drug": "Copaxa (glatiramer) 40 mg/mL syringe",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "62400030006540",
+   "brand_generic": "B",
+   "drug": "Dimelza (dimethyl fumarate) 240 mg capsule",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "90270030002030",
+   "brand_generic": "B",
+   "drug": "Dupivant (dupilumab) 300 mg/2 mL pen",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66290030002020",
+   "brand_generic": "B",
+   "drug": "Enbriva (etanercept) 50 mg/mL syringe",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66270010002020",
+   "brand_generic": "B",
+   "drug": "Humavira (adalimumab) 40 mg/0.4 mL pen",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "21533035100340",
+   "brand_generic": "G",
+   "drug": "Imatinib mesylate 400 mg tablet",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66603020000340",
+   "brand_generic": "B",
+   "drug": "Otezra (apremilast) 30 mg tablet",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "62400070000330",
+   "brand_generic": "G",
+   "drug": "Teriflunomide 14 mg tablet",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  },
+  {
+   "gpi": "66603065100320",
+   "brand_generic": "B",
+   "drug": "Xeljanta (tofacitinib) 5 mg tablet",
+   "tier": 5,
+   "prior_auth": "Y",
+   "ql_quantity": "",
+   "ql_days": "",
+   "step_prerequisites": ""
+  }
+ ],
+ "amendment2": [
+  {
+   "gpi": "85155015100320",
+   "brand_generic": "B",
+   "drug": "Elivant (apixaban) 5 mg tablet",
+   "old_tier": 3,
+   "new_tier": 2
+  },
+  {
+   "gpi": "83370060000340",
+   "brand_generic": "B",
+   "drug": "Xarenta (rivaroxaban) 20 mg tablet",
+   "old_tier": 2,
+   "new_tier": 3
+  },
+  {
+   "gpi": "72600057000130",
+   "brand_generic": "G",
+   "drug": "Pregabalin 75 mg capsule",
+   "old_tier": 3,
+   "new_tier": 1
+  },
+  {
+   "gpi": "27550070100340",
+   "brand_generic": "B",
+   "drug": "Januvex (sitagliptin) 100 mg tablet",
+   "old_tier": 2,
+   "new_tier": 3
+  },
+  {
+   "gpi": "49270023006560",
+   "brand_generic": "B",
+   "drug": "Dexilan (dexlansoprazole) 60 mg capsule",
+   "old_tier": 4,
+   "new_tier": 3
+  },
+  {
+   "gpi": "27170070002040",
+   "brand_generic": "B",
+   "drug": "Ozemra (semaglutide) 1 mg/dose pen",
+   "old_tier": 4,
+   "new_tier": 2
+  },
+  {
+   "gpi": "49270025106530",
+   "brand_generic": "B",
+   "drug": "Nexova (esomeprazole) 40 mg capsule",
+   "old_tier": 3,
+   "new_tier": 4
+  }
+ ]
+}

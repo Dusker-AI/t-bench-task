@@ -1,0 +1,186 @@
+{
+  "approvals": {
+    "B-00517287A5": {
+      "S-6167799145": "R-6EB2840678",
+      "S-B56FDD9906": "R-6EB2840678"
+    },
+    "B-15928A0EC2": {
+      "S-6F4D588FC1": "R-B5BCB36F48",
+      "S-C096F8DD04": "R-B5BCB36F48"
+    },
+    "B-862C091ED5": {
+      "S-0B21B58F60": "R-DC8B4DCE1D"
+    },
+    "B-8BC60FB27B": {
+      "S-353E663B71": "R-B308D36824"
+    },
+    "B-AB3A58DDC6": {
+      "S-B4BE41818A": "R-DEE44757F1"
+    },
+    "B-BA3FABB622": {
+      "S-07A295284A": "R-A122700A38"
+    },
+    "B-CAE7F79A38": {
+      "S-99BE83B29F": "R-C70F578CB8"
+    },
+    "B-CEC61E7D1A": {
+      "S-F897DEE521": "R-E52FE3A883"
+    },
+    "B-CEF555CF7B": {
+      "S-0A8C44ABE2": "R-240CD9FCF2"
+    },
+    "B-CF56BC9023": {
+      "S-507A9AACE7": "R-4572007498"
+    },
+    "B-D0CB9277D5": {
+      "S-3211D253E3": "R-98DDD5BBD4",
+      "S-3756FFCEBC": "R-98DDD5BBD4"
+    },
+    "B-D4991F4BDD": {
+      "S-2C2E6A7EF4": "R-D235812F88",
+      "S-8CC281CA39": "R-D235812F88"
+    },
+    "B-D9ED3BA06B": {
+      "S-EBA2844E89": "R-4CE385A62D"
+    },
+    "B-DECE1E9B49": {
+      "S-594ADBE26C": "R-DB925356AA",
+      "S-C096F8DD04": "R-DB925356AA"
+    },
+    "B-E17F4F70D0": {
+      "S-E1166FC3CB": "R-EE170A8735"
+    },
+    "B-E18212E9B2": {
+      "S-61E751FB84": "R-4D44780EEF",
+      "S-C2100AA3B4": "R-4D44780EEF"
+    },
+    "B-E1B3E35D7C": {
+      "S-7AEB54CEED": "R-4B4F36AD55",
+      "S-E1166FC3CB": "R-4B4F36AD55"
+    },
+    "B-E1FB2B2398": {
+      "S-B89B5EBBF0": "R-C8F4F904E6"
+    },
+    "B-E97F2FDF71": {
+      "S-99BE83B29F": "R-BB3F07C7F1"
+    },
+    "B-FFDAF60688": {
+      "S-8615A65135": "R-43578F8323",
+      "S-CD4B48C7AF": "R-43578F8323"
+    }
+  },
+  "families": {
+    "B-00517287A5": "any",
+    "B-15928A0EC2": "any",
+    "B-862C091ED5": "first",
+    "B-8BC60FB27B": "soundcheck",
+    "B-9A1BE6D0B6": "unsigned",
+    "B-AB3A58DDC6": "first",
+    "B-BA3FABB622": "later",
+    "B-CAE7F79A38": "earlier",
+    "B-CBC2449733": "none",
+    "B-CEC61E7D1A": "first",
+    "B-CEF555CF7B": "first",
+    "B-CF56BC9023": "soundcheck",
+    "B-D0CB9277D5": "any",
+    "B-D4991F4BDD": "any",
+    "B-D960B0A3FD": "unsigned",
+    "B-D9ED3BA06B": "first",
+    "B-DA5427CCBD": "none",
+    "B-DECE1E9B49": "any",
+    "B-E17F4F70D0": "earlier",
+    "B-E18212E9B2": "any",
+    "B-E1B3E35D7C": "any",
+    "B-E1FB2B2398": "later",
+    "B-E97F2FDF71": "first",
+    "B-FFDAF60688": "any"
+  },
+  "records": {
+    "B-00517287A5": {
+      "proof": "R-6EB2840678",
+      "slot": "S-6167799145"
+    },
+    "B-15928A0EC2": {
+      "proof": "R-B5BCB36F48",
+      "slot": "S-6F4D588FC1"
+    },
+    "B-862C091ED5": {
+      "slot": "S-F38CBDBE3E"
+    },
+    "B-8BC60FB27B": {
+      "proof": "R-B308D36824",
+      "slot": "S-353E663B71"
+    },
+    "B-9A1BE6D0B6": {
+      "slot": "S-CD4B48C7AF"
+    },
+    "B-AB3A58DDC6": {
+      "proof": "R-DEE44757F1",
+      "slot": "S-B4BE41818A"
+    },
+    "B-BA3FABB622": {
+      "proof": "R-A122700A38",
+      "slot": "S-07A295284A"
+    },
+    "B-CAE7F79A38": {
+      "slot": "S-8615A65135"
+    },
+    "B-CBC2449733": {
+      "slot": "S-E0314AB300"
+    },
+    "B-CEC61E7D1A": {
+      "proof": "R-E52FE3A883",
+      "slot": "S-F897DEE521"
+    },
+    "B-CEF555CF7B": {
+      "proof": "R-240CD9FCF2",
+      "slot": "S-0A8C44ABE2"
+    },
+    "B-CF56BC9023": {
+      "slot": "S-E1166FC3CB"
+    },
+    "B-D0CB9277D5": {
+      "proof": "R-98DDD5BBD4",
+      "slot": "S-3211D253E3"
+    },
+    "B-D4991F4BDD": {
+      "slot": "S-6EE0B5B5DD"
+    },
+    "B-D960B0A3FD": {
+      "slot": "S-2C2E6A7EF4"
+    },
+    "B-D9ED3BA06B": {
+      "proof": "R-4CE385A62D",
+      "slot": "S-EBA2844E89"
+    },
+    "B-DA5427CCBD": {
+      "slot": "S-9CFB05B18D"
+    },
+    "B-DECE1E9B49": {
+      "proof": "R-DB925356AA",
+      "slot": "S-C096F8DD04"
+    },
+    "B-E17F4F70D0": {
+      "slot": "S-8CC281CA39"
+    },
+    "B-E18212E9B2": {
+      "proof": "R-4D44780EEF",
+      "slot": "S-C2100AA3B4"
+    },
+    "B-E1B3E35D7C": {
+      "proof": "R-4B4F36AD55",
+      "slot": "S-7AEB54CEED"
+    },
+    "B-E1FB2B2398": {
+      "proof": "R-C8F4F904E6",
+      "slot": "S-B89B5EBBF0"
+    },
+    "B-E97F2FDF71": {
+      "proof": "R-BB3F07C7F1",
+      "slot": "S-99BE83B29F"
+    },
+    "B-FFDAF60688": {
+      "slot": "S-6BCB7ACD69"
+    }
+  }
+}

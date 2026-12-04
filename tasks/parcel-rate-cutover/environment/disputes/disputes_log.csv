@@ -1,0 +1,6 @@
+dispute_id,shipment_id,package_no,ship_date,charge_code,shiprate_amount,outcome,final_amount,reason,case_directory
+AD-26-301,RNO-301410,1,2026-12-01,RES,4.39,OVERTURNED,3.51,ShipRate 6 took 25% off the residential surcharge. Amendment 3 (effective 2026-11-16) gives 40% off.,cases/AD-26-301
+AD-26-305,RNO-305410,1,2026-12-01,BASE,24.93,OVERTURNED,21.79,ShipRate 6 used DIM divisor 139. Amendment 3 sets 166 for Ground packages.,cases/AD-26-305
+AD-26-309,RNO-309410,1,2026-12-01,PEAK_RES,0.95,OVERTURNED,1.10,ShipRate 6 charged the $0.95 residential peak surcharge from bulletin B-14. Bulletin B-15 replaced it.,cases/AD-26-309
+AD-26-312,RNO-312410,1,2026-12-01,DVC,3.45,UPHELD,3.45,"CPS invoiced $2.30 for $350.00 declared value. The Service Guide charges each $100 or portion of $100 above the first $100, so ShipRate 6's $3.45 is right.",cases/AD-26-312
+AD-26-318,RNO-318410,1,2026-12-01,AHS,18.75,UPHELD,18.75,"The package's second-longest side measured 31 inches, so the additional handling charge applies.",cases/AD-26-318

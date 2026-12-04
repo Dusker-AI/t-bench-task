@@ -1,0 +1,11 @@
+{
+ "customer_id": "NGC-0291",
+ "name": "Andes Carrier Services S.A.C.",
+ "country": "PE",
+ "agreement": "NGT-WVIA-2024-0291",
+ "terms": "Wholesale Voice Interconnect Agreement, standard terms (2024 edition)",
+ "signed_date": "2024-01-22",
+ "invoice_currency": "USD",
+ "payment_terms_days": 30,
+ "billing_contact": "facturacion.carrier@andes-carrier.example"
+}

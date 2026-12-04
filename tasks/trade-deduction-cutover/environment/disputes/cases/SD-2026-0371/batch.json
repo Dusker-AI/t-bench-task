@@ -1,0 +1,19 @@
+{
+ "batch_id": "BWP-DED-202608-R1733",
+ "retailer_id": "R-1733",
+ "batch_month": "2026-08",
+ "received_from": "2026-08-01",
+ "received_to": "2026-08-31",
+ "claim_files": [
+  "claims.csv"
+ ],
+ "scan_files": [
+  "backup/scan_data.csv"
+ ],
+ "shipment_files": [
+  "backup/shipments.csv"
+ ],
+ "proof_files": [
+  "backup/proof_of_performance.csv"
+ ]
+}

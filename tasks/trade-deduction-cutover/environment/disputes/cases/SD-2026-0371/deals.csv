@@ -1,0 +1,2 @@
+deal_no,retailer_id,event,deal_type,rate,start_date,end_date,cap,settled_to_date,issued_date,proof
+BP-26-3900260,R-1733,Back to School,SCAN,0.50,2026-07-06,2026-08-02,3500.00,1713.73,2026-05-03,

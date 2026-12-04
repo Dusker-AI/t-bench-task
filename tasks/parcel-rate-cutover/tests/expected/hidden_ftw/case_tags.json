@@ -1,0 +1,1255 @@
+{
+ "FTW-116245#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das"
+ ],
+ "FTW-123387#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S2_dims_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-125295#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S3_tie_das",
+  "S2_dims_half_even"
+ ],
+ "FTW-132727#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-138163#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-139340#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-139685#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-177210#1": [
+  "P1_a2_discounts",
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-184372#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-186218#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T4_fuel_on_all"
+ ],
+ "FTW-188282#1": [
+  "P1_a2_discounts",
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-192768#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-201039#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T4_fuel_on_all"
+ ],
+ "FTW-204134#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-212648#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-219131#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-219131#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once"
+ ],
+ "FTW-219131#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-221811#1": [
+  "P2_a2_minimums",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-221811#2": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-222066#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-228189#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T2_sig_with_asr",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-228254#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-228254#2": [
+  "P1_a2_discounts",
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-230693#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-245776#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S5_half_even",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-269897#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-281929#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-283535#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-283535#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once"
+ ],
+ "FTW-291707#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-297809#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-310245#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-313371#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S2_dims_half_even"
+ ],
+ "FTW-315230#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S2_dims_half_even",
+  "T4_fuel_on_all"
+ ],
+ "FTW-325254#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-325254#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-325254#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-332679#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-359224#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-365306#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-368395#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-369104#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S5_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-384828#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-391434#1": [
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-393676#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-393676#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once",
+  "T1_ship_date"
+ ],
+ "FTW-413314#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-413314#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once",
+  "T1_ship_date"
+ ],
+ "FTW-417385#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_half_even"
+ ],
+ "FTW-419221#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T4_fuel_on_all"
+ ],
+ "FTW-425717#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-425864#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T4_fuel_on_all"
+ ],
+ "FTW-425864#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once",
+  "T4_fuel_on_all"
+ ],
+ "FTW-426612#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-429738#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_half_even"
+ ],
+ "FTW-439597#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-450481#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T2_sig_with_asr"
+ ],
+ "FTW-461601#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-461601#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-462799#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-463588#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-464471#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-465823#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S2_dims_half_even"
+ ],
+ "FTW-465823#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-465823#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-466447#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T2_sig_with_asr"
+ ],
+ "FTW-467042#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-469036#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-472592#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das",
+  "T1_ship_date",
+  "T4_fuel_on_all"
+ ],
+ "FTW-475360#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T4_fuel_on_all"
+ ],
+ "FTW-483778#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T4_fuel_on_all"
+ ],
+ "FTW-485847#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-488719#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-500318#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-503265#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-505003#1": [
+  "P2_a2_minimums",
+  "P5_no_fuel_discount",
+  "S3_tie_das"
+ ],
+ "FTW-509413#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-541591#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-548971#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-548971#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-548971#3": [
+  "P1_a2_discounts",
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-549305#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-549488#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-553044#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up",
+  "S5_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-553044#2": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-553044#3": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-570110#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-594846#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-598574#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-612833#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-615834#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-619108#1": [
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-620979#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-620979#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once"
+ ],
+ "FTW-624621#1": [
+  "P2_a2_minimums",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-626508#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-635385#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-637683#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das"
+ ],
+ "FTW-641124#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das",
+  "T4_fuel_on_all"
+ ],
+ "FTW-642420#1": [
+  "P2_a2_minimums",
+  "P5_no_fuel_discount",
+  "S3_tie_das",
+  "T1_ship_date"
+ ],
+ "FTW-670318#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-673228#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-674964#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-674964#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-683038#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-686362#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-695046#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-731933#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-745691#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-747221#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-752412#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-752412#2": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-775853#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-787107#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das"
+ ],
+ "FTW-792348#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-792783#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-798316#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-798893#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-798893#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-801683#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-802054#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-803617#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-804567#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-813786#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-815245#1": [
+  "P1_a2_discounts",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-819978#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T3_dv_full_hundreds",
+  "T4_fuel_on_all"
+ ],
+ "FTW-820196#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-825494#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-826156#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-838466#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-838736#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-844840#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_half_even"
+ ],
+ "FTW-844840#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once"
+ ],
+ "FTW-853160#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-855401#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-856511#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date",
+  "T2_sig_with_asr"
+ ],
+ "FTW-856511#2": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date",
+  "T2_sig_with_asr"
+ ],
+ "FTW-871290#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-876988#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T2_sig_with_asr"
+ ],
+ "FTW-882238#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-895196#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-896596#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-899597#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-909354#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-913514#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-914687#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-918527#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das"
+ ],
+ "FTW-925001#1": [
+  "P1_a2_discounts",
+  "P2_a2_minimums",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "T1_ship_date"
+ ],
+ "FTW-942982#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-949602#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das"
+ ],
+ "FTW-949602#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das",
+  "S7_res_once"
+ ],
+ "FTW-949602#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S3_tie_das",
+  "S7_res_once"
+ ],
+ "FTW-950827#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "T1_ship_date"
+ ],
+ "FTW-950827#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S7_res_once",
+  "T1_ship_date"
+ ],
+ "FTW-950827#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S5_half_even",
+  "S7_res_once",
+  "S2_dims_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-964860#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-965482#1": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up"
+ ],
+ "FTW-965482#2": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount"
+ ],
+ "FTW-965482#3": [
+  "P1_a2_discounts",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "S2_dims_up",
+  "S2_dims_half_even"
+ ],
+ "FTW-965549#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-970945#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up"
+ ],
+ "FTW-983729#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ],
+ "FTW-987350#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "T1_ship_date"
+ ],
+ "FTW-991729#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_up",
+  "S2_dims_half_even"
+ ],
+ "FTW-991729#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-991729#3": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once"
+ ],
+ "FTW-997436#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S2_dims_half_even",
+  "T1_ship_date"
+ ],
+ "FTW-997436#2": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak",
+  "S7_res_once",
+  "T1_ship_date"
+ ],
+ "FTW-999764#1": [
+  "P1_a2_discounts",
+  "P3_a2_res_discount",
+  "P4_divisor_139",
+  "P5_no_fuel_discount",
+  "P6_b14_peak"
+ ]
+}

@@ -1,0 +1,34 @@
+code,short_description,category
+11042,"Debridement, subcutaneous tissue, first 20 sq cm or less",Procedure
+11045,"Debridement, subcutaneous tissue, each additional 20 sq cm",Procedure (add-on)
+20553,"Injection(s), single or multiple trigger point(s), 3 or more muscles",Procedure
+20610,"Arthrocentesis/aspiration/injection, major joint or bursa, without ultrasound guidance",Procedure
+20611,"Arthrocentesis/aspiration/injection, major joint or bursa, with ultrasound guidance",Procedure
+36415,Collection of venous blood by venipuncture,Laboratory
+71046,"Radiologic exam, chest, 2 views",Radiology
+73600,"Radiologic exam, ankle, 2 views",Radiology
+73610,"Radiologic exam, ankle, minimum of 3 views",Radiology
+76942,Ultrasonic guidance for needle placement,Radiology
+80048,"Basic metabolic panel (calcium, total)",Laboratory
+80053,Comprehensive metabolic panel,Laboratory
+81002,"Urinalysis, non-automated, without microscopy",Laboratory
+85025,Complete blood count with automated differential,Laboratory
+85027,"Complete blood count, automated, without differential",Laboratory
+90471,"Immunization administration, single vaccine",Immunization
+90686,"Influenza virus vaccine, preservative free, intramuscular",Immunization
+93000,"Electrocardiogram, routine, with interpretation and report",Cardiology
+96365,"Intravenous infusion, therapeutic, initial, up to 1 hour",Drug administration
+96366,"Intravenous infusion, therapeutic, each additional hour",Drug administration (add-on)
+96367,"Intravenous infusion, additional sequential infusion of a new drug, up to 1 hour",Drug administration (add-on)
+96372,"Therapeutic injection, subcutaneous or intramuscular",Drug administration
+97110,"Therapeutic exercises, each 15 minutes",Therapy
+97140,"Manual therapy techniques, each 15 minutes",Therapy
+97530,"Therapeutic activities, each 15 minutes",Therapy
+97597,"Selective debridement, open wound, first 20 sq cm or less",Procedure
+99211,"Office/outpatient visit, established patient, may not require a practitioner",E/M
+99213,"Office/outpatient visit, established patient, low complexity",E/M
+99214,"Office/outpatient visit, established patient, moderate complexity",E/M
+G0439,"Annual wellness visit, subsequent",Preventive
+J1100,"Injection, dexamethasone sodium phosphate, 1 mg",Drug
+J1885,"Injection, ketorolac tromethamine, per 15 mg",Drug
+J3301,"Injection, triamcinolone acetonide, not otherwise specified, 10 mg",Drug

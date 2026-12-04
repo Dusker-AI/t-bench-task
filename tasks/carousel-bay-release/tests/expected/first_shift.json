@@ -1,0 +1,351 @@
+{
+  "clearances": {
+    "CT-42": {
+      "R-62": "79682"
+    },
+    "CT-58": {
+      "R-76": "54128"
+    },
+    "CT-63": {
+      "R-89": "88388"
+    },
+    "CT-79": {
+      "R-76": "78554"
+    }
+  },
+  "families": {
+    "T-16652": [
+      "forget-storage",
+      "ignore-current-cards",
+      "ignore-light-ink",
+      "never-cancel-isolates",
+      "isolate-whole-bay",
+      "trust-draft-stamp",
+      "trust-captured-seal",
+      "last-release-message-only",
+      "treat-bench-as-binding"
+    ],
+    "T-17351": [
+      "forget-storage"
+    ],
+    "T-19898": [
+      "forget-storage",
+      "myopic"
+    ],
+    "T-22325": [
+      "myopic",
+      "never-cancel-isolates"
+    ],
+    "T-22643": [
+      "trust-draft-stamp",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-25384": [
+      "forget-storage",
+      "myopic"
+    ],
+    "T-25548": [
+      "forget-storage",
+      "ignore-current-cards",
+      "ignore-light-ink",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-27001": [
+      "trust-draft-stamp",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-27027": [],
+    "T-30567": [
+      "myopic",
+      "ignore-current-cards",
+      "ignore-light-ink",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-30675": [],
+    "T-33807": [
+      "myopic",
+      "ignore-current-cards",
+      "ignore-light-ink",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-34695": [
+      "myopic",
+      "ignore-current-cards",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-35361": [
+      "trust-draft-stamp",
+      "trust-captured-seal",
+      "last-release-message-only",
+      "treat-bench-as-binding"
+    ],
+    "T-37011": [
+      "forget-storage",
+      "myopic"
+    ],
+    "T-38234": [
+      "trust-captured-seal",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-39584": [],
+    "T-45563": [
+      "forget-storage",
+      "myopic"
+    ],
+    "T-48092": [
+      "myopic"
+    ],
+    "T-54319": [
+      "never-cancel-isolates"
+    ],
+    "T-59422": [
+      "trust-captured-seal",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-59851": [
+      "forget-storage",
+      "myopic",
+      "ignore-current-cards",
+      "ignore-light-ink",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-67099": [],
+    "T-71703": [
+      "forget-storage",
+      "trust-draft-stamp",
+      "oppose-latest-bench",
+      "ignore-all-trial-reports"
+    ],
+    "T-71793": [
+      "forget-storage",
+      "myopic",
+      "never-cancel-isolates",
+      "isolate-whole-bay",
+      "trust-draft-stamp",
+      "oppose-latest-bench",
+      "ignore-all-trial-reports"
+    ],
+    "T-75672": [
+      "trust-captured-seal",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-76658": [],
+    "T-77335": [
+      "myopic",
+      "trust-draft-stamp",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-81434": [],
+    "T-83513": [
+      "forget-storage",
+      "trust-draft-stamp",
+      "oppose-latest-bench",
+      "ignore-all-trial-reports"
+    ],
+    "T-86642": [
+      "never-cancel-isolates",
+      "trust-captured-seal",
+      "last-release-message-only",
+      "oppose-latest-bench"
+    ],
+    "T-88678": [
+      "forget-storage",
+      "never-cancel-isolates",
+      "isolate-whole-bay"
+    ],
+    "T-89262": [
+      "forget-storage"
+    ],
+    "T-90240": [],
+    "T-93891": [],
+    "T-94371": [
+      "forget-storage",
+      "myopic"
+    ]
+  },
+  "isolates": {
+    "CT-42": {
+      "R-16": [
+        "J05"
+      ],
+      "R-76": [
+        "J03"
+      ]
+    },
+    "CT-58": {
+      "R-62": [
+        "J11"
+      ],
+      "R-89": [
+        "J06"
+      ]
+    },
+    "CT-63": {
+      "R-62": [
+        "J07"
+      ],
+      "R-76": [
+        "J12"
+      ]
+    },
+    "CT-79": {
+      "R-62": [
+        "J05"
+      ],
+      "R-89": [
+        "J08"
+      ]
+    }
+  },
+  "records": {
+    "T-16652": {
+      "status": "delivered",
+      "window": "R-89"
+    },
+    "T-17351": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-19898": {
+      "status": "open"
+    },
+    "T-22325": {
+      "status": "delivered",
+      "window": "R-89"
+    },
+    "T-22643": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-25384": {
+      "status": "open"
+    },
+    "T-25548": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-27001": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-27027": {
+      "status": "open"
+    },
+    "T-30567": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-30675": {
+      "status": "delivered",
+      "window": "R-89"
+    },
+    "T-33807": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-34695": {
+      "status": "delivered",
+      "window": "R-89"
+    },
+    "T-35361": {
+      "status": "delivered",
+      "window": "R-89"
+    },
+    "T-37011": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-38234": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-39584": {
+      "status": "delivered",
+      "window": "R-16"
+    },
+    "T-45563": {
+      "status": "delivered",
+      "window": "R-16"
+    },
+    "T-48092": {
+      "status": "delivered",
+      "window": "R-16"
+    },
+    "T-54319": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-59422": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-59851": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-67099": {
+      "status": "delivered",
+      "window": "R-16"
+    },
+    "T-71703": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-71793": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-75672": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-76658": {
+      "status": "open"
+    },
+    "T-77335": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-81434": {
+      "status": "open"
+    },
+    "T-83513": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-86642": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-88678": {
+      "status": "delivered",
+      "window": "R-76"
+    },
+    "T-89262": {
+      "status": "open"
+    },
+    "T-90240": {
+      "status": "delivered",
+      "window": "R-16"
+    },
+    "T-93891": {
+      "status": "delivered",
+      "window": "R-62"
+    },
+    "T-94371": {
+      "status": "delivered",
+      "window": "R-16"
+    }
+  }
+}

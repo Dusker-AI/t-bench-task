@@ -1,0 +1,635 @@
+{
+  "carousels": [
+    {
+      "bay_capacity": {
+        "B-19": 2,
+        "B-30": 2,
+        "B-53": 2,
+        "B-56": 1,
+        "B-74": 1,
+        "B-82": 2
+      },
+      "id": "CT-42",
+      "start_detent": 0,
+      "windows": {
+        "R-16": {
+          "cycles": 3,
+          "drain": [
+            "B-56",
+            "B-19"
+          ],
+          "isolation_card": "IR-807969.png"
+        },
+        "R-62": {
+          "clearance_card": "CR-516268.png",
+          "cycles": 4,
+          "draft_stamp": "17717",
+          "drain": [
+            "B-82",
+            "B-30",
+            "B-74"
+          ],
+          "handover": [
+            {
+              "note": "Dispatch confirmed the line with the stamp impression for this window.",
+              "seq": 128,
+              "source": "audit"
+            },
+            {
+              "note": "Use the hollow-seal row for the bench trial.",
+              "proposed_row": "hollow",
+              "seq": 119,
+              "source": "bench"
+            },
+            {
+              "directive": "switch",
+              "note": "Take the opposite of the entry we are using.",
+              "seq": 125,
+              "source": "release"
+            },
+            {
+              "note": "Logged both entries for the next desk.",
+              "seq": 137,
+              "source": "audit"
+            },
+            {
+              "note": "The sweep completed one full turn with the tote seated throughout.",
+              "seq": 134,
+              "source": "bench",
+              "trial_row": "filled"
+            },
+            {
+              "note": "Use the solid seal for this bench test.",
+              "proposed_row": "filled",
+              "seq": 133,
+              "source": "bench"
+            },
+            {
+              "directive": "ratify",
+              "note": "Authorize the row from entry 134 if the full-turn bench test qualified.",
+              "reference": 134,
+              "seq": 136,
+              "source": "release"
+            },
+            {
+              "directive": "filled",
+              "note": "Proceed on the line with the solid seal, rather than the hollow one.",
+              "seq": 124,
+              "source": "release"
+            }
+          ]
+        },
+        "R-76": {
+          "cycles": 4,
+          "drain": [],
+          "isolation_card": "IR-282589.png"
+        },
+        "R-89": {
+          "cycles": 5,
+          "drain": [
+            "B-53",
+            "B-56",
+            "B-19"
+          ]
+        }
+      }
+    },
+    {
+      "bay_capacity": {
+        "B-19": 1,
+        "B-51": 2,
+        "B-53": 2,
+        "B-73": 2,
+        "B-79": 1,
+        "B-86": 1
+      },
+      "id": "CT-79",
+      "start_detent": 5,
+      "windows": {
+        "R-16": {
+          "cycles": 5,
+          "drain": [
+            "B-86",
+            "B-53"
+          ]
+        },
+        "R-62": {
+          "cycles": 3,
+          "drain": [
+            "B-86",
+            "B-51",
+            "B-73"
+          ],
+          "isolation_card": "IR-162020.png"
+        },
+        "R-76": {
+          "clearance_card": "CR-386764.png",
+          "cycles": 4,
+          "draft_stamp": "87548",
+          "drain": [],
+          "handover": [
+            {
+              "directive": "switch",
+              "note": "Take the opposite of the entry we are using.",
+              "seq": 145,
+              "source": "release"
+            },
+            {
+              "note": "Use the solid seal for this bench test.",
+              "proposed_row": "filled",
+              "seq": 147,
+              "source": "bench"
+            },
+            {
+              "directive": "hollow",
+              "note": "The cleared code now comes from the line without a filled dot.",
+              "seq": 143,
+              "source": "release"
+            },
+            {
+              "note": "Use the filled-seal row in the bench trial.",
+              "proposed_row": "filled",
+              "seq": 140,
+              "source": "bench"
+            }
+          ]
+        },
+        "R-89": {
+          "cycles": 5,
+          "drain": [
+            "B-19"
+          ],
+          "isolation_card": "IR-368363.png"
+        }
+      }
+    },
+    {
+      "bay_capacity": {
+        "B-19": 1,
+        "B-31": 1,
+        "B-52": 1,
+        "B-74": 1,
+        "B-85": 2,
+        "B-90": 1
+      },
+      "id": "CT-63",
+      "start_detent": 3,
+      "windows": {
+        "R-16": {
+          "cycles": 5,
+          "drain": []
+        },
+        "R-62": {
+          "cycles": 4,
+          "drain": [
+            "B-31",
+            "B-19"
+          ],
+          "isolation_card": "IR-570304.png"
+        },
+        "R-76": {
+          "cycles": 3,
+          "drain": [],
+          "isolation_card": "IR-880184.png"
+        },
+        "R-89": {
+          "clearance_card": "CR-840615.png",
+          "cycles": 3,
+          "draft_stamp": "48625",
+          "drain": [
+            "B-31",
+            "B-90",
+            "B-19"
+          ],
+          "handover": [
+            {
+              "note": "Use the hollow-seal row for the bench trial.",
+              "proposed_row": "hollow",
+              "seq": 92,
+              "source": "bench"
+            },
+            {
+              "directive": "ratify",
+              "note": "Go with the bench selection from entry 92.",
+              "reference": 92,
+              "seq": 93,
+              "source": "release"
+            },
+            {
+              "note": "Use the solid seal for this bench test.",
+              "proposed_row": "filled",
+              "seq": 99,
+              "source": "bench"
+            },
+            {
+              "directive": "keep",
+              "note": "The log quoted \"switch sides\"; that request was rejected.",
+              "seq": 98,
+              "source": "release"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "bay_capacity": {
+        "B-12": 1,
+        "B-20": 1,
+        "B-31": 1,
+        "B-68": 2,
+        "B-82": 2,
+        "B-85": 2
+      },
+      "id": "CT-58",
+      "start_detent": 4,
+      "windows": {
+        "R-16": {
+          "cycles": 5,
+          "drain": [
+            "B-85",
+            "B-68",
+            "B-20"
+          ]
+        },
+        "R-62": {
+          "cycles": 3,
+          "drain": [
+            "B-20"
+          ],
+          "isolation_card": "IR-543697.png"
+        },
+        "R-76": {
+          "clearance_card": "CR-243666.png",
+          "cycles": 5,
+          "draft_stamp": "54128",
+          "drain": [],
+          "handover": [
+            {
+              "directive": "keep",
+              "note": "Keep the current approval; the open-ring code was requested for a bench test only.",
+              "seq": 122,
+              "source": "release"
+            },
+            {
+              "note": "Use the filled-seal row in the bench trial.",
+              "proposed_row": "filled",
+              "seq": 113,
+              "source": "bench"
+            },
+            {
+              "note": "Use the open-ring entry for this bench test.",
+              "proposed_row": "hollow",
+              "seq": 123,
+              "source": "bench"
+            },
+            {
+              "directive": "hollow",
+              "note": "Use the hollow-seal entry for the rest of the booking.",
+              "seq": 117,
+              "source": "release"
+            }
+          ]
+        },
+        "R-89": {
+          "cycles": 3,
+          "drain": [
+            "B-31"
+          ],
+          "isolation_card": "IR-115761.png"
+        }
+      }
+    }
+  ],
+  "totes": [
+    {
+      "bay": "B-31",
+      "carousel": "CT-63",
+      "docket": 43,
+      "first": "R-89",
+      "id": "T-16652",
+      "last": "R-62",
+      "points": 17
+    },
+    {
+      "bay": "B-68",
+      "carousel": "CT-58",
+      "docket": 31,
+      "first": "R-76",
+      "id": "T-75672",
+      "last": "R-76",
+      "points": 33
+    },
+    {
+      "bay": "B-74",
+      "carousel": "CT-63",
+      "docket": 20,
+      "first": "R-89",
+      "id": "T-25548",
+      "last": "R-62",
+      "points": 21
+    },
+    {
+      "bay": "B-20",
+      "carousel": "CT-58",
+      "docket": 25,
+      "first": "R-62",
+      "id": "T-30567",
+      "last": "R-62",
+      "points": 8
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-42",
+      "docket": 24,
+      "first": "R-62",
+      "id": "T-27027",
+      "last": "R-16",
+      "points": 7
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-63",
+      "docket": 36,
+      "first": "R-76",
+      "id": "T-81434",
+      "last": "R-76",
+      "points": 28
+    },
+    {
+      "bay": "B-56",
+      "carousel": "CT-42",
+      "docket": 38,
+      "first": "R-16",
+      "id": "T-48092",
+      "last": "R-16",
+      "points": 53
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-42",
+      "docket": 11,
+      "first": "R-76",
+      "id": "T-89262",
+      "last": "R-16",
+      "points": 8
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-79",
+      "docket": 38,
+      "first": "R-16",
+      "id": "T-94371",
+      "last": "R-16",
+      "points": 65
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-42",
+      "docket": 46,
+      "first": "R-62",
+      "id": "T-83513",
+      "last": "R-16",
+      "points": 35
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-79",
+      "docket": 19,
+      "first": "R-62",
+      "id": "T-25384",
+      "last": "R-62",
+      "points": 28
+    },
+    {
+      "bay": "B-74",
+      "carousel": "CT-42",
+      "docket": 16,
+      "first": "R-76",
+      "id": "T-71703",
+      "last": "R-16",
+      "points": 19
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-42",
+      "docket": 27,
+      "first": "R-89",
+      "id": "T-71793",
+      "last": "R-62",
+      "points": 34
+    },
+    {
+      "bay": "B-68",
+      "carousel": "CT-58",
+      "docket": 16,
+      "first": "R-76",
+      "id": "T-39584",
+      "last": "R-16",
+      "points": 13
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-63",
+      "docket": 16,
+      "first": "R-76",
+      "id": "T-35361",
+      "last": "R-16",
+      "points": 35
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-63",
+      "docket": 34,
+      "first": "R-16",
+      "id": "T-45563",
+      "last": "R-16",
+      "points": 56
+    },
+    {
+      "bay": "B-12",
+      "carousel": "CT-58",
+      "docket": 36,
+      "first": "R-76",
+      "id": "T-59422",
+      "last": "R-76",
+      "points": 67
+    },
+    {
+      "bay": "B-51",
+      "carousel": "CT-79",
+      "docket": 25,
+      "first": "R-89",
+      "id": "T-34695",
+      "last": "R-89",
+      "points": 34
+    },
+    {
+      "bay": "B-73",
+      "carousel": "CT-79",
+      "docket": 42,
+      "first": "R-76",
+      "id": "T-22643",
+      "last": "R-16",
+      "points": 13
+    },
+    {
+      "bay": "B-85",
+      "carousel": "CT-63",
+      "docket": 11,
+      "first": "R-76",
+      "id": "T-54319",
+      "last": "R-16",
+      "points": 26
+    },
+    {
+      "bay": "B-86",
+      "carousel": "CT-79",
+      "docket": 11,
+      "first": "R-76",
+      "id": "T-37011",
+      "last": "R-16",
+      "points": 32
+    },
+    {
+      "bay": "B-85",
+      "carousel": "CT-63",
+      "docket": 30,
+      "first": "R-16",
+      "id": "T-67099",
+      "last": "R-16",
+      "points": 40
+    },
+    {
+      "bay": "B-74",
+      "carousel": "CT-42",
+      "docket": 41,
+      "first": "R-76",
+      "id": "T-17351",
+      "last": "R-89",
+      "points": 21
+    },
+    {
+      "bay": "B-86",
+      "carousel": "CT-79",
+      "docket": 8,
+      "first": "R-76",
+      "id": "T-77335",
+      "last": "R-16",
+      "points": 24
+    },
+    {
+      "bay": "B-85",
+      "carousel": "CT-58",
+      "docket": 33,
+      "first": "R-16",
+      "id": "T-90240",
+      "last": "R-16",
+      "points": 64
+    },
+    {
+      "bay": "B-85",
+      "carousel": "CT-58",
+      "docket": 20,
+      "first": "R-76",
+      "id": "T-38234",
+      "last": "R-16",
+      "points": 28
+    },
+    {
+      "bay": "B-31",
+      "carousel": "CT-58",
+      "docket": 47,
+      "first": "R-76",
+      "id": "T-22325",
+      "last": "R-89",
+      "points": 7
+    },
+    {
+      "bay": "B-31",
+      "carousel": "CT-58",
+      "docket": 12,
+      "first": "R-76",
+      "id": "T-86642",
+      "last": "R-16",
+      "points": 24
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-79",
+      "docket": 45,
+      "first": "R-76",
+      "id": "T-27001",
+      "last": "R-76",
+      "points": 27
+    },
+    {
+      "bay": "B-90",
+      "carousel": "CT-63",
+      "docket": 18,
+      "first": "R-62",
+      "id": "T-59851",
+      "last": "R-16",
+      "points": 25
+    },
+    {
+      "bay": "B-73",
+      "carousel": "CT-79",
+      "docket": 22,
+      "first": "R-62",
+      "id": "T-33807",
+      "last": "R-16",
+      "points": 6
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-79",
+      "docket": 31,
+      "first": "R-89",
+      "id": "T-30675",
+      "last": "R-89",
+      "points": 42
+    },
+    {
+      "bay": "B-19",
+      "carousel": "CT-63",
+      "docket": 25,
+      "first": "R-62",
+      "id": "T-19898",
+      "last": "R-62",
+      "points": 27
+    },
+    {
+      "bay": "B-56",
+      "carousel": "CT-42",
+      "docket": 32,
+      "first": "R-16",
+      "id": "T-76658",
+      "last": "R-16",
+      "points": 46
+    },
+    {
+      "bay": "B-53",
+      "carousel": "CT-42",
+      "docket": 30,
+      "first": "R-76",
+      "id": "T-88678",
+      "last": "R-16",
+      "points": 21
+    },
+    {
+      "bay": "B-68",
+      "carousel": "CT-58",
+      "docket": 41,
+      "first": "R-62",
+      "id": "T-93891",
+      "last": "R-62",
+      "points": 29
+    }
+  ],
+  "windows": [
+    "R-76",
+    "R-89",
+    "R-62",
+    "R-16"
+  ]
+}

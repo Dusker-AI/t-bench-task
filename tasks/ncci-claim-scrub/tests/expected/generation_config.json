@@ -1,0 +1,69 @@
+{
+ "version": "4.0.0",
+ "datasets": {
+  "visible": {
+   "seed": 20261031,
+   "region": "CHI",
+   "batch_claims": 111,
+   "history_claims": 43,
+   "batch_lines": 216,
+   "review_rows": 24,
+   "legacy_differs_on": 20,
+   "decisions": {
+    "ALLOW": 158,
+    "DENY/ADDON": 3,
+    "DENY/MUE": 7,
+    "DENY/PTP": 31,
+    "NONE": 17
+   }
+  },
+  "hidden_mke": {
+   "seed": 7101,
+   "region": "MKE",
+   "batch_claims": 122,
+   "history_claims": 45,
+   "batch_lines": 239,
+   "review_rows": 32,
+   "legacy_differs_on": 23,
+   "decisions": {
+    "ALLOW": 172,
+    "DENY/ADDON": 3,
+    "DENY/MUE": 7,
+    "DENY/PTP": 36,
+    "NONE": 21
+   }
+  },
+  "hidden_ind": {
+   "seed": 7102,
+   "region": "IND",
+   "batch_claims": 122,
+   "history_claims": 49,
+   "batch_lines": 232,
+   "review_rows": 32,
+   "legacy_differs_on": 25,
+   "decisions": {
+    "ALLOW": 165,
+    "DENY/ADDON": 3,
+    "DENY/MUE": 7,
+    "DENY/PTP": 38,
+    "NONE": 19
+   }
+  },
+  "hidden_stl": {
+   "seed": 7103,
+   "region": "STL",
+   "batch_claims": 122,
+   "history_claims": 47,
+   "batch_lines": 240,
+   "review_rows": 34,
+   "legacy_differs_on": 24,
+   "decisions": {
+    "ALLOW": 173,
+    "DENY/ADDON": 3,
+    "DENY/MUE": 7,
+    "DENY/PTP": 37,
+    "NONE": 20
+   }
+  }
+ }
+}

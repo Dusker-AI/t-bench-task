@@ -1,0 +1,6 @@
+appeal_id,claim_id,member_id,fill_date,disputed_field,rxadjudicate_value,outcome,final_value,reason,case_directory
+AP-26-1103,263083549661,LHP74854128,2026-11-04,copay,8.00,OVERTURNED,5.00,RxAdjudicate 4 charged the $8.00 tier 1 copay of Amendment 1. Amendment 3 replaced section 2 of Amendment 1 for fills from 2026-08-01: the tier 1 copay is $5.00.,cases/AP-26-1103
+AP-26-1109,263093872283,LHP92654534,2026-11-05,ingredient_cost,1.95,OVERTURNED,1.51,RxAdjudicate 4 priced the generic at MAC list LHP-MAC-2026-07. MAC list LHP-MAC-2026-10 applies to fills from 2026-10-26.,cases/AP-26-1109
+AP-26-1114,263102299598,LHP44179539,2026-11-06,copay,90.00,OVERTURNED,42.00,"Elivant moved from tier 3 to tier 2 under Amendment 2 for fills on or after 2026-11-01, so the tier 2 copay applies. RxAdjudicate 4 still applied tier 3.",cases/AP-26-1114
+AP-26-1117,263132998576,LHP48733306,2026-11-09,deductible,249.08,UPHELD,249.08,"The member asked why the whole claim went to the deductible. Singula is a tier 3 drug and tiers 3 to 5 are subject to the deductible, which the member had not met.",cases/AP-26-1117
+AP-26-1121,263241161119,LHP90243886,2026-11-20,reject_code,76,UPHELD,76,"The pharmacy disputed the quantity limit reject. The member had been dispensed 9 tablets of sumatriptan 18 days earlier, and the formulary limits sumatriptan to 9 tablets per 30 days.",cases/AP-26-1121

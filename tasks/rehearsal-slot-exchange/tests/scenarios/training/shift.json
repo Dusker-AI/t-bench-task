@@ -1,0 +1,218 @@
+{
+  "bookings": [
+    {
+      "alternatives": [
+        {
+          "slot": "S-9E8B50AE56",
+          "value": 16
+        },
+        {
+          "slot": "S-E310515698",
+          "value": 8
+        }
+      ],
+      "current": "S-69442203B9",
+      "docket": 8,
+      "id": "B-79184D3B6E",
+      "intake": null,
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-9E8B50AE56",
+          "value": 3
+        },
+        {
+          "slot": "S-9CC11DE823",
+          "value": 10
+        }
+      ],
+      "current": "S-847B08A811",
+      "docket": 6,
+      "id": "B-2A9B5A63B2",
+      "intake": "S-9E8B50AE56",
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-69442203B9",
+          "value": 20
+        },
+        {
+          "slot": "S-BE2D03A9E8",
+          "value": 15
+        }
+      ],
+      "current": "S-3FAEF64806",
+      "docket": 4,
+      "id": "B-D5A77FF28D",
+      "intake": null,
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-9E8B50AE56",
+          "value": 5
+        },
+        {
+          "slot": "S-E310515698",
+          "value": 30
+        }
+      ],
+      "current": "S-BE2D03A9E8",
+      "docket": 2,
+      "id": "B-3371F07681",
+      "intake": "S-E310515698",
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-847B08A811",
+          "value": 19
+        },
+        {
+          "slot": "S-A3D45FF9C5",
+          "value": 5
+        }
+      ],
+      "current": "S-9CC11DE823",
+      "docket": 1,
+      "id": "B-3A5DCEA1B4",
+      "intake": "S-847B08A811",
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-46641E9D76",
+          "value": 13
+        },
+        {
+          "slot": "S-A73B6A7A79",
+          "value": 8
+        }
+      ],
+      "current": "S-A3D45FF9C5",
+      "docket": 7,
+      "id": "B-6770A2B7F2",
+      "intake": null,
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-9E8B50AE56",
+          "value": 40
+        },
+        {
+          "slot": "S-BE2D03A9E8",
+          "value": 13
+        }
+      ],
+      "current": "S-A73B6A7A79",
+      "docket": 3,
+      "id": "B-A0405A2D12",
+      "intake": "S-9E8B50AE56",
+      "program": "P-7B9DE1BD9B"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-A3D45FF9C5",
+          "value": 11
+        },
+        {
+          "slot": "S-3FAEF64806",
+          "value": 5
+        }
+      ],
+      "current": "S-46641E9D76",
+      "docket": 5,
+      "id": "B-CEF1A643F3",
+      "intake": null,
+      "program": "P-7B9DE1BD9B"
+    }
+  ],
+  "programs": [
+    {
+      "id": "P-7B9DE1BD9B",
+      "slots": [
+        {
+          "id": "S-9E8B50AE56",
+          "label": "Gable",
+          "minutes": 30,
+          "piano": true,
+          "start": 525
+        },
+        {
+          "id": "S-A3D45FF9C5",
+          "label": "Fern",
+          "minutes": 60,
+          "piano": true,
+          "start": 660
+        },
+        {
+          "id": "S-69442203B9",
+          "label": "Dove",
+          "minutes": 30,
+          "piano": true,
+          "start": 795
+        },
+        {
+          "id": "S-A73B6A7A79",
+          "label": "Iris",
+          "minutes": 60,
+          "piano": true,
+          "start": 750
+        },
+        {
+          "id": "S-9CC11DE823",
+          "label": "Elm",
+          "minutes": 30,
+          "piano": false,
+          "start": 885
+        },
+        {
+          "id": "S-3FAEF64806",
+          "label": "Amber",
+          "minutes": 30,
+          "piano": false,
+          "start": 480
+        },
+        {
+          "id": "S-847B08A811",
+          "label": "Birch",
+          "minutes": 45,
+          "piano": false,
+          "start": 840
+        },
+        {
+          "id": "S-BE2D03A9E8",
+          "label": "Cedar",
+          "minutes": 30,
+          "piano": false,
+          "start": 570
+        },
+        {
+          "id": "S-46641E9D76",
+          "label": "Juniper",
+          "minutes": 45,
+          "piano": false,
+          "start": 705
+        },
+        {
+          "id": "S-E310515698",
+          "label": "Hazel",
+          "minutes": 30,
+          "piano": false,
+          "start": 615
+        }
+      ],
+      "stamps": 4
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scenarios": [
+    "training",
+    "matinee",
+    "south_hall",
+    "annex",
+    "turnover",
+    "early_call",
+    "final_week"
+  ]
+}

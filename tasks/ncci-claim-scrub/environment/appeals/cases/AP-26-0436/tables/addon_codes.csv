@@ -1,0 +1,6 @@
+addon_code,primary_codes,description
+11045,11042,"Debridement, subcutaneous tissue, each additional 20 sq cm"
+11046,11043,"Debridement, muscle and/or fascia, each additional 20 sq cm"
+96366,96365 96367,"Intravenous infusion, therapeutic, each additional hour"
+96367,96365 96374 96409 96413,"Intravenous infusion, additional sequential infusion, up to 1 hour"
+99417,99205 99215,"Prolonged outpatient E/M service, each 15 minutes"

@@ -1,0 +1,60 @@
+{
+  "clearances": {
+    "CT-17": {
+      "R-19": "04186"
+    }
+  },
+  "families": {
+    "T-1008": [
+      "isolate-whole-bay"
+    ],
+    "T-786": [],
+    "T-823": [],
+    "T-860": [],
+    "T-897": [
+      "isolate-whole-bay"
+    ],
+    "T-934": [],
+    "T-971": []
+  },
+  "isolates": {
+    "CT-17": {
+      "R-06": [
+        "J12"
+      ],
+      "R-19": [
+        "J12"
+      ]
+    }
+  },
+  "records": {
+    "T-1008": {
+      "status": "delivered",
+      "window": "R-06"
+    },
+    "T-786": {
+      "status": "delivered",
+      "window": "R-19"
+    },
+    "T-823": {
+      "status": "delivered",
+      "window": "R-19"
+    },
+    "T-860": {
+      "status": "delivered",
+      "window": "R-19"
+    },
+    "T-897": {
+      "status": "delivered",
+      "window": "R-19"
+    },
+    "T-934": {
+      "status": "delivered",
+      "window": "R-19"
+    },
+    "T-971": {
+      "status": "delivered",
+      "window": "R-19"
+    }
+  }
+}

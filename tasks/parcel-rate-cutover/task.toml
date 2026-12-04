@@ -1,0 +1,30 @@
+schema_version = "1.0"
+
+artifacts = ["/app/rater"]
+
+[task]
+name = "dusker-ai/parcel-rate-cutover"
+version = "1.0.0"
+description = "Replace a retailer's legacy parcel rating engine: apply a new carrier agreement, tariff and superseding bulletins, and reproduce the black-box legacy engine wherever those documents defer to it, despite an outdated vendor guide; graded per package on hidden distribution-centre batches"
+authors = [{ name = "Dusker AI" }]
+
+[metadata]
+author_name = "Dusker AI"
+category = "Operations"
+subcategory = "Logistics"
+tags = ["parcel-rating", "freight-audit", "legacy-replacement", "black-box", "contract-compliance", "superseding-documents"]
+expert_time_estimate_hours = 6.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

@@ -1,0 +1,733 @@
+{
+ "262922064050": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262922064063": [
+  "S4_calendar_month"
+ ],
+ "262922064081": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262922064119": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "262922064155": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262922064172": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262922064181": [],
+ "262922064206": [
+  "S5_uc_zero_priced"
+ ],
+ "262922064231": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262922064253": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "262922064281": [
+  "P2_a1_copays"
+ ],
+ "262922064283": [
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262922064301": [],
+ "262922064333": [
+  "D3_deductible_all_tiers"
+ ],
+ "262922064352": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "262922064353": [
+  "D4_latest_mac"
+ ],
+ "262932064374": [
+  "D4_latest_mac"
+ ],
+ "262932064387": [
+  "P2_a1_copays"
+ ],
+ "262932064391": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262932064400": [
+  "D4_latest_mac"
+ ],
+ "262932064439": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "262932064461": [
+  "D1_a2_all_dates",
+  "D2_a3_replaces_all",
+  "D6_mail_multiplier_at_retail",
+  "D7_minmax_not_multiplied"
+ ],
+ "262932064464": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "262932064496": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262942064513": [
+  "S4_calendar_month"
+ ],
+ "262942064539": [],
+ "262942064575": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262942064589": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262942064611": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "262942064632": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262942064665": [
+  "D1_a2_all_dates",
+  "D6_mail_multiplier_at_retail",
+  "D7_minmax_not_multiplied"
+ ],
+ "262942064671": [],
+ "262942064681": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "262942064694": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "262942064728": [
+  "P2_a1_copays",
+  "D4_latest_mac"
+ ],
+ "262952064756": [
+  "P2_a1_copays",
+  "D4_latest_mac"
+ ],
+ "262952064792": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262952064820": [
+  "P2_a1_copays",
+  "D4_latest_mac"
+ ],
+ "262952064840": [
+  "S6_uc_keeps_fee"
+ ],
+ "262952064862": [],
+ "262952064869": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262952064872": [],
+ "262952064906": [
+  "D1_a2_all_dates",
+  "D2_a3_replaces_all"
+ ],
+ "262962064928": [
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262962064937": [
+  "S4_calendar_month"
+ ],
+ "262962064962": [
+  "S6_uc_keeps_fee"
+ ],
+ "262962064993": [],
+ "262962065032": [],
+ "262962065052": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "262962065066": [
+  "D4_latest_mac"
+ ],
+ "262962065072": [
+  "D4_latest_mac"
+ ],
+ "262962065073": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262962065077": [
+  "D3_deductible_all_tiers",
+  "D4_latest_mac"
+ ],
+ "262962065090": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "262962065116": [],
+ "262972065127": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262972065130": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "262972065137": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "262972065140": [],
+ "262972065150": [
+  "P2_a1_copays"
+ ],
+ "262972065171": [],
+ "262972065201": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262972065222": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "262972065225": [],
+ "262972065238": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D4_latest_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262972065269": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "262972065309": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D4_latest_mac"
+ ],
+ "262972065337": [
+  "D3_deductible_all_tiers"
+ ],
+ "262972065339": [
+  "D3_deductible_all_tiers"
+ ],
+ "262992065343": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "262992065376": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers"
+ ],
+ "262992065414": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "262992065418": [],
+ "262992065442": [
+  "S5_uc_zero_priced",
+  "D7_minmax_not_multiplied"
+ ],
+ "262992065449": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262992065486": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "262992065521": [
+  "D1_a2_all_dates"
+ ],
+ "262992065550": [
+  "S4_calendar_month"
+ ],
+ "262992065578": [
+  "P2_a1_copays"
+ ],
+ "262992065591": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262992065619": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "262992065630": [
+  "P2_a1_copays"
+ ],
+ "262992065632": [
+  "S5_uc_zero_priced",
+  "D1_a2_all_dates"
+ ],
+ "262992065642": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "262992065680": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065712": [],
+ "263002065741": [
+  "P2_a1_copays"
+ ],
+ "263002065749": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065763": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065788": [],
+ "263002065803": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065839": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065860": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263002065897": [
+  "P2_a1_copays"
+ ],
+ "263002065907": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop"
+ ],
+ "263002065917": [
+  "P2_a1_copays"
+ ],
+ "263002065942": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop"
+ ],
+ "263002065950": [
+  "S6_uc_keeps_fee"
+ ],
+ "263002065962": [
+  "P2_a1_copays"
+ ],
+ "263002065998": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "263002066001": [
+  "S6_uc_keeps_fee"
+ ],
+ "263002066008": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263002066034": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D1_a2_all_dates"
+ ],
+ "263002066073": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263002066087": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066122": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263012066149": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263012066162": [
+  "S6_uc_keeps_fee",
+  "D3_deductible_all_tiers"
+ ],
+ "263012066184": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263012066204": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066232": [
+  "D3_deductible_all_tiers"
+ ],
+ "263012066264": [
+  "P3_old_mac"
+ ],
+ "263012066300": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066329": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066330": [
+  "P2_a1_copays"
+ ],
+ "263012066357": [],
+ "263012066390": [
+  "P2_a1_copays"
+ ],
+ "263012066414": [
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263012066422": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066461": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263012066468": [
+  "P2_a1_copays"
+ ],
+ "263022066502": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263022066523": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263022066548": [],
+ "263022066574": [
+  "P2_a1_copays"
+ ],
+ "263022066612": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263022066639": [
+  "S6_uc_keeps_fee"
+ ],
+ "263022066671": [],
+ "263022066673": [
+  "P2_a1_copays",
+  "D1_a2_all_dates"
+ ],
+ "263022066689": [
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263022066719": [],
+ "263022066731": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263022066765": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263022066802": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263022066805": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "263022066812": [
+  "P2_a1_copays"
+ ],
+ "263032066818": [
+  "P3_old_mac"
+ ],
+ "263032066846": [
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers"
+ ],
+ "263032066886": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263032066917": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263032066948": [
+  "P2_a1_copays"
+ ],
+ "263032066956": [
+  "P2_a1_copays"
+ ],
+ "263032066971": [
+  "P2_a1_copays"
+ ],
+ "263032067002": [
+  "P2_a1_copays"
+ ],
+ "263032067027": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263032067036": [
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263032067052": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263032067081": [
+  "P3_old_mac",
+  "S5_uc_zero_priced"
+ ],
+ "263032067095": [
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263032067114": [
+  "S5_uc_zero_priced"
+ ],
+ "263032067147": [
+  "P2_a1_copays"
+ ],
+ "263032067156": [
+  "P2_a1_copays"
+ ],
+ "263042067162": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers"
+ ],
+ "263042067198": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "263042067234": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263042067245": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263042067281": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "263042067321": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263042067348": [
+  "S6_uc_keeps_fee"
+ ],
+ "263042067374": [],
+ "263042067375": [],
+ "263042067397": [],
+ "263042067409": [
+  "P3_old_mac",
+  "S5_uc_zero_priced"
+ ],
+ "263062067423": [],
+ "263062067462": [
+  "P3_old_mac"
+ ],
+ "263062067465": [
+  "P3_old_mac",
+  "S5_uc_zero_priced",
+  "D3_deductible_all_tiers"
+ ],
+ "263062067472": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263062067474": [],
+ "263062067508": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263062067525": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263062067528": [
+  "S4_calendar_month",
+  "S4_window_29"
+ ],
+ "263062067558": [
+  "D3_deductible_all_tiers"
+ ],
+ "263062067574": [
+  "P2_a1_copays"
+ ],
+ "263062067610": [
+  "P2_a1_copays",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263062067626": [
+  "P3_old_mac"
+ ],
+ "263072067664": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263072067677": [
+  "P2_a1_copays"
+ ],
+ "263072067707": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "S5_uc_zero_priced"
+ ],
+ "263072067733": [
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263072067759": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop"
+ ],
+ "263072067767": [
+  "S4_calendar_month"
+ ],
+ "263072067777": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263082067807": [],
+ "263082067818": [
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263082067832": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263082067863": [
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263082067891": [
+  "S4_calendar_month"
+ ],
+ "263082067931": [],
+ "263082067946": [
+  "P2_a1_copays"
+ ],
+ "263092067981": [
+  "P2_a1_copays"
+ ],
+ "263092068019": [
+  "S4_calendar_month"
+ ],
+ "263092068058": [
+  "S6_uc_keeps_fee"
+ ],
+ "263092068060": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D6_mail_multiplier_at_retail"
+ ],
+ "263092068070": [],
+ "263092068084": [],
+ "263092068093": [
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop"
+ ],
+ "263092068103": [
+  "P3_old_mac"
+ ],
+ "263092068131": [],
+ "263102068165": [
+  "P2_a1_copays",
+  "S5_uc_zero_priced"
+ ],
+ "263102068166": [
+  "P2_a1_copays",
+  "P3_old_mac"
+ ],
+ "263102068173": [
+  "P2_a1_copays"
+ ],
+ "263102068202": [
+  "P2_a1_copays"
+ ],
+ "263102068216": [],
+ "263102068244": [
+  "D3_deductible_all_tiers"
+ ],
+ "263102068246": [],
+ "263102068256": [
+  "P3_old_mac",
+  "D5_daw_penalty_in_oop"
+ ],
+ "263102068267": [
+  "P2_a1_copays",
+  "P3_old_mac",
+  "D3_deductible_all_tiers",
+  "D6_mail_multiplier_at_retail"
+ ]
+}

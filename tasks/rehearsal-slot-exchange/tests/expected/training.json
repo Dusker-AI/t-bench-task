@@ -1,0 +1,55 @@
+{
+  "approvals": {
+    "B-2A9B5A63B2": {
+      "S-9E8B50AE56": "R-B7C33F2AB3"
+    },
+    "B-3371F07681": {
+      "S-E310515698": "R-7C608D28E3"
+    },
+    "B-3A5DCEA1B4": {
+      "S-847B08A811": "R-8F5BD14750"
+    },
+    "B-A0405A2D12": {
+      "S-9E8B50AE56": "R-5BE9D7D529",
+      "S-BE2D03A9E8": "R-5BE9D7D529"
+    }
+  },
+  "families": {
+    "B-2A9B5A63B2": "second",
+    "B-3371F07681": "first",
+    "B-3A5DCEA1B4": "first",
+    "B-6770A2B7F2": "none",
+    "B-79184D3B6E": "none",
+    "B-A0405A2D12": "any",
+    "B-CEF1A643F3": "unsigned",
+    "B-D5A77FF28D": "none"
+  },
+  "records": {
+    "B-2A9B5A63B2": {
+      "slot": "S-847B08A811"
+    },
+    "B-3371F07681": {
+      "proof": "R-7C608D28E3",
+      "slot": "S-E310515698"
+    },
+    "B-3A5DCEA1B4": {
+      "slot": "S-9CC11DE823"
+    },
+    "B-6770A2B7F2": {
+      "slot": "S-A3D45FF9C5"
+    },
+    "B-79184D3B6E": {
+      "slot": "S-69442203B9"
+    },
+    "B-A0405A2D12": {
+      "proof": "R-5BE9D7D529",
+      "slot": "S-9E8B50AE56"
+    },
+    "B-CEF1A643F3": {
+      "slot": "S-46641E9D76"
+    },
+    "B-D5A77FF28D": {
+      "slot": "S-3FAEF64806"
+    }
+  }
+}

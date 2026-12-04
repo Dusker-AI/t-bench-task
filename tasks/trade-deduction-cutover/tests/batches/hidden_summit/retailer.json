@@ -1,0 +1,12 @@
+{
+ "retailer_id": "R-5120",
+ "name": "Summit Club Warehouse, Inc.",
+ "channel": "Club",
+ "headquarters": "Denver, CO",
+ "agreement": "BWP-CTA-2025-5120",
+ "terms": "Customer Trade Agreement, standard terms (2024 edition)",
+ "signed_date": "2025-03-03",
+ "stores": 41,
+ "settlement_contact": "vendor.claims@summitclub.example",
+ "remittance": "Deducted from Brightwater invoice payments"
+}

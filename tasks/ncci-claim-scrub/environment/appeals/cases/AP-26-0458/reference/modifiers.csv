@@ -1,0 +1,16 @@
+modifier,description,category
+25,"Significant, separately identifiable E/M service by the same practitioner on the same day as a procedure",E/M (see CEP 5.4)
+50,Bilateral procedure,Bilateral (see CEP 6.2)
+59,Distinct procedural service,PTP-associated
+76,Repeat procedure by the same practitioner,Informational
+91,Repeat clinical diagnostic laboratory test,Informational
+GA,Waiver of liability statement issued as required by payer policy,Informational
+GP,Services delivered under an outpatient physical therapy plan of care,Therapy
+GZ,Item or service expected to be denied as not reasonable and necessary,Informational
+KX,Requirements specified in the medical policy have been met,Informational
+LT,Left side of the body,Anatomic
+RT,Right side of the body,Anatomic
+XE,Separate encounter,PTP-associated
+XP,Separate practitioner,PTP-associated
+XS,Separate structure,PTP-associated
+XU,Unusual non-overlapping service,PTP-associated

@@ -1,0 +1,30 @@
+schema_version = "1.0"
+
+artifacts = ["/app/rxaudit"]
+
+[task]
+name = "dusker-ai/pbm-claims-cutover"
+version = "1.0.0"
+description = "Replace a health plan's legacy pharmacy claim adjudication engine for claims audit: apply a plan design, formulary and pricing with superseding amendments and versioned MAC lists, and reproduce the black-box legacy engine wherever those documents defer to it, despite an outdated vendor guide; graded per claim on hidden pharmacy batches"
+authors = [{ name = "Dusker AI" }]
+
+[metadata]
+author_name = "Dusker AI"
+category = "Operations"
+subcategory = "Claims"
+tags = ["healthcare", "pharmacy-benefits", "claims-audit", "legacy-replacement", "black-box", "superseding-documents", "accumulators"]
+expert_time_estimate_hours = 6.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

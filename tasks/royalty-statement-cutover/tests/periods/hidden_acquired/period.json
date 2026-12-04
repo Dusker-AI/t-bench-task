@@ -1,0 +1,25 @@
+{
+ "period_id": "HLM-BW-2026H1",
+ "catalog": "Bramblewood Songs catalog (acquired by Harrow Lane on 2026-01-31)",
+ "period_start": "2026-01-01",
+ "period_end": "2026-06-30",
+ "statement_date": "2026-09-30",
+ "income_files": [
+  {
+   "path": "income/dsp_mechanicals.csv",
+   "source": "DSP"
+  },
+  {
+   "path": "income/pro_performance.csv",
+   "source": "PRO"
+  },
+  {
+   "path": "income/sync_licences.csv",
+   "source": "SYNC"
+  },
+  {
+   "path": "income/subpublisher_statements.csv",
+   "source": "SUBPUB"
+  }
+ ]
+}

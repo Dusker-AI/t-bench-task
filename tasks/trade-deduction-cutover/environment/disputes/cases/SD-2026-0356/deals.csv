@@ -1,0 +1,2 @@
+deal_no,retailer_id,event,deal_type,rate,start_date,end_date,cap,settled_to_date,issued_date,proof
+BP-26-4060988,R-2650,Fall Soup Event,SCAN,0.30,2026-09-07,2026-10-04,5000.00,3034.27,2026-08-05,

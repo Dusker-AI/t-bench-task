@@ -1,0 +1,69 @@
+{
+  "incidents": {
+    "I-1B07BAA3D": {
+      "controlling": "R-A20622D04",
+      "due": true,
+      "family": "dropped-close"
+    },
+    "I-4ECFF1C79": {
+      "controlling": "R-5509AA508",
+      "due": false,
+      "family": "audition-stopped"
+    },
+    "I-8132219A9": {
+      "controlling": "R-1BABA3807",
+      "due": false,
+      "family": "complete"
+    },
+    "I-8EFEF8683": {
+      "controlling": "R-FFF297B78",
+      "due": true,
+      "family": "wrong-audio"
+    }
+  },
+  "proofs": {
+    "I-1B07BAA3D": "R-A20622D04",
+    "I-8EFEF8683": "R-FFF297B78"
+  },
+  "records": {
+    "P-2132989BD": {
+      "status": "open"
+    },
+    "P-30A2FB53C": {
+      "break": "Q-F684B51BC",
+      "proof": "R-FFF297B78",
+      "start": 776,
+      "status": "aired"
+    },
+    "P-313C5FD88": {
+      "break": "Q-B0B38FCC0",
+      "proof": "R-FFF297B78",
+      "start": 770,
+      "status": "aired"
+    },
+    "P-49D34F94C": {
+      "status": "open"
+    },
+    "P-6153A275C": {
+      "break": "Q-B0B38FCC0",
+      "proof": "R-A20622D04",
+      "start": 772,
+      "status": "aired"
+    },
+    "P-BBBC1C32D": {
+      "status": "open"
+    },
+    "P-C1891E474": {
+      "break": "Q-41CBF1B03",
+      "proof": "R-A20622D04",
+      "start": 766,
+      "status": "aired"
+    },
+    "P-E53B165A3": {
+      "break": "Q-41CBF1B03",
+      "proof": "R-A20622D04",
+      "start": 764,
+      "status": "aired"
+    }
+  }
+}

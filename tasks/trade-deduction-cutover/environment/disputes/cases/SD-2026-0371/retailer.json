@@ -1,0 +1,12 @@
+{
+ "retailer_id": "R-1733",
+ "name": "Fairhaven Grocers, Inc.",
+ "channel": "Supermarket",
+ "headquarters": "New Bedford, MA",
+ "agreement": "BWP-CTA-2024-1733",
+ "terms": "Customer Trade Agreement, standard terms (2024 edition)",
+ "signed_date": "2024-07-29",
+ "stores": 24,
+ "settlement_contact": "deductions@fairhaven.example",
+ "remittance": "Deducted from Brightwater invoice payments"
+}

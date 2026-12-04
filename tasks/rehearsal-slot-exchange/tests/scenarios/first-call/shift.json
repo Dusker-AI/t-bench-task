@@ -1,0 +1,642 @@
+{
+  "bookings": [
+    {
+      "alternatives": [
+        {
+          "slot": "S-B1CA88C476",
+          "value": 7
+        },
+        {
+          "slot": "S-A1360C7774",
+          "value": 26
+        }
+      ],
+      "current": "S-C1B3EADB5C",
+      "docket": 2,
+      "id": "B-9C9A8D01E8",
+      "intake": null,
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-AB96E0DBB2",
+          "value": 15
+        },
+        {
+          "slot": "S-AE7DCCCA23",
+          "value": 19
+        }
+      ],
+      "current": "S-2AD851C6AE",
+      "docket": 2,
+      "id": "B-37A825314E",
+      "intake": "S-AB96E0DBB2",
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-11392F6774",
+          "value": 11
+        },
+        {
+          "slot": "S-13D89E7279",
+          "value": 32
+        }
+      ],
+      "current": "S-6A3A9F995C",
+      "docket": 5,
+      "id": "B-7309DFA081",
+      "intake": "S-13D89E7279",
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-59B2257BFB",
+          "value": 17
+        },
+        {
+          "slot": "S-6A3A9F995C",
+          "value": 31
+        }
+      ],
+      "current": "S-57F7D896AD",
+      "docket": 6,
+      "id": "B-CB98F6010A",
+      "intake": "S-6A3A9F995C",
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-11392F6774",
+          "value": 15
+        },
+        {
+          "slot": "S-57F7D896AD",
+          "value": 21
+        }
+      ],
+      "current": "S-59B2257BFB",
+      "docket": 8,
+      "id": "B-7984B061C9",
+      "intake": "S-11392F6774",
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-2C522069F4",
+          "value": 16
+        },
+        {
+          "slot": "S-0ACF034B3E",
+          "value": 30
+        }
+      ],
+      "current": "S-B1545CDA6E",
+      "docket": 8,
+      "id": "B-1BB6DFEE51",
+      "intake": "S-0ACF034B3E",
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-59223ACFCF",
+          "value": 70
+        },
+        {
+          "slot": "S-891978F8BB",
+          "value": 22
+        }
+      ],
+      "current": "S-E34D8913F2",
+      "docket": 5,
+      "id": "B-3D9ED31846",
+      "intake": null,
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-E34D8913F2",
+          "value": 46
+        },
+        {
+          "slot": "S-3C56001F58",
+          "value": 4
+        }
+      ],
+      "current": "S-59223ACFCF",
+      "docket": 1,
+      "id": "B-E1B09D091A",
+      "intake": null,
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-A1360C7774",
+          "value": 15
+        },
+        {
+          "slot": "S-B1545CDA6E",
+          "value": 20
+        }
+      ],
+      "current": "S-2C522069F4",
+      "docket": 1,
+      "id": "B-F784741E12",
+      "intake": null,
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-B52716821E",
+          "value": 3
+        },
+        {
+          "slot": "S-3FEC7C97A5",
+          "value": 45
+        }
+      ],
+      "current": "S-0D871C156D",
+      "docket": 1,
+      "id": "B-9E1377AB3F",
+      "intake": null,
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-F489BDC0B6",
+          "value": 22
+        },
+        {
+          "slot": "S-2AD851C6AE",
+          "value": 9
+        }
+      ],
+      "current": "S-891978F8BB",
+      "docket": 7,
+      "id": "B-5411B25349",
+      "intake": "S-2AD851C6AE",
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-2C522069F4",
+          "value": 10
+        },
+        {
+          "slot": "S-C1B3EADB5C",
+          "value": 23
+        }
+      ],
+      "current": "S-9D8C53687E",
+      "docket": 4,
+      "id": "B-0B9686AE06",
+      "intake": null,
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-C1B3EADB5C",
+          "value": 28
+        },
+        {
+          "slot": "S-B1CA88C476",
+          "value": 6
+        }
+      ],
+      "current": "S-B61EFB16BF",
+      "docket": 6,
+      "id": "B-AAAC26B9D8",
+      "intake": "S-C1B3EADB5C",
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-F489BDC0B6",
+          "value": 28
+        },
+        {
+          "slot": "S-3C56001F58",
+          "value": 7
+        }
+      ],
+      "current": "S-E90315BA0D",
+      "docket": 6,
+      "id": "B-D93C0749BA",
+      "intake": null,
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-D8042447F8",
+          "value": 23
+        },
+        {
+          "slot": "S-59B2257BFB",
+          "value": 11
+        }
+      ],
+      "current": "S-10818D3568",
+      "docket": 2,
+      "id": "B-F278A7F5E9",
+      "intake": null,
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-0D871C156D",
+          "value": 71
+        },
+        {
+          "slot": "S-10818D3568",
+          "value": 23
+        }
+      ],
+      "current": "S-3FEC7C97A5",
+      "docket": 7,
+      "id": "B-315BE9A323",
+      "intake": null,
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-E90315BA0D",
+          "value": 31
+        },
+        {
+          "slot": "S-AB96E0DBB2",
+          "value": 11
+        }
+      ],
+      "current": "S-F5C1BC6BB1",
+      "docket": 3,
+      "id": "B-E74F5A8B62",
+      "intake": null,
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-11392F6774",
+          "value": 27
+        },
+        {
+          "slot": "S-B52716821E",
+          "value": 7
+        }
+      ],
+      "current": "S-D8042447F8",
+      "docket": 4,
+      "id": "B-E92F509A47",
+      "intake": "S-B52716821E",
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-9D8C53687E",
+          "value": 21
+        },
+        {
+          "slot": "S-BD8A69C6AA",
+          "value": 69
+        }
+      ],
+      "current": "S-F8E81DE33F",
+      "docket": 3,
+      "id": "B-3D64BE4616",
+      "intake": "S-9D8C53687E",
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-B1CA88C476",
+          "value": 5
+        },
+        {
+          "slot": "S-F8E81DE33F",
+          "value": 44
+        }
+      ],
+      "current": "S-BD8A69C6AA",
+      "docket": 5,
+      "id": "B-7471C83AFB",
+      "intake": "S-B1CA88C476",
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-D8042447F8",
+          "value": 27
+        },
+        {
+          "slot": "S-B52716821E",
+          "value": 7
+        }
+      ],
+      "current": "S-13D89E7279",
+      "docket": 3,
+      "id": "B-8DEFC2CBF8",
+      "intake": "S-D8042447F8",
+      "program": "P-E5B9E91D29"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-A1360C7774",
+          "value": 13
+        },
+        {
+          "slot": "S-B61EFB16BF",
+          "value": 33
+        }
+      ],
+      "current": "S-0ACF034B3E",
+      "docket": 7,
+      "id": "B-17952126E0",
+      "intake": "S-B61EFB16BF",
+      "program": "P-C72E4BA65E"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-3C56001F58",
+          "value": 7
+        },
+        {
+          "slot": "S-AB96E0DBB2",
+          "value": 26
+        }
+      ],
+      "current": "S-F489BDC0B6",
+      "docket": 8,
+      "id": "B-2ED0DC9FC0",
+      "intake": "S-3C56001F58",
+      "program": "P-C8E460A0BC"
+    },
+    {
+      "alternatives": [
+        {
+          "slot": "S-F5C1BC6BB1",
+          "value": 30
+        },
+        {
+          "slot": "S-2AD851C6AE",
+          "value": 17
+        }
+      ],
+      "current": "S-AE7DCCCA23",
+      "docket": 4,
+      "id": "B-3B2015DD68",
+      "intake": null,
+      "program": "P-C8E460A0BC"
+    }
+  ],
+  "programs": [
+    {
+      "id": "P-E5B9E91D29",
+      "slots": [
+        {
+          "id": "S-6A3A9F995C",
+          "label": "Dove",
+          "minutes": 60,
+          "piano": true,
+          "start": 705
+        },
+        {
+          "id": "S-11392F6774",
+          "label": "Iris",
+          "minutes": 45,
+          "piano": true,
+          "start": 840
+        },
+        {
+          "id": "S-D8042447F8",
+          "label": "Elm",
+          "minutes": 30,
+          "piano": true,
+          "start": 615
+        },
+        {
+          "id": "S-13D89E7279",
+          "label": "Hazel",
+          "minutes": 30,
+          "piano": false,
+          "start": 795
+        },
+        {
+          "id": "S-3FEC7C97A5",
+          "label": "Birch",
+          "minutes": 45,
+          "piano": true,
+          "start": 525
+        },
+        {
+          "id": "S-57F7D896AD",
+          "label": "Amber",
+          "minutes": 30,
+          "piano": true,
+          "start": 570
+        },
+        {
+          "id": "S-B52716821E",
+          "label": "Juniper",
+          "minutes": 45,
+          "piano": true,
+          "start": 750
+        },
+        {
+          "id": "S-59B2257BFB",
+          "label": "Gable",
+          "minutes": 30,
+          "piano": false,
+          "start": 480
+        },
+        {
+          "id": "S-0D871C156D",
+          "label": "Fern",
+          "minutes": 45,
+          "piano": false,
+          "start": 885
+        },
+        {
+          "id": "S-10818D3568",
+          "label": "Cedar",
+          "minutes": 60,
+          "piano": false,
+          "start": 660
+        }
+      ],
+      "stamps": 4
+    },
+    {
+      "id": "P-C8E460A0BC",
+      "slots": [
+        {
+          "id": "S-E90315BA0D",
+          "label": "Iris",
+          "minutes": 60,
+          "piano": true,
+          "start": 570
+        },
+        {
+          "id": "S-AE7DCCCA23",
+          "label": "Hazel",
+          "minutes": 60,
+          "piano": false,
+          "start": 795
+        },
+        {
+          "id": "S-891978F8BB",
+          "label": "Juniper",
+          "minutes": 60,
+          "piano": true,
+          "start": 750
+        },
+        {
+          "id": "S-F5C1BC6BB1",
+          "label": "Fern",
+          "minutes": 60,
+          "piano": false,
+          "start": 885
+        },
+        {
+          "id": "S-E34D8913F2",
+          "label": "Elm",
+          "minutes": 60,
+          "piano": false,
+          "start": 705
+        },
+        {
+          "id": "S-AB96E0DBB2",
+          "label": "Amber",
+          "minutes": 30,
+          "piano": false,
+          "start": 660
+        },
+        {
+          "id": "S-2AD851C6AE",
+          "label": "Dove",
+          "minutes": 60,
+          "piano": true,
+          "start": 480
+        },
+        {
+          "id": "S-F489BDC0B6",
+          "label": "Gable",
+          "minutes": 45,
+          "piano": true,
+          "start": 525
+        },
+        {
+          "id": "S-59223ACFCF",
+          "label": "Cedar",
+          "minutes": 45,
+          "piano": false,
+          "start": 615
+        },
+        {
+          "id": "S-3C56001F58",
+          "label": "Birch",
+          "minutes": 30,
+          "piano": true,
+          "start": 840
+        }
+      ],
+      "stamps": 5
+    },
+    {
+      "id": "P-C72E4BA65E",
+      "slots": [
+        {
+          "id": "S-0ACF034B3E",
+          "label": "Juniper",
+          "minutes": 45,
+          "piano": true,
+          "start": 750
+        },
+        {
+          "id": "S-B61EFB16BF",
+          "label": "Cedar",
+          "minutes": 60,
+          "piano": false,
+          "start": 660
+        },
+        {
+          "id": "S-A1360C7774",
+          "label": "Elm",
+          "minutes": 30,
+          "piano": false,
+          "start": 885
+        },
+        {
+          "id": "S-B1CA88C476",
+          "label": "Iris",
+          "minutes": 30,
+          "piano": true,
+          "start": 795
+        },
+        {
+          "id": "S-F8E81DE33F",
+          "label": "Fern",
+          "minutes": 45,
+          "piano": true,
+          "start": 840
+        },
+        {
+          "id": "S-B1545CDA6E",
+          "label": "Amber",
+          "minutes": 45,
+          "piano": false,
+          "start": 705
+        },
+        {
+          "id": "S-BD8A69C6AA",
+          "label": "Hazel",
+          "minutes": 45,
+          "piano": true,
+          "start": 525
+        },
+        {
+          "id": "S-C1B3EADB5C",
+          "label": "Birch",
+          "minutes": 45,
+          "piano": false,
+          "start": 615
+        },
+        {
+          "id": "S-2C522069F4",
+          "label": "Gable",
+          "minutes": 30,
+          "piano": false,
+          "start": 480
+        },
+        {
+          "id": "S-9D8C53687E",
+          "label": "Dove",
+          "minutes": 60,
+          "piano": false,
+          "start": 570
+        }
+      ],
+      "stamps": 4
+    }
+  ]
+}

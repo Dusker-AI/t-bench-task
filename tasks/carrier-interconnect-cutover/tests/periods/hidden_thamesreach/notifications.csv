@@ -1,0 +1,5 @@
+notification_id,notified_date,prefix,destination,rate_peak,rate_offpeak,effective_date
+NGT-RN-2026-1028,2026-10-28,407,Romania - Mobile,0.0355,0.0340,2026-11-04
+NGT-RN-2026-1113,2026-11-13,4850,Poland - Mobile,0.0279,0.0266,2026-11-16
+NGT-RN-2026-1113,2026-11-13,4851,Poland - Mobile,0.0279,0.0266,2026-11-16
+NGT-RN-2026-1113,2026-11-13,4860,Poland - Mobile,0.0279,0.0266,2026-11-16

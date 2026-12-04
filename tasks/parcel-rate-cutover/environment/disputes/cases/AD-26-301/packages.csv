@@ -1,0 +1,2 @@
+shipment_id,package_no,ship_date,service,dest_zip,residential,weight_lb,length_in,width_in,height_in,declared_value,options
+RNO-301410,1,2026-12-01,GND,19061,Y,4.2,14,10,6,,

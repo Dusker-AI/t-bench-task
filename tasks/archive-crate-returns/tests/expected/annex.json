@@ -1,0 +1,408 @@
+{
+  "families": {
+    "C-154509": [
+      "ignore-corrections",
+      "cite-extra-previews"
+    ],
+    "C-270071": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "allow-return-to-packing"
+    ],
+    "C-322638": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "paperwork-is-custody",
+      "reset-rack-stock",
+      "cite-extra-previews"
+    ],
+    "C-380351": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "allow-return-to-packing"
+    ],
+    "C-429504": [
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-432182": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "allow-return-to-packing"
+    ],
+    "C-441513": [
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-489150": [
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-524008": [
+      "guide-phrase-reader",
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-575648": [],
+    "C-618931": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "paperwork-is-custody",
+      "reset-rack-stock",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-666878": [],
+    "C-673042": [
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-681472": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "allow-return-to-packing",
+      "greedy"
+    ],
+    "C-689992": [
+      "guide-phrase-reader",
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews"
+    ],
+    "C-691288": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "paperwork-is-custody",
+      "cite-extra-previews"
+    ],
+    "C-701941": [
+      "ignore-corrections",
+      "cite-extra-previews"
+    ],
+    "C-710759": [],
+    "C-719564": [
+      "ignore-corrections",
+      "cite-extra-previews"
+    ],
+    "C-722862": [
+      "ignore-corrections",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-723168": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "paperwork-is-custody",
+      "cite-extra-previews"
+    ],
+    "C-726690": [
+      "guide-phrase-reader",
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-751772": [],
+    "C-775757": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "allow-return-to-packing",
+      "greedy"
+    ],
+    "C-781246": [
+      "ignore-corrections",
+      "cite-extra-previews"
+    ],
+    "C-826504": [
+      "guide-phrase-reader",
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-856503": [
+      "guide-phrase-reader",
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews"
+    ],
+    "C-875286": [],
+    "C-878601": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "paperwork-is-custody",
+      "cite-extra-previews"
+    ],
+    "C-928109": [
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ]
+  },
+  "proofs": {
+    "B-246611": [
+      "F-573515",
+      "R-145184"
+    ],
+    "B-583318": [
+      "F-917369",
+      "R-325484"
+    ],
+    "B-627692": [
+      "F-213461",
+      "R-142309"
+    ],
+    "B-958758": [
+      "F-354807",
+      "R-421338"
+    ],
+    "B-964774": [
+      "F-555394",
+      "R-716553"
+    ]
+  },
+  "records": {
+    "C-154509": {
+      "evidence": [
+        "F-573515",
+        "R-145184"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-270071": {
+      "evidence": [
+        "F-354807",
+        "R-421338"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-322638": {
+      "evidence": [
+        "F-917369",
+        "R-325484"
+      ],
+      "status": "staged",
+      "window": "W-444813"
+    },
+    "C-380351": {
+      "evidence": [
+        "F-354807",
+        "R-421338"
+      ],
+      "status": "staged",
+      "window": "W-444813"
+    },
+    "C-429504": {
+      "evidence": [
+        "F-213461",
+        "R-142309"
+      ],
+      "status": "staged",
+      "window": "W-444813"
+    },
+    "C-432182": {
+      "evidence": [
+        "F-354807",
+        "R-421338"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-441513": {
+      "evidence": [
+        "F-213461",
+        "R-142309"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-489150": {
+      "evidence": [
+        "F-213461",
+        "R-142309"
+      ],
+      "status": "staged",
+      "window": "W-531655"
+    },
+    "C-524008": {
+      "evidence": [
+        "F-555394",
+        "R-716553"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-575648": {
+      "status": "open"
+    },
+    "C-618931": {
+      "evidence": [
+        "F-917369",
+        "R-325484"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-666878": {
+      "status": "open"
+    },
+    "C-673042": {
+      "evidence": [
+        "F-213461",
+        "R-142309"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-681472": {
+      "evidence": [
+        "F-354807",
+        "R-421338"
+      ],
+      "status": "staged",
+      "window": "W-531655"
+    },
+    "C-689992": {
+      "evidence": [
+        "F-555394",
+        "R-716553"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    },
+    "C-691288": {
+      "evidence": [
+        "F-917369",
+        "R-325484"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-701941": {
+      "evidence": [
+        "F-573515",
+        "R-145184"
+      ],
+      "status": "staged",
+      "window": "W-531655"
+    },
+    "C-710759": {
+      "status": "open"
+    },
+    "C-719564": {
+      "evidence": [
+        "F-573515",
+        "R-145184"
+      ],
+      "status": "staged",
+      "window": "W-531655"
+    },
+    "C-722862": {
+      "evidence": [
+        "F-573515",
+        "R-145184"
+      ],
+      "status": "staged",
+      "window": "W-444813"
+    },
+    "C-723168": {
+      "evidence": [
+        "F-917369",
+        "R-325484"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    },
+    "C-726690": {
+      "evidence": [
+        "F-555394",
+        "R-716553"
+      ],
+      "status": "staged",
+      "window": "W-444813"
+    },
+    "C-751772": {
+      "status": "open"
+    },
+    "C-775757": {
+      "evidence": [
+        "F-354807",
+        "R-421338"
+      ],
+      "status": "staged",
+      "window": "W-531655"
+    },
+    "C-781246": {
+      "evidence": [
+        "F-573515",
+        "R-145184"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    },
+    "C-826504": {
+      "evidence": [
+        "F-555394",
+        "R-716553"
+      ],
+      "status": "staged",
+      "window": "W-219507"
+    },
+    "C-856503": {
+      "evidence": [
+        "F-555394",
+        "R-716553"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    },
+    "C-875286": {
+      "status": "open"
+    },
+    "C-878601": {
+      "evidence": [
+        "F-917369",
+        "R-325484"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    },
+    "C-928109": {
+      "evidence": [
+        "F-213461",
+        "R-142309"
+      ],
+      "status": "staged",
+      "window": "W-138314"
+    }
+  }
+}

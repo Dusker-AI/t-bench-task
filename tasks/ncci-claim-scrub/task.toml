@@ -1,0 +1,30 @@
+schema_version = "1.0"
+
+artifacts = ["/app/editor"]
+
+[task]
+name = "dusker-ai/ncci-claim-scrub"
+version = "5.0.0"
+description = "Replace a health plan's vendor pre-payment claim editor: implement a new claim editing policy and two superseding bulletins, and match the black-box deployed editor wherever the documents are silent despite an outdated vendor guide; graded by running the new editor on hidden regional claim batches"
+authors = [{ name = "Dusker AI" }]
+
+[metadata]
+author_name = "Dusker AI"
+category = "Operations"
+subcategory = "Claims"
+tags = ["healthcare", "claims-editing", "ncci", "legacy-replacement", "black-box", "policy-compliance", "rules-engine"]
+expert_time_estimate_hours = 5.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

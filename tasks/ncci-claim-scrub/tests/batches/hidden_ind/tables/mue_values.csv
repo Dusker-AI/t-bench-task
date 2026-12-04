@@ -1,0 +1,64 @@
+hcpcs,mue_value,mai,effective_date,end_date,mue_rationale
+11042,1,2,2026-07-01,2026-09-30,CMS Policy
+11042,1,2,2026-10-01,2026-12-31,CMS Policy
+11045,10,3,2026-07-01,2026-09-30,Clinical: Data
+11045,10,3,2026-10-01,2026-12-31,Clinical: Data
+20553,1,2,2026-07-01,2026-09-30,CMS Policy
+20553,1,2,2026-10-01,2026-12-31,CMS Policy
+20610,2,1,2026-07-01,2026-09-30,Anatomic Consideration
+20610,2,1,2026-10-01,2026-12-31,Anatomic Consideration
+20611,2,1,2026-07-01,2026-09-30,Anatomic Consideration
+20611,2,1,2026-10-01,2026-12-31,Anatomic Consideration
+36415,2,2,2026-07-01,2026-09-30,CMS Policy
+36415,2,2,2026-10-01,2026-12-31,CMS Policy
+71046,2,3,2026-07-01,2026-09-30,Clinical: Data
+71046,2,3,2026-10-01,2026-12-31,Clinical: Data
+73600,2,1,2026-07-01,2026-09-30,Anatomic Consideration
+73600,2,1,2026-10-01,2026-12-31,Anatomic Consideration
+73610,2,1,2026-07-01,2026-09-30,Anatomic Consideration
+73610,2,1,2026-10-01,2026-12-31,Anatomic Consideration
+76942,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+76942,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+80048,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+80048,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+80053,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+80053,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+81002,2,3,2026-07-01,2026-09-30,Clinical: Data
+81002,2,3,2026-10-01,2026-12-31,Clinical: Data
+85025,2,3,2026-07-01,2026-09-30,Clinical: Data
+85025,2,3,2026-10-01,2026-12-31,Clinical: Data
+85027,1,2,2026-07-01,2026-09-30,Clinical: Data
+85027,1,2,2026-10-01,2026-12-31,Clinical: Data
+90471,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+90471,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+90686,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+90686,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+93000,3,3,2026-07-01,2026-09-30,Clinical: Data
+93000,3,3,2026-10-01,2026-12-31,Clinical: Data
+96365,1,2,2026-07-01,2026-09-30,Nature of Service/Procedure
+96365,1,2,2026-10-01,2026-12-31,Nature of Service/Procedure
+96366,8,3,2026-07-01,2026-09-30,Clinical: Data
+96366,8,3,2026-10-01,2026-12-31,Clinical: Data
+96367,4,3,2026-07-01,2026-09-30,Clinical: Data
+96367,4,3,2026-10-01,2026-12-31,Clinical: Data
+96372,4,3,2026-07-01,2026-09-30,Clinical: Data
+96372,4,3,2026-10-01,2026-12-31,Clinical: Data
+97110,6,3,2026-07-01,2026-09-30,Clinical: Data
+97110,6,3,2026-10-01,2026-12-31,Clinical: Data
+97140,6,3,2026-07-01,2026-09-30,Clinical: Data
+97140,6,3,2026-10-01,2026-12-31,Clinical: Data
+97530,6,3,2026-07-01,2026-09-30,Clinical: Data
+97530,6,3,2026-10-01,2026-12-31,Clinical: Data
+97597,1,2,2026-07-01,2026-09-30,CMS Policy
+97597,1,2,2026-10-01,2026-12-31,CMS Policy
+99211,1,3,2026-07-01,2026-09-30,Clinical: Data
+99211,1,3,2026-10-01,2026-12-31,Clinical: Data
+99213,1,3,2026-07-01,2026-09-30,Clinical: Data
+99213,1,3,2026-10-01,2026-12-31,Clinical: Data
+99214,1,3,2026-07-01,2026-09-30,Clinical: Data
+99214,1,3,2026-10-01,2026-12-31,Clinical: Data
+J1100,20,3,2026-07-01,2026-09-30,Prescribing Information
+J1100,12,3,2026-10-01,2026-12-31,Prescribing Information
+J1885,8,3,2026-07-01,2026-09-30,Prescribing Information
+J3301,8,3,2026-07-01,2026-09-30,Prescribing Information
+J3301,8,3,2026-10-01,2026-12-31,Prescribing Information

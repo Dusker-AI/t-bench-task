@@ -1,0 +1,355 @@
+{
+  "families": {
+    "C-116310": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "paperwork-is-custody",
+      "cite-extra-previews"
+    ],
+    "C-119399": [
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-144166": [
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-155357": [],
+    "C-229813": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "paperwork-is-custody",
+      "cite-extra-previews"
+    ],
+    "C-251056": [],
+    "C-271485": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "paperwork-is-custody",
+      "allow-post-transfer-reseal",
+      "cite-extra-previews"
+    ],
+    "C-273075": [],
+    "C-274844": [],
+    "C-336219": [
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-352934": [
+      "trust-preview-attempt"
+    ],
+    "C-367989": [
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews"
+    ],
+    "C-434204": [
+      "trust-preview-attempt",
+      "reset-rack-stock",
+      "greedy"
+    ],
+    "C-497120": [],
+    "C-541078": [
+      "trust-preview-attempt"
+    ],
+    "C-547421": [],
+    "C-555691": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "paperwork-is-custody",
+      "allow-post-transfer-reseal",
+      "cite-extra-previews"
+    ],
+    "C-640468": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "trust-newest-preview",
+      "allow-return-to-packing",
+      "reset-rack-stock",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-702340": [
+      "trust-preview-attempt"
+    ],
+    "C-714221": [
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews"
+    ],
+    "C-724208": [
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-725586": [
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-741248": [
+      "trust-preview-attempt"
+    ],
+    "C-799281": [],
+    "C-838293": [
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews"
+    ],
+    "C-846396": [
+      "signed-means-completed",
+      "one-signed-account",
+      "trust-newest-preview",
+      "paperwork-is-custody",
+      "allow-post-transfer-reseal",
+      "cite-extra-previews"
+    ],
+    "C-895656": [
+      "signed-means-completed",
+      "one-signed-account",
+      "ignore-corrections",
+      "trust-newest-preview",
+      "allow-return-to-packing",
+      "cite-extra-previews"
+    ],
+    "C-916305": [
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "reset-rack-stock",
+      "cite-extra-previews",
+      "greedy"
+    ],
+    "C-924250": [
+      "first-qualifying-attempt",
+      "trust-newest-preview",
+      "equipment-return-is-custody-loss",
+      "cite-extra-previews"
+    ],
+    "C-972965": [
+      "ignore-corrections",
+      "trust-newest-preview",
+      "trust-preview-attempt",
+      "cite-extra-previews",
+      "greedy"
+    ]
+  },
+  "proofs": {
+    "B-802657": [
+      "F-131581",
+      "R-936731"
+    ],
+    "B-819132": [
+      "F-707344",
+      "R-531739"
+    ],
+    "B-925725": [
+      "F-350694",
+      "R-646450"
+    ],
+    "B-932835": [
+      "F-140523",
+      "R-743749"
+    ],
+    "B-991078": [
+      "F-643024",
+      "R-233023"
+    ]
+  },
+  "records": {
+    "C-116310": {
+      "evidence": [
+        "F-707344",
+        "R-531739"
+      ],
+      "status": "staged",
+      "window": "W-304841"
+    },
+    "C-119399": {
+      "evidence": [
+        "F-131581",
+        "R-936731"
+      ],
+      "status": "staged",
+      "window": "W-304841"
+    },
+    "C-144166": {
+      "evidence": [
+        "F-350694",
+        "R-646450"
+      ],
+      "status": "staged",
+      "window": "W-982643"
+    },
+    "C-155357": {
+      "status": "open"
+    },
+    "C-229813": {
+      "evidence": [
+        "F-707344",
+        "R-531739"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-251056": {
+      "status": "open"
+    },
+    "C-271485": {
+      "evidence": [
+        "F-707344",
+        "R-531739"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-273075": {
+      "status": "open"
+    },
+    "C-274844": {
+      "status": "open"
+    },
+    "C-336219": {
+      "evidence": [
+        "F-350694",
+        "R-646450"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-352934": {
+      "status": "open"
+    },
+    "C-367989": {
+      "evidence": [
+        "F-643024",
+        "R-233023"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-434204": {
+      "status": "open"
+    },
+    "C-497120": {
+      "status": "open"
+    },
+    "C-541078": {
+      "status": "open"
+    },
+    "C-547421": {
+      "status": "open"
+    },
+    "C-555691": {
+      "evidence": [
+        "F-707344",
+        "R-531739"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-640468": {
+      "evidence": [
+        "F-140523",
+        "R-743749"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-702340": {
+      "status": "open"
+    },
+    "C-714221": {
+      "evidence": [
+        "F-643024",
+        "R-233023"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-724208": {
+      "evidence": [
+        "F-350694",
+        "R-646450"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-725586": {
+      "evidence": [
+        "F-350694",
+        "R-646450"
+      ],
+      "status": "staged",
+      "window": "W-304841"
+    },
+    "C-741248": {
+      "status": "open"
+    },
+    "C-799281": {
+      "status": "open"
+    },
+    "C-838293": {
+      "evidence": [
+        "F-131581",
+        "R-936731"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-846396": {
+      "evidence": [
+        "F-707344",
+        "R-531739"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-895656": {
+      "evidence": [
+        "F-140523",
+        "R-743749"
+      ],
+      "status": "staged",
+      "window": "W-722217"
+    },
+    "C-916305": {
+      "evidence": [
+        "F-131581",
+        "R-936731"
+      ],
+      "status": "staged",
+      "window": "W-304841"
+    },
+    "C-924250": {
+      "evidence": [
+        "F-643024",
+        "R-233023"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    },
+    "C-972965": {
+      "evidence": [
+        "F-350694",
+        "R-646450"
+      ],
+      "status": "staged",
+      "window": "W-318387"
+    }
+  }
+}

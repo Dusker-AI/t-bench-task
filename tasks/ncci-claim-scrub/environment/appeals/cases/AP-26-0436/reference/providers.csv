@@ -1,0 +1,19 @@
+npi,entity_type,name,credential,specialty,group_name,group_billing_npi
+1559802065,Group,Lakeshore Orthopaedic Associates,,,Lakeshore Orthopaedic Associates,1559802065
+1679260103,Group,Summit Sports Medicine Clinic,,,Summit Sports Medicine Clinic,1679260103
+1433963893,Group,Northbridge Wound Care Center,,,Northbridge Wound Care Center,1433963893
+1457493827,Group,Riverbend Internal Medicine Group,,Multi-specialty group,Riverbend Internal Medicine Group,1457493827
+1409652132,Group,Motion Physical Therapy,,,Motion Physical Therapy,1409652132
+1411017076,Group,Fairview Primary Care,,,Fairview Primary Care,1411017076
+1743244752,Group,Harbor Valley Cardiology,,,Harbor Valley Cardiology,1743244752
+1311615441,Individual,Dana Whitfield,MD,Orthopaedic Surgery,Lakeshore Orthopaedic Associates,1559802065
+1311615441,Individual,Dana Whitfield,MD,Orthopaedic Surgery,Summit Sports Medicine Clinic,1679260103
+1235397845,Individual,Marcus Ibarra,DO,Orthopaedic Surgery,Lakeshore Orthopaedic Associates,1559802065
+1627136090,Individual,Priya Natarajan,NP,Nurse Practitioner,Lakeshore Orthopaedic Associates,1559802065
+1673731570,Individual,Helen Okafor,DPM,Podiatry / Wound Care,Northbridge Wound Care Center,1433963893
+1140731070,Individual,Samuel Brandt,MD,Internal Medicine,Riverbend Internal Medicine Group,1457493827
+1594932158,Individual,Lucia Moreno,MD,Family Medicine,Riverbend Internal Medicine Group,1457493827
+1253249225,Individual,Owen Gallagher,PT,Physical Therapy,Motion Physical Therapy,1409652132
+1616184440,Individual,Nadia Petrova,DPT,Physical Therapy,Motion Physical Therapy,1409652132
+1626185494,Individual,Grace Liu,MD,Family Medicine,Fairview Primary Care,1411017076
+1354141370,Individual,Ahmed Rahimi,MD,Cardiology,Harbor Valley Cardiology,1743244752

@@ -1,0 +1,13 @@
+{
+ "batch_id": "KHG-AUDIT-KD-2609-138",
+ "broker": "Harborline Customs Brokerage",
+ "broker_office": "Long Beach, CA",
+ "filer_code": "HLB",
+ "importer": "Kestrel Home Goods, Inc.",
+ "importer_number": "27-441830200",
+ "ports": [
+  "2506"
+ ],
+ "first_entry_date": "2026-09-18",
+ "last_entry_date": "2026-09-18"
+}

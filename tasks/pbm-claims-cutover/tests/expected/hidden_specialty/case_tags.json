@@ -1,0 +1,516 @@
+{
+ "262993715975": [
+  "S1_all_ingredients"
+ ],
+ "262993716001": [
+  "D2_a3_replaces_all"
+ ],
+ "262993716032": [
+  "S1_all_ingredients"
+ ],
+ "262993716047": [
+  "P3_old_mac"
+ ],
+ "262993716062": [
+  "P3_old_mac"
+ ],
+ "262993716088": [
+  "S1_all_ingredients"
+ ],
+ "262993716113": [
+  "D2_a3_replaces_all"
+ ],
+ "262993716134": [
+  "S1_all_ingredients"
+ ],
+ "262993716144": [],
+ "262993716171": [
+  "S1_all_ingredients"
+ ],
+ "262993716178": [],
+ "262993716186": [
+  "P3_old_mac"
+ ],
+ "263003716203": [
+  "S1_all_ingredients"
+ ],
+ "263003716213": [],
+ "263003716238": [
+  "S1_all_ingredients"
+ ],
+ "263003716270": [
+  "D2_a3_replaces_all"
+ ],
+ "263003716295": [
+  "S1_all_ingredients"
+ ],
+ "263003716326": [
+  "S1_all_ingredients"
+ ],
+ "263003716334": [
+  "D2_a3_replaces_all"
+ ],
+ "263003716370": [
+  "P3_old_mac"
+ ],
+ "263013716410": [],
+ "263013716417": [
+  "P3_old_mac"
+ ],
+ "263013716456": [
+  "S1_all_ingredients"
+ ],
+ "263013716487": [
+  "P3_old_mac"
+ ],
+ "263013716511": [],
+ "263013716546": [
+  "D2_a3_replaces_all"
+ ],
+ "263013716561": [
+  "P3_old_mac"
+ ],
+ "263013716570": [],
+ "263013716586": [
+  "P3_old_mac"
+ ],
+ "263013716604": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263023716611": [
+  "P3_old_mac",
+  "S3_half_even"
+ ],
+ "263023716647": [
+  "P2_a1_copays"
+ ],
+ "263023716653": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263023716661": [
+  "P3_old_mac",
+  "S3_half_even"
+ ],
+ "263023716688": [
+  "D2_a3_replaces_all"
+ ],
+ "263023716689": [
+  "D2_a3_replaces_all"
+ ],
+ "263023716711": [
+  "P3_old_mac"
+ ],
+ "263023716722": [
+  "S1_all_ingredients"
+ ],
+ "263023716740": [
+  "S1_all_ingredients"
+ ],
+ "263023716776": [
+  "P3_old_mac"
+ ],
+ "263023716783": [
+  "D2_a3_replaces_all"
+ ],
+ "263023716784": [
+  "P3_old_mac"
+ ],
+ "263033716818": [
+  "S1_all_ingredients"
+ ],
+ "263033716823": [],
+ "263033716828": [
+  "P3_old_mac"
+ ],
+ "263033716850": [
+  "P3_old_mac",
+  "S3_half_even"
+ ],
+ "263033716853": [
+  "S1_all_ingredients"
+ ],
+ "263033716871": [
+  "S1_all_ingredients"
+ ],
+ "263033716911": [
+  "D2_a3_replaces_all"
+ ],
+ "263033716943": [
+  "P3_old_mac"
+ ],
+ "263033716964": [
+  "S1_all_ingredients"
+ ],
+ "263033717002": [
+  "D2_a3_replaces_all"
+ ],
+ "263033717040": [
+  "S1_all_ingredients"
+ ],
+ "263033717047": [
+  "D2_a3_replaces_all"
+ ],
+ "263033717074": [
+  "S1_all_ingredients"
+ ],
+ "263033717075": [
+  "S1_all_ingredients"
+ ],
+ "263043717083": [
+  "D2_a3_replaces_all"
+ ],
+ "263043717102": [
+  "P3_old_mac"
+ ],
+ "263043717126": [
+  "P3_old_mac"
+ ],
+ "263043717159": [],
+ "263043717177": [
+  "S1_all_ingredients"
+ ],
+ "263043717199": [
+  "S1_all_ingredients"
+ ],
+ "263063717206": [
+  "S1_all_ingredients"
+ ],
+ "263063717245": [
+  "S1_all_ingredients"
+ ],
+ "263063717263": [
+  "P3_old_mac"
+ ],
+ "263063717300": [
+  "P3_old_mac"
+ ],
+ "263063717317": [
+  "P3_old_mac",
+  "S3_half_even"
+ ],
+ "263063717322": [
+  "D2_a3_replaces_all"
+ ],
+ "263063717353": [
+  "S1_all_ingredients"
+ ],
+ "263063717374": [
+  "P3_old_mac"
+ ],
+ "263073717413": [
+  "D2_a3_replaces_all"
+ ],
+ "263073717416": [
+  "D2_a3_replaces_all"
+ ],
+ "263073717427": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263073717453": [
+  "P3_old_mac"
+ ],
+ "263073717458": [
+  "S1_all_ingredients"
+ ],
+ "263073717487": [
+  "S1_all_ingredients"
+ ],
+ "263073717489": [
+  "P3_old_mac",
+  "S3_half_even"
+ ],
+ "263073717518": [
+  "D2_a3_replaces_all"
+ ],
+ "263073717551": [
+  "D2_a3_replaces_all"
+ ],
+ "263083717559": [
+  "D2_a3_replaces_all"
+ ],
+ "263083717584": [],
+ "263083717586": [
+  "D2_a3_replaces_all"
+ ],
+ "263083717619": [
+  "S1_all_ingredients"
+ ],
+ "263083717651": [
+  "P3_old_mac"
+ ],
+ "263083717658": [],
+ "263083717666": [
+  "S1_all_ingredients"
+ ],
+ "263083717667": [
+  "S1_all_ingredients"
+ ],
+ "263083717678": [
+  "P3_old_mac"
+ ],
+ "263083717707": [
+  "P3_old_mac"
+ ],
+ "263093717720": [
+  "P3_old_mac"
+ ],
+ "263093717728": [
+  "S1_all_ingredients"
+ ],
+ "263093717748": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263093717778": [
+  "P3_old_mac"
+ ],
+ "263093717795": [
+  "P3_old_mac"
+ ],
+ "263093717826": [
+  "P3_old_mac"
+ ],
+ "263093717837": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263093717857": [
+  "D2_a3_replaces_all"
+ ],
+ "263093717866": [
+  "P3_old_mac"
+ ],
+ "263093717869": [
+  "S1_all_ingredients"
+ ],
+ "263093717885": [
+  "P3_old_mac"
+ ],
+ "263093717910": [
+  "S1_all_ingredients"
+ ],
+ "263093717946": [
+  "P3_old_mac"
+ ],
+ "263103717968": [
+  "P3_old_mac"
+ ],
+ "263103717989": [
+  "P3_old_mac"
+ ],
+ "263103718024": [],
+ "263103718032": [
+  "P2_a1_copays"
+ ],
+ "263103718047": [
+  "D2_a3_replaces_all"
+ ],
+ "263103718086": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays",
+  "D3_deductible_all_tiers"
+ ],
+ "263103718106": [
+  "P3_old_mac"
+ ],
+ "263103718130": [
+  "P3_old_mac"
+ ],
+ "263103718138": [],
+ "263103718168": [
+  "S1_all_ingredients"
+ ],
+ "263103718203": [
+  "D2_a3_replaces_all"
+ ],
+ "263103718205": [
+  "S1_all_ingredients"
+ ],
+ "263103718222": [],
+ "263113718231": [],
+ "263113718260": [],
+ "263113718295": [
+  "D2_a3_replaces_all"
+ ],
+ "263113718301": [],
+ "263113718330": [
+  "D2_a3_replaces_all"
+ ],
+ "263113718363": [
+  "S1_all_ingredients"
+ ],
+ "263113718397": [
+  "P3_old_mac"
+ ],
+ "263113718416": [
+  "S1_all_ingredients"
+ ],
+ "263133718448": [],
+ "263133718488": [
+  "S1_all_ingredients"
+ ],
+ "263133718504": [
+  "S1_all_ingredients"
+ ],
+ "263133718538": [],
+ "263133718565": [
+  "P3_old_mac"
+ ],
+ "263133718592": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263133718626": [
+  "D2_a3_replaces_all"
+ ],
+ "263133718636": [],
+ "263133718652": [
+  "S1_all_ingredients"
+ ],
+ "263133718679": [
+  "S1_all_ingredients"
+ ],
+ "263133718701": [],
+ "263133718721": [
+  "S1_all_ingredients"
+ ],
+ "263133718740": [
+  "D2_a3_replaces_all"
+ ],
+ "263133718769": [
+  "P1_pre_a2_formulary",
+  "D2_a3_replaces_all",
+  "D3_deductible_all_tiers"
+ ],
+ "263133718777": [
+  "S1_all_ingredients"
+ ],
+ "263133718811": [
+  "S1_all_ingredients"
+ ],
+ "263133718826": [
+  "S1_all_ingredients"
+ ],
+ "263133718850": [],
+ "263133718875": [],
+ "263133718888": [
+  "S1_all_ingredients"
+ ],
+ "263143718919": [
+  "S1_all_ingredients"
+ ],
+ "263143718957": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays"
+ ],
+ "263143718975": [
+  "S1_all_ingredients"
+ ],
+ "263143718979": [
+  "P3_old_mac"
+ ],
+ "263143719009": [
+  "S1_all_ingredients"
+ ],
+ "263143719021": [
+  "D2_a3_replaces_all"
+ ],
+ "263143719039": [
+  "D2_a3_replaces_all"
+ ],
+ "263143719069": [
+  "S1_all_ingredients",
+  "S3_half_even"
+ ],
+ "263153719098": [
+  "P3_old_mac"
+ ],
+ "263153719101": [
+  "P3_old_mac",
+  "S1_all_ingredients"
+ ],
+ "263153719128": [
+  "S1_all_ingredients"
+ ],
+ "263153719133": [
+  "S1_all_ingredients"
+ ],
+ "263153719137": [
+  "S3_half_even"
+ ],
+ "263153719171": [
+  "P1_pre_a2_formulary",
+  "P2_a1_copays"
+ ],
+ "263163719205": [
+  "D2_a3_replaces_all"
+ ],
+ "263163719234": [
+  "S1_all_ingredients"
+ ],
+ "263163719258": [
+  "D2_a3_replaces_all"
+ ],
+ "263163719294": [
+  "S1_all_ingredients"
+ ],
+ "263163719329": [
+  "P3_old_mac"
+ ],
+ "263163719330": [],
+ "263163719353": [
+  "S1_all_ingredients"
+ ],
+ "263163719359": [
+  "D2_a3_replaces_all"
+ ],
+ "263163719380": [
+  "S1_all_ingredients"
+ ],
+ "263163719392": [],
+ "263163719425": [
+  "S1_all_ingredients"
+ ],
+ "263163719429": [
+  "D2_a3_replaces_all"
+ ],
+ "263163719446": [
+  "S1_all_ingredients"
+ ],
+ "263163719484": [
+  "S1_all_ingredients"
+ ],
+ "263163719504": [
+  "S1_all_ingredients"
+ ],
+ "263163719512": [
+  "S1_all_ingredients"
+ ],
+ "263173719545": [
+  "P2_a1_copays"
+ ],
+ "263173719556": [
+  "P1_pre_a2_formulary",
+  "P3_old_mac",
+  "D3_deductible_all_tiers"
+ ],
+ "263173719581": [
+  "D2_a3_replaces_all"
+ ],
+ "263173719592": [],
+ "263173719627": [
+  "S1_all_ingredients"
+ ],
+ "263173719647": [
+  "P3_old_mac"
+ ],
+ "263173719656": [
+  "D2_a3_replaces_all"
+ ],
+ "263173719693": [],
+ "263173719729": []
+}

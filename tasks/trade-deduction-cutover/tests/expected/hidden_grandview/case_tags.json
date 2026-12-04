@@ -1,0 +1,609 @@
+{
+ "A:GSC-BB257102|BP-26-3925096": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB276840|BP-26-3916040": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB333859|BP-26-3922669": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "A:GSC-BB410892|BP-26-3913078": [
+  "S2_pro_rata",
+  "S4_strict_codes"
+ ],
+ "A:GSC-BB478686|BP-26-3930458": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB484201|BP-26-3914052": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB484201|BP-26-3930458": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB497774|BP-26-3915492": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB525150|BP-26-3927874": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB555163|BP-26-3925096": [
+  "S3_row_rounding",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "A:GSC-BB607999|BP-26-3912713": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-BB607999|BP-26-3922669": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB607999|BP-26-3922943": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB681315|BP-26-3908205": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-BB761489|BP-26-3920495": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB761489|BP-26-3927874": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB782063|BP-26-3915492": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB868008|BP-26-3925096": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB899837|BP-26-3914052": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB899837|BP-26-3914822": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB920507|BP-26-3908205": [],
+ "A:GSC-BB920507|BP-26-3925878": [
+  "S1_all_deals"
+ ],
+ "A:GSC-BB970551|BP-26-3922669": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS168431|BP-26-3914052": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS168431|BP-26-3914822": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS168431|BP-26-3925878": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS168431|BP-26-3927874": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS187457|BP-26-3925878": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS221942|BP-26-3915492": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS262071|BP-26-3922943": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-PS319544|BP-26-3922669": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS408808|BP-26-3925096": [
+  "S3_half_even",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "A:GSC-PS419498|BP-26-3914052": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS438352|BP-26-3918597": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "A:GSC-PS445656|BP-26-3905928": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-PS445656|BP-26-3915492": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS508081|BP-26-3915492": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS523246|BP-26-3920495": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS525296|BP-26-3897645": [],
+ "A:GSC-PS525296|BP-26-3922669": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS525296|BP-26-3925096": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS537490|BP-26-3925878": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:GSC-PS543021|BP-26-3922669": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "A:GSC-PS543021|BP-26-3922943": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-PS559588|BP-26-3912713": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-PS559588|BP-26-3922669": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS630445|BP-26-3914822": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS645840|BP-26-3914052": [
+  "D4_invoice_date"
+ ],
+ "A:GSC-PS732703|BP-26-3925096": [
+  "S3_row_rounding",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "A:GSC-PS813690|BP-26-3915492": [
+  "S2_pro_rata",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "A:GSC-PS845387|BP-26-3900508": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "A:GSC-PS876365|BP-26-3927874": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS899590|BP-26-3891828": [],
+ "A:GSC-PS899590|BP-26-3897645": [],
+ "A:GSC-PS899590|BP-26-3920495": [
+  "S1_all_deals"
+ ],
+ "A:GSC-PS974327|BP-26-3925096": [
+  "S3_row_rounding",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "A:GSC-SB117394|BP-26-3922943": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-SB229632|BP-26-3908557": [],
+ "A:GSC-SB291652|BP-26-3925878": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "A:GSC-SB370771|BP-26-3925096": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB443278|BP-26-3927874": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB533331|BP-26-3894014": [],
+ "A:GSC-SB533331|BP-26-3930458": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB588443|BP-26-3910444": [
+  "D4_invoice_date"
+ ],
+ "A:GSC-SB588443|BP-26-3930458": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB636886|BP-26-3913078": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB636886|BP-26-3914822": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB706914|BP-26-3913078": [
+  "S4_strict_codes",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "A:GSC-SB808951|BP-26-3916040": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB842671|BP-26-3912713": [
+  "S4_strict_codes"
+ ],
+ "A:GSC-SB928446|BP-26-3916040": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB928446|BP-26-3925878": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB965287|BP-26-3916040": [
+  "S1_all_deals"
+ ],
+ "A:GSC-SB965287|BP-26-3920495": [
+  "S1_all_deals"
+ ],
+ "C:GSC-BB125464": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB167833": [],
+ "C:GSC-BB220241": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB257102": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB276840": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB303301": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB333859": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB335238": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB341417": [
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB342521": [],
+ "C:GSC-BB410892": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB467086": [
+  "S4_strict_codes",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "C:GSC-BB478686": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB484201": [
+  "S1_all_deals"
+ ],
+ "C:GSC-BB497774": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB517369": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB525150": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB541251": [],
+ "C:GSC-BB555163": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB607999": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB666998": [],
+ "C:GSC-BB681315": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB701060": [
+  "S3_claim_rounding",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB745348": [],
+ "C:GSC-BB761489": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB782063": [
+  "S1_all_deals"
+ ],
+ "C:GSC-BB868008": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB899837": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB920507": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-BB926936": [],
+ "C:GSC-BB956823": [
+  "S4_strict_codes",
+  "S3_row_rounding"
+ ],
+ "C:GSC-BB959701": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB970551": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-BB994935": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS114976": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS154374": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS168431": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS187457": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS217749": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS221942": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS262071": [
+  "S3_claim_rounding",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS277862": [],
+ "C:GSC-PS285738": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS286887": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS315990": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS319544": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS362961": [],
+ "C:GSC-PS374959": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS377846": [],
+ "C:GSC-PS408808": [
+  "S3_half_even",
+  "D4_invoice_date",
+  "D6_latest_price"
+ ],
+ "C:GSC-PS419498": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS438352": [
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even"
+ ],
+ "C:GSC-PS445656": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS483734": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS496399": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS508081": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS523246": [
+  "S1_all_deals",
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS525296": [
+  "S1_all_deals"
+ ],
+ "C:GSC-PS537490": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS543021": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS559588": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS630445": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS645840": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS673888": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS683042": [],
+ "C:GSC-PS692010": [
+  "P2_no_amendments",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS702554": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS703935": [],
+ "C:GSC-PS726610": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS732703": [],
+ "C:GSC-PS780605": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS780968": [
+  "S1_all_deals"
+ ],
+ "C:GSC-PS795849": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS813690": [],
+ "C:GSC-PS822019": [
+  "S1_all_deals"
+ ],
+ "C:GSC-PS845387": [
+  "P1_2024_terms",
+  "D3_a2_replaces_a1"
+ ],
+ "C:GSC-PS858787": [],
+ "C:GSC-PS866131": [
+  "S1_all_deals"
+ ],
+ "C:GSC-PS876365": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS893143": [],
+ "C:GSC-PS899590": [
+  "S1_all_deals",
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS902350": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:GSC-PS923048": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-PS940237": [],
+ "C:GSC-PS970229": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS974327": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-PS988539": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB117394": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB216021": [],
+ "C:GSC-SB229632": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB291652": [
+  "S4_strict_codes",
+  "D9_amend_whole_claim"
+ ],
+ "C:GSC-SB352590": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB370771": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB370788": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB398332": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB408640": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB443278": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB533331": [
+  "S1_all_deals"
+ ],
+ "C:GSC-SB568287": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB577085": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB588443": [
+  "S1_all_deals",
+  "S4_strict_codes",
+  "D4_invoice_date"
+ ],
+ "C:GSC-SB636886": [
+  "S1_all_deals"
+ ],
+ "C:GSC-SB706914": [
+  "S3_claim_rounding",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB733075": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-SB755162": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB762126": [
+  "D4_invoice_date"
+ ],
+ "C:GSC-SB808951": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB821950": [
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB842671": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB848448": [
+  "D6_latest_price"
+ ],
+ "C:GSC-SB928446": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "C:GSC-SB965287": [
+  "S1_all_deals",
+  "S4_strict_codes"
+ ],
+ "R:R-1086": [
+  "P1_2024_terms",
+  "P2_no_amendments",
+  "S1_all_deals",
+  "S3_claim_rounding",
+  "S4_strict_codes",
+  "S3_row_rounding",
+  "S3_half_even",
+  "D3_a2_replaces_a1",
+  "D4_invoice_date",
+  "D6_latest_price",
+  "D9_amend_whole_claim"
+ ]
+}

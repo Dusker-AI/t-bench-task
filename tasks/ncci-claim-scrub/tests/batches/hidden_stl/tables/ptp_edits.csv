@@ -1,0 +1,26 @@
+column_1,column_2,effective_date,deletion_date,modifier_indicator,ptp_edit_rationale
+11042,97597,2024-01-01,,1,More extensive procedure
+11042,99213,2024-01-01,,1,Standards of medical/surgical practice
+11042,99214,2024-01-01,,1,Standards of medical/surgical practice
+11045,97598,2024-01-01,,1,More extensive procedure
+20610,20553,2024-01-01,,1,Standards of medical/surgical practice
+20610,76942,2024-01-01,,1,Standards of medical/surgical practice
+20610,99213,2024-01-01,,1,Standards of medical/surgical practice
+20610,99214,2024-01-01,,1,Standards of medical/surgical practice
+20611,20604,2024-01-01,,1,Misuse of column two code with column one code
+20611,20610,2024-01-01,,1,Misuse of column two code with column one code
+20611,76942,2024-01-01,,0,CPT Manual or CMS manual coding instruction
+20611,99213,2024-01-01,,1,Standards of medical/surgical practice
+20611,99214,2024-01-01,,1,Standards of medical/surgical practice
+71046,71045,2024-01-01,,1,More extensive procedure
+73610,73600,2023-07-01,2026-10-01,1,More extensive procedure
+80053,80048,2024-01-01,,0,Panel includes component tests
+80053,82947,2024-01-01,,0,Panel includes component tests
+85025,85027,2024-01-01,,9,Edit not applicable
+93000,93005,2024-01-01,,0,Misuse of column two code with column one code
+93000,93010,2024-01-01,,0,Misuse of column two code with column one code
+96365,96360,2024-01-01,,1,CPT Manual or CMS manual coding instruction
+96365,96372,2024-01-01,,1,CPT Manual or CMS manual coding instruction
+97530,97110,2026-10-15,,1,Mutually exclusive procedures
+97530,97140,2025-01-01,,1,Mutually exclusive procedures
+99214,99211,2024-01-01,,0,Standards of medical/surgical practice

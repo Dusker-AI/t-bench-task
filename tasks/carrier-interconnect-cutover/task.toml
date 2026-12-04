@@ -1,0 +1,30 @@
+schema_version = "1.0"
+
+artifacts = ["/app/carrierbill"]
+
+[task]
+name = "dusker-ai/carrier-interconnect-cutover"
+version = "1.0.0"
+description = "Replace a wholesale voice carrier's legacy rating engine: rate every call (destination code, billed duration, charge, surcharge) and build each customer's monthly invoice from an interconnect agreement with superseding amendments, rate decks and notice-period rules, a surcharge schedule, a billing calendar and FX, and reproduce the black-box legacy engine wherever those documents defer to it, despite an outdated vendor guide; graded per call, invoice line and total on hidden billing periods"
+authors = [{ name = "Dusker AI" }]
+
+[metadata]
+author_name = "Dusker AI"
+category = "Operations"
+subcategory = "Telecom billing"
+tags = ["telecom", "interconnect-billing", "rating", "legacy-replacement", "black-box", "superseding-documents", "fx"]
+expert_time_estimate_hours = 6.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 10800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

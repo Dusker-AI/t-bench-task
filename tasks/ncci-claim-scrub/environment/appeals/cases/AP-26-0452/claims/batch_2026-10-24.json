@@ -1,0 +1,43 @@
+{
+ "batch_id": "NBH-PROF-20261024-CHI",
+ "cycle_date": "2026-10-24",
+ "claim_count": 1,
+ "claims": [
+  {
+   "claim_id": "NB261021-82063",
+   "frequency_code": "1",
+   "original_claim_id": null,
+   "received_at": "2026-10-21T15:00:00-05:00",
+   "member_id": "NBH9702182",
+   "billing_npi": "1288133584",
+   "rendering_npi": "1726863099",
+   "place_of_service": "11",
+   "diagnosis_codes": [
+    "E11.9",
+    "I10"
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "dos": "2026-10-15",
+     "hcpcs": "20611",
+     "modifiers": [],
+     "units": 1,
+     "charge": 290.0,
+     "rendering_npi": null
+    },
+    {
+     "line_no": 2,
+     "dos": "2026-10-15",
+     "hcpcs": "76942",
+     "modifiers": [
+      "XS"
+     ],
+     "units": 1,
+     "charge": 160.0,
+     "rendering_npi": null
+    }
+   ]
+  }
+ ]
+}

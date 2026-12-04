@@ -1,0 +1,16 @@
+{"id": "R-D52D614C1", "incident": "I-E496E25AC", "note": "The audience return dropped the closing line of the booked read.", "revision": 3, "status": "signed"}
+{"id": "R-545B6D8AB", "incident": "I-E496E25AC", "note": "The audience return carried the full booked read from opening through closing.", "revision": 5, "status": "signed"}
+{"id": "R-51DCF64F4", "incident": "I-02AEF3C95", "note": "The audience return carried the full booked read from opening through closing.", "revision": 10, "status": "draft"}
+{"id": "R-2D6732A32", "incident": "I-186FD6A3F", "note": "The audience return carried the full booked read from opening through closing.", "revision": 6, "status": "draft"}
+{"id": "R-50208988D", "incident": "I-B9A5F1086", "note": "The audience return dropped the closing line of the booked read.", "revision": 14, "status": "draft"}
+{"id": "R-B5B181DC0", "incident": "I-42C2ADE4F", "note": "The audience return dropped the closing line of the booked read.", "revision": 10, "status": "signed"}
+{"id": "R-621A8A1FE", "incident": "I-F1579A1B1", "note": "The audience return dropped the closing line of the booked read.", "revision": 5, "status": "signed"}
+{"id": "R-0D7793F60", "incident": "I-02AEF3C95", "note": "The audience return was on the booked read from its opening. The operator cut away to the station ident just before the closing line.", "revision": 9, "status": "signed"}
+{"id": "R-57B153047", "incident": "I-186FD6A3F", "note": "The audience return carried the full booked read from opening through closing.", "revision": 3, "status": "signed"}
+{"id": "R-4230090BC", "incident": "I-186FD6A3F", "note": "The patch sheet called for cutting away after the closing line if the link failed. The audience return carried the booked read from its opening. The operator actually cut away before the closing line.", "revision": 5, "status": "signed"}
+{"id": "R-ED5413F56", "incident": "I-42C2ADE4F", "note": "The audience return carried the full booked read from opening through closing.", "revision": 11, "status": "draft"}
+{"id": "R-BD4815F1F", "incident": "I-F1579A1B1", "note": "The audience return was on the booked read from its opening. The operator cut away to the station ident just after the closing line.", "revision": 7, "status": "signed"}
+{"id": "R-0952C9CEB", "incident": "I-42C2ADE4F", "note": "The audience return carried the full booked read from opening through closing.", "revision": 8, "status": "signed"}
+{"id": "R-FC2A0DE11", "incident": "I-F1579A1B1", "note": "The studio heard the complete read. The audience return played the station announcement instead.", "revision": 8, "status": "draft"}
+{"id": "R-05751DD00", "incident": "I-E496E25AC", "note": "The studio heard the complete read. The audience return played the station announcement instead.", "revision": 6, "status": "draft"}
+{"id": "R-5A526487B", "incident": "I-02AEF3C95", "note": "The audience return carried the full booked read from opening through closing.", "revision": 7, "status": "signed"}
